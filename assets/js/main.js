@@ -14,7 +14,7 @@ const CONFIG = {
   // Vorführtage: wie viele Werktage ab morgen angeboten werden
   bookingDays: 6,
   // WhatsApp-Nummer im internationalen Format ohne +, z. B. '436641234567'
-  whatsapp: '43000000000'
+  whatsapp: '436601618407'
 };
 
 /* Überschrift je Anzeigengruppe: Link mit ?thema=abzug usw. in Google Ads hinterlegen.
