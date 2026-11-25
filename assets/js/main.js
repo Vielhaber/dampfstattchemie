@@ -1,0 +1,319 @@
+/* dampfstattchemie.at – Landingpage
+ * Reines JavaScript, keine Abhängigkeiten.
+ * ------------------------------------------------------------------
+ * KONFIGURATION – vor dem Livegang anpassen
+ * ------------------------------------------------------------------ */
+const CONFIG = {
+  // Formular-Endpunkt, z. B. Formspree: 'https://formspree.io/f/abcdwxyz'
+  // Leer lassen = Demo-Modus (Anfrage wird nicht verschickt, nur Danke-Ansicht).
+  formEndpoint: '',
+  // Google-Ads-Conversion (optional): 'AW-XXXXXXXXX/YYYYYYYYYYYY'
+  adsConversion: '',
+  // Anzahl Dampfpartikel im Startbereich (0 = aus)
+  particles: 80,
+  // Vorführtage: wie viele Werktage ab morgen angeboten werden
+  bookingDays: 6
+};
+
+/* ------------------------------------------------------------------ */
+const $ = (sel, root = document) => root.querySelector(sel);
+const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+const fmt = (n) => Math.round(n).toLocaleString('de-AT');
+const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function track(event, params = {}) {
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ event, ...params });
+  if (typeof window.gtag === 'function') window.gtag('event', event, params);
+}
+
+function bind(key, value) {
+  $$(`[data-bind="${key}"]`).forEach((el) => { el.textContent = value; });
+}
+
+/* ---------------- Termine: nächste Werktage ---------------- */
+function nextWorkdays(n) {
+  const out = [];
+  const d = new Date();
+  d.setHours(12, 0, 0, 0);
+  while (out.length < n) {
+    d.setDate(d.getDate() + 1);
+    const w = d.getDay();
+    if (w === 0 || w === 6) continue;
+    out.push({
+      wd: d.toLocaleDateString('de-AT', { weekday: 'long' }),
+      dm: d.toLocaleDateString('de-AT', { day: 'numeric', month: 'numeric' }),
+      long: d.toLocaleDateString('de-AT', { weekday: 'long', day: 'numeric', month: 'long' }),
+      iso: d.toISOString().slice(0, 10)
+    });
+  }
+  return out;
+}
+const DAYS = nextWorkdays(CONFIG.bookingDays);
+const ZONES = ['Dunstabzug und Herd', 'Fliesen und Fugen', 'Kühlraum', 'Fritteusenbereich', 'Polster und Bänke', 'Matratzen und Teppiche', 'Sanitärbereich', 'Noch offen – bitte beraten'];
+const SLOTS = ['Vormittag', 'Nachmittag'];
+
+const state = { step: 1, zones: new Set(), day: -1, slot: -1 };
+
+function summary() {
+  let txt = state.day >= 0 ? DAYS[state.day].long : 'Tag nach Absprache';
+  if (state.slot >= 0) txt += ', ' + SLOTS[state.slot];
+  const z = ZONES.filter((_, i) => state.zones.has(i));
+  return txt + (z.length ? ' – Bereiche: ' + z.join(', ') : '');
+}
+
+function renderBooking() {
+  $$('[data-step]').forEach((el) => { el.hidden = Number(el.dataset.step) !== state.step; });
+  $('#step-num').textContent = state.step;
+  $('#progress').style.width = Math.round((state.step / 3) * 100) + '%';
+  $$('#zones .chip').forEach((b, i) => b.setAttribute('aria-pressed', String(state.zones.has(i))));
+  $$('#days .chip').forEach((b, i) => b.setAttribute('aria-pressed', String(state.day === i)));
+  $$('#slots .chip').forEach((b, i) => b.setAttribute('aria-pressed', String(state.slot === i)));
+  bind('summary', summary());
+}
+
+function goStep(n, focus = true) {
+  state.step = n;
+  renderBooking();
+  track('booking_step', { step: n });
+  if (focus) {
+    const h = $(`[data-step="${n}"] h3`);
+    if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
+  }
+}
+
+function makeButton(className, cssText) {
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.className = className;
+  if (cssText) b.style.cssText = cssText;
+  b.setAttribute('aria-pressed', 'false');
+  return b;
+}
+
+function buildBooking() {
+  const zones = $('#zones');
+  ZONES.forEach((label, i) => {
+    const b = makeButton('chip', 'display:flex;align-items:center;gap:12px;background:#FFFFFF;color:#1B2226');
+    b.innerHTML = '<span class="box" aria-hidden="true">✓</span>';
+    b.append(label);
+    b.addEventListener('click', () => { state.zones.has(i) ? state.zones.delete(i) : state.zones.add(i); renderBooking(); });
+    zones.append(b);
+  });
+
+  const days = $('#days');
+  DAYS.forEach((d, i) => {
+    const b = makeButton('chip day');
+    b.innerHTML = '<span class="wd"></span><span class="dm"></span>';
+    b.querySelector('.wd').textContent = d.wd;
+    b.querySelector('.dm').textContent = d.dm;
+    b.addEventListener('click', () => { state.day = i; $('#step2-hint').hidden = true; renderBooking(); });
+    days.append(b);
+  });
+
+  const slots = $('#slots');
+  SLOTS.forEach((label, i) => {
+    const b = makeButton('chip', 'text-align:center;background:#FFFFFF;color:#1B2226');
+    b.textContent = label;
+    b.addEventListener('click', () => { state.slot = i; $('#step2-hint').hidden = true; renderBooking(); });
+    slots.append(b);
+  });
+
+  $('#next1').addEventListener('click', () => goStep(2));
+  $('#next2').addEventListener('click', () => {
+    if (state.day < 0 || state.slot < 0) { $('#step2-hint').hidden = false; return; }
+    goStep(3);
+  });
+  $$('[data-back]').forEach((b) => b.addEventListener('click', () => goStep(Math.max(1, state.step - 1))));
+
+  // Schnellwahl im Abschluss
+  const quick = $('#quickdays');
+  DAYS.slice(0, 3).forEach((d, i) => {
+    const a = document.createElement('a');
+    a.href = '#anfrage';
+    a.className = 'glass quickday';
+    a.innerHTML = '<span class="wd"></span><span class="dm"></span>';
+    a.querySelector('.wd').textContent = d.wd;
+    a.querySelector('.dm').textContent = d.dm;
+    a.addEventListener('click', () => { state.day = i; goStep(Math.max(state.step, 2), false); });
+    quick.append(a);
+  });
+
+  bind('firstDay', DAYS[0].wd + ', ' + DAYS[0].dm);
+
+  // Absenden
+  const form = $('#booking-form');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const err = $('#form-error');
+    err.hidden = true;
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    if (form.elements._gotcha && form.elements._gotcha.value) return; // Spam-Schutz
+    $('#f-bereiche').value = ZONES.filter((_, i) => state.zones.has(i)).join(', ');
+    $('#f-tag').value = state.day >= 0 ? DAYS[state.day].long + ' (' + DAYS[state.day].iso + ')' : '';
+    $('#f-zeit').value = state.slot >= 0 ? SLOTS[state.slot] : '';
+
+    const btn = $('#submit-btn');
+    btn.disabled = true;
+    btn.textContent = 'Wird gesendet …';
+    try {
+      if (CONFIG.formEndpoint) {
+        const res = await fetch(CONFIG.formEndpoint, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+      } else {
+        console.warn('[dampfstattchemie] Demo-Modus: CONFIG.formEndpoint ist leer, Anfrage wurde NICHT verschickt.');
+      }
+      $('#booking').hidden = true;
+      const done = $('#booking-done');
+      done.hidden = false;
+      done.focus();
+      $('#sticky-bar').hidden = true;
+      track('generate_lead', { method: 'booking_form' });
+      if (CONFIG.adsConversion && typeof window.gtag === 'function') window.gtag('event', 'conversion', { send_to: CONFIG.adsConversion });
+    } catch (ex) {
+      err.textContent = 'Das hat leider nicht geklappt. Bitte rufen Sie uns an oder versuchen Sie es erneut.';
+      err.hidden = false;
+      btn.disabled = false;
+      btn.textContent = 'Kostenlose Vorführung anfragen';
+    }
+  });
+
+  renderBooking();
+}
+
+/* ---------------- Vorher/Nachher ---------------- */
+function initBeforeAfter() {
+  const r = $('#ba-range');
+  if (!r) return;
+  const update = () => {
+    const v = Number(r.value);
+    $('#ba-dirty').style.clipPath = `inset(0 ${100 - v}% 0 0)`;
+    $$('.ba-move').forEach((el) => { el.style.left = v + '%'; });
+  };
+  r.addEventListener('input', update);
+  update();
+}
+
+/* ---------------- Rechner ---------------- */
+function initCalculator() {
+  const h = $('#in-hours'), r = $('#in-rate'), c = $('#in-chem');
+  if (!h) return;
+  const update = () => {
+    const hours = Number(h.value), rate = Number(r.value), chem = Number(c.value);
+    const timeSave = hours * 52 * rate * 0.30;   // konservativ: 30 % Zeitersparnis
+    const chemSave = chem * 12;
+    bind('hours', hours); bind('rate', rate); bind('chem', chem);
+    bind('timeSave', fmt(timeSave)); bind('chemSave', fmt(chemSave));
+    bind('total', fmt(timeSave + chemSave)); bind('weekLoss', fmt((timeSave + chemSave) / 52));
+    bind('hoursSaved', fmt(hours * 52 * 0.30));
+  };
+  [h, r, c].forEach((el) => el.addEventListener('input', update));
+  update();
+}
+
+/* ---------------- Video ---------------- */
+function initVideo() {
+  const poster = $('#video-poster'), player = $('#video-player'), video = $('#video-el');
+  if (!video) return;
+  const showMissing = () => { $('#video-missing').hidden = false; };
+  const open = (t) => {
+    poster.hidden = true;
+    player.hidden = false;
+    if (typeof t === 'number') { try { video.currentTime = t; } catch (e) { /* noch nicht geladen */ } }
+    const p = video.play();
+    if (p && p.catch) p.catch(() => {});
+    track('video_play', { start: t || 0 });
+  };
+  video.addEventListener('error', showMissing, true);
+  const src = $('source', video);
+  if (src) src.addEventListener('error', showMissing);
+  $('#video-play').addEventListener('click', () => open());
+  $('#video-close').addEventListener('click', () => { video.pause(); player.hidden = true; poster.hidden = false; });
+  $$('.chapter').forEach((b) => b.addEventListener('click', () => {
+    $$('.chapter').forEach((x) => x.setAttribute('aria-pressed', 'false'));
+    b.setAttribute('aria-pressed', 'true');
+    open(Number(b.dataset.t));
+  }));
+}
+
+/* ---------------- Feste Leiste ---------------- */
+function initStickyBar() {
+  const hero = $('#hero'), bar = $('#sticky-bar');
+  if (!hero || !bar || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver((entries) => {
+    if (!$('#booking-done').hidden) { bar.hidden = true; return; }
+    bar.hidden = entries[0].isIntersecting;
+  }, { threshold: 0.05 }).observe(hero);
+}
+
+/* ---------------- Telefon-Klicks messen ---------------- */
+function initPhoneTracking() {
+  $$('a[href^="tel:"]').forEach((a) => a.addEventListener('click', () => track('phone_click')));
+}
+
+/* ---------------- Dampfpartikel ---------------- */
+function initSteam() {
+  const cv = $('#steam');
+  if (!cv || !cv.getContext || CONFIG.particles <= 0) return;
+  const ctx = cv.getContext('2d');
+  const cols = ['240,221,180', '226,194,133', '255,255,255', '190,215,220'];
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  let W = 0, H = 0, raf = 0, running = true;
+  const size = () => {
+    const r = cv.getBoundingClientRect();
+    W = r.width; H = r.height;
+    cv.width = Math.max(1, W * dpr); cv.height = Math.max(1, H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  };
+  size();
+  if ('ResizeObserver' in window) new ResizeObserver(size).observe(cv);
+  const mk = (fresh) => ({
+    x: Math.random() * W, y: fresh ? H + Math.random() * 60 : Math.random() * H,
+    r: Math.random() < 0.1 ? 8 + Math.random() * 16 : 0.6 + Math.random() * 1.6,
+    vy: 0.12 + Math.random() * 0.4, ph: Math.random() * Math.PI * 2, sw: 0.3 + Math.random() * 0.8,
+    c: cols[(Math.random() * cols.length) | 0], a: 0.2 + Math.random() * 0.5
+  });
+  const ps = Array.from({ length: CONFIG.particles }, () => mk(false));
+  let t = 0;
+  const draw = () => {
+    t += 0.008;
+    ctx.clearRect(0, 0, W, H);
+    ctx.globalCompositeOperation = 'lighter';
+    for (const p of ps) {
+      p.y -= p.vy;
+      p.x += Math.sin(t * 2 + p.ph) * p.sw * 0.35;
+      if (p.y < -30) Object.assign(p, mk(true));
+      const fade = Math.min(1, p.y / (H * 0.35)) * p.a * (0.6 + 0.4 * Math.sin(t * 3 + p.ph));
+      if (p.r > 4) {
+        const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 3);
+        g.addColorStop(0, `rgba(${p.c},${fade * 0.14})`);
+        g.addColorStop(1, `rgba(${p.c},0)`);
+        ctx.fillStyle = g;
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.r * 3, 0, Math.PI * 2); ctx.fill();
+      } else {
+        ctx.fillStyle = `rgba(${p.c},${fade})`;
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
+      }
+    }
+    if (!reduceMotion && running) raf = requestAnimationFrame(draw);
+  };
+  // Nur animieren, solange der Startbereich sichtbar ist (spart Akku)
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver((e) => {
+      const vis = e[0].isIntersecting;
+      if (vis && !running) { running = true; draw(); }
+      if (!vis) { running = false; cancelAnimationFrame(raf); }
+    }).observe(cv);
+  }
+  draw();
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  buildBooking();
+  initBeforeAfter();
+  initCalculator();
+  initVideo();
+  initStickyBar();
+  initPhoneTracking();
+  initSteam();
+});

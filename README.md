@@ -1,0 +1,79 @@
+# dampfstattchemie.at – Landingpage
+
+Landingpage für den Vertrieb der Medeco-Cleantec-Microcleaner (Mikrotrockendampf) an Gastronomie und Hotellerie in Salzburg, Oberösterreich und Niederösterreich. Ziel der Seite: Anfragen für eine **kostenlose Vorführung** über Google Ads.
+
+Reines HTML, CSS und JavaScript – **kein Build-Schritt, keine Abhängigkeiten**. Läuft auf GitHub Pages, Netlify, Vercel oder jedem Webhosting.
+
+## Struktur
+
+```
+index.html              Landingpage
+impressum.html          Platzhalter – vor Livegang ausfüllen
+datenschutz.html        Platzhalter – vor Livegang ausfüllen
+assets/css/style.css    Gestaltung
+assets/js/main.js       Terminbuchung, Rechner, Vorher/Nachher, Video, Partikel
+assets/img/             Logo, Favicons, Social-Vorschaubild (og-image.png)
+assets/video/           produktvideo.mp4, poster.jpg, untertitel-de.vtt ablegen
+CNAME                   Eigene Domain für GitHub Pages
+robots.txt, sitemap.xml
+```
+
+## Veröffentlichen mit GitHub Pages
+
+1. Neues Repository anlegen, z. B. `dampfstattchemie-landingpage`.
+2. Alle Dateien dieses Ordners hochladen (per Web-Upload „Add file → Upload files“ oder per Git):
+   ```bash
+   git init
+   git add .
+   git commit -m "Landingpage dampfstattchemie.at"
+   git branch -M main
+   git remote add origin https://github.com/DEIN-KONTO/dampfstattchemie-landingpage.git
+   git push -u origin main
+   ```
+3. Im Repository: **Settings → Pages → Source: „Deploy from a branch“ → Branch `main` / `(root)`** → Save.
+4. Eigene Domain: Die Datei `CNAME` enthält bereits `dampfstattchemie.at`. Beim Domain-Anbieter (nic.at-Registrar) DNS setzen:
+   - `A`-Records für `@` auf `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+   - `CNAME` für `www` auf `DEIN-KONTO.github.io`
+   - danach in Settings → Pages **„Enforce HTTPS“** aktivieren.
+   - Ohne eigene Domain: Datei `CNAME` löschen, die Seite läuft dann unter `https://DEIN-KONTO.github.io/dampfstattchemie-landingpage/`.
+
+## Vor dem Livegang – Checkliste
+
+- [ ] **Platzhalter in eckigen Klammern** ersetzen: `[+43 TELEFON]`, `tel:+43000000000`, `[Vorname Nachname]`, `[FOTO]`, `[IHR FIRMENNAME]`, Preise/FAQ, Kundenstimmen, Öffnungszeiten.
+- [ ] **Formular anbinden** – GitHub Pages kann keine E-Mails verschicken. Empfehlung: [Formspree](https://formspree.io) (EU-Datenverarbeitung prüfen) oder Netlify Forms.
+      Endpunkt in `assets/js/main.js` unter `CONFIG.formEndpoint` eintragen. Ohne Endpunkt läuft das Formular im **Demo-Modus** (es wird nichts verschickt).
+      Übermittelt werden: name, betrieb, telefon, ort, email, bereiche, wunschtag, tageszeit.
+- [ ] **Impressum und Datenschutzerklärung** vollständig ausfüllen (Pflicht in Österreich).
+- [ ] **Video**: `assets/video/produktvideo.mp4` (H.264, 1080p, möglichst < 20 MB), `poster.jpg` und `untertitel-de.vtt` ablegen. Kapitel-Zeiten in `index.html` (`data-t="35"` = Sekunde 35) anpassen.
+- [ ] **Vorher/Nachher**: Die Fliesen-Grafik ist eine Illustration – durch echte Fotos ersetzen.
+- [ ] **Google Fonts lokal hosten** (DSGVO, vgl. Urteil LG München 2022): Archivo und Inter z. B. über [google-webfonts-helper](https://gwfh.mranftl.com) herunterladen, unter `assets/fonts/` ablegen und den `<link>` in `index.html` durch `@font-face`-Regeln ersetzen.
+- [ ] **Cookie-Banner mit Consent Mode v2**, bevor Google Ads Tracking aktiviert wird.
+
+## Google Ads Conversion-Tracking
+
+1. In `index.html` den auskommentierten gtag-Block aktivieren und `AW-XXXXXXXXX` ersetzen.
+2. In `assets/js/main.js` `CONFIG.adsConversion` auf `'AW-XXXXXXXXX/LABEL'` setzen.
+3. Die Seite sendet zusätzlich folgende Ereignisse an `dataLayer` / `gtag` (für Google Tag Manager oder GA4):
+   - `booking_step` (Schritt 1–3 der Terminbuchung)
+   - `generate_lead` (Anfrage erfolgreich abgeschickt)
+   - `phone_click` (Klick auf eine Telefonnummer)
+   - `video_play`
+
+Empfehlung: `generate_lead` als primäre Conversion, `phone_click` als sekundäre.
+
+## Anpassen
+
+| Was | Wo |
+|---|---|
+| Texte, Telefonnummer, FAQ | `index.html` |
+| Auswahl „Welche Bereiche“ | `ZONES` in `assets/js/main.js` |
+| Anzahl angebotener Werktage | `CONFIG.bookingDays` |
+| Dampfpartikel aus/an | `CONFIG.particles` (0 = aus) |
+| Rechner-Annahme (30 % Zeitersparnis) | `initCalculator()` in `main.js` |
+| Farben, Schriftgrößen | `assets/css/style.css` und Inline-Styles in `index.html` |
+
+## Hinweise
+
+- Medeco Cleantec und Microcleaner sind Marken der Medeco Cleantec GmbH, Rosenheim. Die Nutzung von Name und Bildmaterial mit dem Hersteller abstimmen.
+- Alle Produktkennzahlen (über 180 °C, über 9 bar, 5 % Restfeuchte, ca. 2,5 % Wasserverbrauch, 30–50 % Zeitersparnis) stammen aus Herstellerangaben.
+- Barrierearm umgesetzt: große Schrift, echte Buttons und Formularfelder, Tastaturbedienung, „Bewegung reduzieren“ wird respektiert.
