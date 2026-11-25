@@ -12,8 +12,36 @@ const CONFIG = {
   // Anzahl Dampfpartikel im Startbereich (0 = aus)
   particles: 80,
   // Vorführtage: wie viele Werktage ab morgen angeboten werden
-  bookingDays: 6
+  bookingDays: 6,
+  // WhatsApp-Nummer im internationalen Format ohne +, z. B. '436641234567'
+  whatsapp: '43000000000'
 };
+
+/* Überschrift je Anzeigengruppe: Link mit ?thema=abzug usw. in Google Ads hinterlegen.
+ * Ohne Parameter bleibt die Standard-Überschrift. */
+const HEADLINES = {
+  abzug:    { t: 'Dunstabzug und Herd.', a: 'In Sekunden fettfrei.', s: 'Mikrotrockendampf mit über 180 °C löst Fett aus Filtern, Hauben und Fugen – ohne Entfetter, ohne Einweichen.' },
+  fugen:    { t: 'Fliesenfugen wieder hell.', a: 'Ohne Schrubben, ohne Chemie.', s: 'Mikrotrockendampf mit über 9 bar holt Fett und Schmutz aus jeder Fuge – nur mit Wasser und Strom.' },
+  kuehlraum:{ t: 'Kühlraum hygienisch sauber.', a: 'Ohne Spritzwasser.', s: 'Regale, Dichtungen und Böden mit 5 % Restfeuchte reinigen – sofort trocken und wieder einsatzbereit.' },
+  hotel:    { t: 'Matratzen und Polster.', a: 'Frisch, ohne Chemie.', s: 'Mikrotrockendampf reinigt Matratzen, Teppiche und Vorhänge und nimmt Gerüche – ohne Durchnässen.' },
+  dampfreiniger: { t: 'Profi-Dampfreiniger für die Gastro.', a: 'Mit über 180 °C.', s: 'Kein Baumarktgerät: Mikrotrockendampf mit über 9 bar und nur 5 % Restfeuchte – für Küche, Gastraum und Zimmer.' }
+};
+function applyHeadline() {
+  const key = new URLSearchParams(location.search).get('thema');
+  const h = key && HEADLINES[key.toLowerCase()];
+  if (!h) return;
+  const title = document.getElementById('hero-title');
+  const sub = document.getElementById('hero-sub');
+  if (title) {
+    title.textContent = h.t;
+    title.append(document.createElement('br'));
+    const span = document.createElement('span');
+    span.style.color = '#F3E3BF';
+    span.textContent = h.a;
+    title.append(span);
+  }
+  if (sub) sub.textContent = h.s;
+}
 
 /* ------------------------------------------------------------------ */
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -181,6 +209,52 @@ function buildBooking() {
   renderBooking();
 }
 
+/* ---------------- Rückruf ---------------- */
+function initCallback() {
+  const form = $('#cb-form');
+  if (!form) return;
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    const btn = form.querySelector('button[type=submit]');
+    btn.disabled = true;
+    try {
+      if (CONFIG.formEndpoint) {
+        const res = await fetch(CONFIG.formEndpoint, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+      } else {
+        console.warn('[dampfstattchemie] Demo-Modus: Rückruf wurde NICHT verschickt.');
+      }
+      form.hidden = true;
+      $('#cb-done').hidden = false;
+      track('generate_lead', { method: 'callback' });
+      if (CONFIG.adsConversion && typeof window.gtag === 'function') window.gtag('event', 'conversion', { send_to: CONFIG.adsConversion });
+    } catch (ex) {
+      btn.disabled = false;
+      alertInline(form, 'Das hat leider nicht geklappt. Bitte rufen Sie uns direkt an.');
+    }
+  });
+}
+function alertInline(form, msg) {
+  let el = form.querySelector('.inline-error');
+  if (!el) {
+    el = document.createElement('span');
+    el.className = 'inline-error';
+    el.setAttribute('role', 'alert');
+    el.style.cssText = 'flex-basis:100%;font-size:17px;color:#9B2C1C;font-weight:600';
+    form.append(el);
+  }
+  el.textContent = msg;
+}
+
+/* ---------------- WhatsApp ---------------- */
+function initWhatsApp() {
+  $$('a[href^="https://wa.me/"]').forEach((a) => {
+    a.href = a.href.replace(/wa\.me\/\d+/, 'wa.me/' + CONFIG.whatsapp);
+    a.addEventListener('click', () => track('whatsapp_click'));
+  });
+}
+
 /* ---------------- Vorher/Nachher ---------------- */
 function initBeforeAfter() {
   const r = $('#ba-range');
@@ -309,7 +383,10 @@ function initSteam() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
+  applyHeadline();
   buildBooking();
+  initCallback();
+  initWhatsApp();
   initBeforeAfter();
   initCalculator();
   initVideo();

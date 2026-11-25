@@ -61,6 +61,36 @@ robots.txt, sitemap.xml
 
 Empfehlung: `generate_lead` als primäre Conversion, `phone_click` als sekundäre.
 
+## Fotos einsetzen (ohne Code)
+
+Einfach Dateien mit diesen Namen nach `assets/img/` legen – sie erscheinen automatisch, sonst bleibt der Platzhalter sichtbar:
+
+| Datei | Wo |
+|---|---|
+| `produkt.png` | Startbereich, schwebende Karte links (freigestellt, transparent) |
+| `produkt-einsatz.jpg` | Abschnitt „So funktioniert es“ (Querformat) |
+| `vorher.jpg`, `nachher.jpg` | Vorher/Nachher-Regler (gleicher Bildausschnitt, 16:9) |
+
+## Überschrift je Anzeigengruppe
+
+Die Startüberschrift passt sich dem Link-Parameter `thema` an. In Google Ads als finale URL hinterlegen:
+
+| Anzeigengruppe | Finale URL |
+|---|---|
+| Dunstabzug / Küche | `https://dampfstattchemie.at/?thema=abzug` |
+| Fliesen / Fugen | `https://dampfstattchemie.at/?thema=fugen` |
+| Kühlraum | `https://dampfstattchemie.at/?thema=kuehlraum` |
+| Hotel / Matratzen | `https://dampfstattchemie.at/?thema=hotel` |
+| Dampfreiniger gewerblich | `https://dampfstattchemie.at/?thema=dampfreiniger` |
+
+Texte stehen in `HEADLINES` in `assets/js/main.js`.
+
+## Kundenstimmen und WhatsApp
+
+- Kundenstimmen sind ausgeblendet. In `index.html` beim Abschnitt `id="stimmen"` echte Stimmen eintragen und das Attribut `hidden` entfernen.
+- WhatsApp-Nummer in `CONFIG.whatsapp` (Format `436641234567`).
+- Zusätzliche Ereignisse: `whatsapp_click`, `generate_lead` mit `method: callback` (Rückruf-Formular).
+
 ## Anpassen
 
 | Was | Wo |

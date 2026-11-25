@@ -60,10 +60,10 @@
 <body>
 <a href="#anfrage" class="skip-link">Direkt zur Terminanfrage</a>
 <main>
-<div style="width: 100%; font-family: Inter, system-ui, sans-serif; font-size: 19px; color: #1B2226; background: #F6F4EF; overflow: hidden">
+<div class="page" style="width: 100%; font-family: Inter, system-ui, sans-serif; font-size: 19px; color: #1B2226; background: #F6F4EF; overflow: hidden; display: flex; flex-direction: column">
 
 <!-- ===== HERO ===== -->
-<section id="hero" style="position: relative; min-height: 920px; padding: 24px 32px 48px; color: #F3F1EC; background: radial-gradient(60% 50% at 15% 10%, rgba(62,108,140,.35), transparent 70%), radial-gradient(50% 45% at 90% 30%, rgba(94,156,152,.18), transparent 70%), radial-gradient(60% 40% at 50% 100%, rgba(201,161,90,.18), transparent 70%), #0A1218">
+<section id="hero" style="position: relative; min-height: 820px; padding: 24px 32px 48px; color: #F3F1EC; background: radial-gradient(60% 50% at 15% 10%, rgba(62,108,140,.35), transparent 70%), radial-gradient(50% 45% at 90% 30%, rgba(94,156,152,.18), transparent 70%), radial-gradient(60% 40% at 50% 100%, rgba(201,161,90,.18), transparent 70%), #0A1218">
 <canvas id="steam" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none"></canvas>
 
 <header style="position: relative; z-index: 3; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap">
@@ -84,30 +84,31 @@
 </header>
 
 <div class="stage" style="position: relative; z-index: 2; max-width: 1360px; margin: 56px auto 0; height: 580px; display: flex; align-items: center; justify-content: center">
-<div class="side floatL glass" style="position: absolute; left: 0; top: 80px; width: 236px; height: 300px; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; padding: 24px">
-<div class="holo" style="opacity: .5"></div><div class="sheen"></div>
-<span class="serif" style="position: relative; font-size: 46px; line-height: 1; color: #F3E3BF">−95 %</span>
-<span style="position: relative; font-size: 17px; color: #F0F2F3; margin-top: 8px; line-height: 1.4">Wasser gegenüber der Nassreinigung</span>
+<div class="side floatL glass" style="position: absolute; left: 0; top: 60px; width: 250px; height: 340px; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; gap: 12px; padding: 14px">
+<div class="sheen"></div>
+<div style="position: relative; width: 100%; height: 260px; border-radius: 14px; border: 1.5px dashed rgba(226,194,133,.55); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 16px; color: #F3E3BF"><img src="assets/img/produkt.png" alt="Medeco Microcleaner" onerror="this.remove()" class="ph-img" style="object-fit: contain"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#E2C285" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m21 17-5-5-9 7"/></svg><span style="font-weight: 700; font-size: 16px">Produktfoto</span><span style="font-size: 14px; color: #C3CBD0">Microcleaner mit Wagen, freigestellt</span></div>
+<span style="position: relative; font-size: 15px; font-weight: 600; color: #F0F2F3; text-align: center">Medeco Microcleaner</span>
 </div>
 <div class="side floatR glass" style="position: absolute; right: 0; top: 150px; width: 236px; height: 300px; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; padding: 24px">
 <div class="holo" style="opacity: .45; animation-delay: -8s"></div><div class="sheen" style="animation-delay: -4s"></div>
 <span class="serif" style="position: relative; font-size: 40px; line-height: 1; color: #F3E3BF">30–50 %</span>
 <span style="position: relative; font-size: 17px; color: #F0F2F3; margin-top: 8px; line-height: 1.4">weniger Reinigungszeit</span>
 </div>
-<div class="floatC glass heroCard" style="position: relative; width: min(860px, 100%); aspect-ratio: 16 / 10; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 44px">
+<div class="floatC glass heroCard" style="position: relative; width: min(860px, 100%); min-height: 470px; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 48px 44px">
 <div class="holo"></div>
 <div style="position: absolute; inset: 0; background: radial-gradient(75% 65% at 50% 50%, rgba(10,18,24,.35), rgba(10,18,24,.78))"></div>
 <div class="sheen"></div>
 <span style="position: relative; font-size: 16px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #E8D3A8">Für Gastronomie &amp; Hotellerie in Salzburg, OÖ &amp; NÖ</span>
-<h1 class="serif dh" style="position: relative; margin: 20px 0 0; font-size: 70px; line-height: 1.05; color: #FFFFFF">Hygienisch sauber.<br><span style="color: #F3E3BF">Ganz ohne Chemie.</span></h1>
-<p style="position: relative; margin: 24px 0 0; max-width: 600px; font-size: 21px; line-height: 1.55; color: #F0F2F3">Mikrotrockendampf mit über 180 °C reinigt Küche, Gastraum und Zimmer – nur mit Wasser und Strom.</p>
+<h1 id="hero-title" class="serif dh" style="position: relative; margin: 20px 0 0; font-size: 70px; line-height: 1.05; color: #FFFFFF">Hygienisch sauber.<br><span style="color: #F3E3BF">Ganz ohne Chemie.</span></h1>
+<p id="hero-sub" style="position: relative; margin: 24px 0 0; max-width: 600px; font-size: 21px; line-height: 1.55; color: #F0F2F3">Mikrotrockendampf mit über 180 °C reinigt Küche, Gastraum und Zimmer – nur mit Wasser und Strom.</p>
+<div style="position: relative; margin-top: 30px; display: flex; gap: 14px; flex-wrap: wrap; justify-content: center">
+<a href="#anfrage" class="btn">Kostenlose Vorführung vereinbaren →</a>
+<a href="#rueckruf" class="btn2" style="color: #FFFFFF">Rückruf anfordern</a>
+</div>
+<span style="position: relative; margin-top: 16px; font-size: 16px; color: #C3CBD0">Kostenlos und unverbindlich · Kauf, Miete oder Leasing ab [X] € im Monat</span>
 </div>
 </div>
 
-<div class="heroList" style="position: absolute; z-index: 3; left: 32px; bottom: 48px; display: flex; flex-direction: column; gap: 16px">
-<a href="#anfrage" class="btn">Kostenlose Vorführung vereinbaren →</a>
-<span style="font-size: 16px; color: #C3CBD0">Kostenlos · unverbindlich · direkt in Ihrem Betrieb in Salzburg, OÖ oder NÖ</span>
-</div>
 <div class="side" style="position: absolute; z-index: 3; right: 32px; bottom: 50px; display: flex; flex-direction: column; gap: 4px; align-items: flex-end; font-size: 16px; color: #C3CBD0">
 <span>Lieber persönlich sprechen?</span>
 <a href="tel:+43000000000" style="font-size: 22px; font-weight: 700; color: #FFFFFF; text-decoration: none">[+43 TELEFON]</a>
@@ -115,10 +116,10 @@
 </section>
 
 <!-- ===== VERTRAUEN ===== -->
-<section style="background: #FFFFFF; border-bottom: 1px solid #E3DED3">
+<section class="trust" style="background: #FFFFFF; border-bottom: 1px solid #E3DED3">
 <div class="g4" style="max-width: 1240px; margin: 0 auto; padding: 32px 24px">
-<div style="display: flex; gap: 14px; align-items: center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#9A6B1F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M9 3h6M10 3v6L4 19a2 2 0 0 0 1.7 3h12.6a2 2 0 0 0 1.7-3L14 9V3"/><path d="M7 15h10"/></svg><span style="font-size: 17px; line-height: 1.4">Keimreduktion von <strong>akkreditierten Laboren</strong> bestätigt</span></div>
-<div style="display: flex; gap: 14px; align-items: center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#9A6B1F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 3 3 7v5c0 5 4 8 9 9 5-1 9-4 9-9V7z"/><path d="m9 12 2 2 4-4"/></svg><span style="font-size: 17px; line-height: 1.4">Laut Hersteller empfohlen von den <strong>Lebensmittelkontrolleuren</strong></span></div>
+<div style="display: flex; gap: 14px; align-items: center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#9A6B1F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M9 3h6M10 3v6L4 19a2 2 0 0 0 1.7 3h12.6a2 2 0 0 0 1.7-3L14 9V3"/><path d="M7 15h10"/></svg><span style="font-size: 17px; line-height: 1.4">Keimreduktion laut <strong>Prüfberichten akkreditierter Labore</strong></span></div>
+<div style="display: flex; gap: 14px; align-items: center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#9A6B1F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 3 3 7v5c0 5 4 8 9 9 5-1 9-4 9-9V7z"/><path d="m9 12 2 2 4-4"/></svg><span style="font-size: 17px; line-height: 1.4"><strong>Kauf, Miete oder Leasing</strong> – passend zu Ihrem Betrieb</span></div>
 <div style="display: flex; gap: 14px; align-items: center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#9A6B1F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span style="font-size: 17px; line-height: 1.4"><strong>Vor Ort in Salzburg, OÖ &amp; NÖ</strong> – Vorführung, Einschulung und Service</span></div>
 <div style="display: flex; gap: 14px; align-items: center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#9A6B1F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span style="font-size: 17px; line-height: 1.4"><strong>Persönlicher Ansprechpartner</strong> – kein Callcenter</span></div>
 </div>
@@ -130,19 +131,19 @@
 <div class="sec" style="position: relative; max-width: 1360px; margin: 0 auto; padding: 110px 32px 120px; display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center">
 <span class="rv" style="font-size: 15px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #E2C285">Im Einsatz</span>
 <h2 class="serif dh2 rv" style="margin: 0; font-size: 46px; line-height: 1.1">Sehen Sie den Microcleaner <span style="color: #F3E3BF">in Aktion.</span></h2>
-<p class="rv" style="margin: 0; max-width: 680px; font-size: 20px; line-height: 1.6; color: #D7DDE0">Zwei Minuten aus einem echten Gastronomiebetrieb [in Salzburg/OÖ/NÖ] – Dunstabzug, Fliesenfugen und Polster.</p>
+<p class="rv" style="margin: 0; max-width: 680px; font-size: 20px; line-height: 1.6; color: #D7DDE0">Aus einem echten Gastronomiebetrieb [Ort] – Dunstabzug, Fliesenfugen und Polster.</p>
 
 <!-- Bühne -->
 <div class="rv stage" style="position: relative; width: 100%; height: 640px; margin-top: 30px; display: flex; align-items: center; justify-content: center">
 <div class="side floatL glass" style="position: absolute; left: 0; top: 90px; width: 220px; height: 300px; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; padding: 22px; text-align: left">
 <div class="holo" style="opacity: .5; animation-delay: -5s"></div><div class="sheen"></div>
-<span class="serif" style="position: relative; font-size: 40px; line-height: 1; color: #F3E3BF">180 °C</span>
-<span style="position: relative; font-size: 17px; color: #F0F2F3; margin-top: 8px; line-height: 1.4">Mikrotrockendampf löst Fett in Sekunden</span>
+<span class="serif" style="position: relative; font-size: 30px; line-height: 1.1; color: #F3E3BF">Echter Betrieb</span>
+<span style="position: relative; font-size: 17px; color: #F0F2F3; margin-top: 8px; line-height: 1.4">Gefilmt in einer Profiküche [Ort]</span>
 </div>
 <div class="side floatR glass" style="position: absolute; right: 0; top: 170px; width: 220px; height: 300px; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; padding: 22px; text-align: left">
 <div class="holo" style="opacity: .45; animation-delay: -12s"></div><div class="sheen" style="animation-delay: -5s"></div>
-<span class="serif" style="position: relative; font-size: 40px; line-height: 1; color: #F3E3BF">0 Chemie</span>
-<span style="position: relative; font-size: 17px; color: #F0F2F3; margin-top: 8px; line-height: 1.4">Keine Rückstände auf Arbeitsflächen</span>
+<span class="serif" style="position: relative; font-size: 30px; line-height: 1.1; color: #F3E3BF">Ungeschnitten</span>
+<span style="position: relative; font-size: 17px; color: #F0F2F3; margin-top: 8px; line-height: 1.4">Das Ergebnis so, wie Sie es live sehen</span>
 </div>
 
 <div class="floatC glass" style="position: relative; width: min(900px, 100%); aspect-ratio: 16 / 9; border-radius: 22px; overflow: hidden; padding: 0">
@@ -151,11 +152,11 @@
 <img src="assets/video/poster.jpg" alt="" class="poster-img" onerror="this.remove()">
 <div style="position: absolute; inset: 0; background: radial-gradient(70% 70% at 50% 50%, rgba(10,18,24,.2), rgba(10,18,24,.78))"></div>
 <div class="sheen"></div>
-<button type="button" id="video-play" aria-label="Video abspielen" style="position: absolute; left: 50%; top: 50%; width: 120px; height: 120px; margin: -60px 0 0 -60px; border-radius: 50%; border: 2px solid #E2C285; background: rgba(10,18,24,.55); cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 10px rgba(226,194,133,.10), 0 0 50px rgba(226,194,133,.45)">
+<button type="button" id="video-play" class="playbtn" aria-label="Video abspielen" style="position: absolute; left: 50%; top: 50%; width: 120px; height: 120px; margin: -60px 0 0 -60px; border-radius: 50%; border: 2px solid #E2C285; background: rgba(10,18,24,.55); cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 10px rgba(226,194,133,.10), 0 0 50px rgba(226,194,133,.45)">
 <svg width="40" height="40" viewBox="0 0 24 24" fill="#F3E3BF" aria-hidden="true" style="margin-left: 6px"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>
 </button>
-<div style="position: absolute; left: 0; right: 0; bottom: 22px; display: flex; justify-content: center; gap: 12px; font-size: 16px; color: #F0F2F3">
-<span>Video ansehen</span><span style="color: #AEB8BE">·</span><span>ca. 2 Minuten</span><span style="color: #AEB8BE">·</span><span>mit Untertiteln</span>
+<div class="vmeta" style="position: absolute; left: 0; right: 0; bottom: 22px; display: flex; justify-content: center; gap: 12px; font-size: 16px; color: #F0F2F3">
+<span>Video ansehen</span>
 </div>
 </div>
 <div id="video-player" hidden style="position: absolute; inset: 0; background: #000000">
@@ -190,9 +191,9 @@
 <h2 class="serif dh2 rv" style="margin: 0; font-size: 46px; line-height: 1.1; max-width: 900px">Fett, Kalk und Keime – <span style="color: #7A5212">in Sekunden gelöst.</span></h2>
 <p class="rv" style="margin: 0; max-width: 700px; font-size: 20px; line-height: 1.6; color: #4A555C">Verschieben Sie den Regler: eine Küchenfuge vor und nach einem Durchgang mit Mikrotrockendampf – ohne Reinigungsmittel.</p>
 <div class="rv" style="position: relative; width: min(1000px, 100%); aspect-ratio: 16 / 9; border-radius: 18px; overflow: hidden; border: 1px solid #D8D2C4; box-shadow: 0 30px 80px rgba(30,25,15,.18)">
-<div class="clean" style="position: absolute; inset: 0"></div>
+<div class="clean" style="position: absolute; inset: 0"><img src="assets/img/nachher.jpg" alt="Nachher" onerror="this.remove()" class="ph-img"></div>
 <span class="steamwisp" style="left: 62%; top: 55%"></span><span class="steamwisp" style="left: 76%; top: 40%; animation-delay: -1.7s"></span><span class="steamwisp" style="left: 86%; top: 60%; animation-delay: -3.2s"></span>
-<div class="dirty" style="position: absolute; inset: 0; clip-path: inset(0 50% 0 0)" id="ba-dirty"></div>
+<div class="dirty" style="position: absolute; inset: 0; clip-path: inset(0 50% 0 0)" id="ba-dirty"><img src="assets/img/vorher.jpg" alt="Vorher" onerror="this.remove()" class="ph-img"></div>
 <div class="ba-move" style="position: absolute; top: 0; bottom: 0; left: 50%; width: 4px; margin-left: -2px; background: #FFFFFF; box-shadow: 0 0 12px rgba(0,0,0,.35); pointer-events: none"></div>
 <div class="ba-move" style="position: absolute; top: 50%; left: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: #FFFFFF; box-shadow: 0 6px 20px rgba(0,0,0,.3); display: flex; align-items: center; justify-content: center; pointer-events: none">
 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1B2226" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6-6 6 6 6M15 6l6 6-6 6"/></svg>
@@ -240,6 +241,19 @@
 <span style="font-size: 16px; color: #4A555C">Ihr persönlicher Ansprechpartner für Salzburg, Oberösterreich und Niederösterreich</span>
 <a href="tel:+43000000000" style="font-size: 20px; font-weight: 700; text-decoration: none; color: #7A5212">[+43 TELEFON]</a>
 </div>
+</div>
+<div id="rueckruf" class="card" style="padding: 24px; display: flex; flex-direction: column; gap: 14px; border: 2px solid #D9B26A">
+<span class="serif" style="font-size: 22px; line-height: 1.2">Lieber zurückgerufen werden?</span>
+<span style="font-size: 17px; color: #4A555C; line-height: 1.5">Nur Ihre Telefonnummer – wir melden uns innerhalb von 24 Stunden.</span>
+<form id="cb-form" method="post" action="#" novalidate style="display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-end">
+<input type="hidden" name="_subject" value="Rückruf-Wunsch – dampfstattchemie.at">
+<input type="hidden" name="art" value="Rückruf">
+<label class="lbl" style="flex: 1 1 220px">Telefonnummer<input required type="tel" name="rueckruf_telefon" autocomplete="tel" class="field"></label>
+<button type="submit" class="btn" style="flex: 1 1 200px">Rückruf anfordern</button>
+</form>
+<span id="cb-done" hidden role="status" style="font-size: 18px; font-weight: 600; color: #2E7D4F">Danke! Wir rufen Sie innerhalb von 24 Stunden zurück.</span>
+<a href="https://wa.me/43000000000?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20eine%20Vorf%C3%BChrung%20des%20Microcleaners." target="_blank" rel="noopener" class="btn2" style="color: #1F6B45; min-height: 54px; font-size: 17px">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F6B45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Per WhatsApp schreiben</a>
 </div>
 </div>
 
@@ -326,19 +340,6 @@ Ich bin einverstanden, dass meine Angaben zur Terminvereinbarung verwendet werde
 </div>
 </section>
 
-<!-- ===== ZAHLEN ===== -->
-<section style="background: #FFFFFF">
-<div class="sec" style="max-width: 1240px; margin: 0 auto; padding: 100px 24px; display: flex; flex-direction: column; gap: 44px">
-<h2 class="serif dh2 rv" style="margin: 0; font-size: 40px; line-height: 1.15; text-align: center">Die Technik in Zahlen</h2>
-<div class="g4">
-<div class="rv" style="display: flex; flex-direction: column; gap: 10px; padding: 8px 20px; border-left: 3px solid #C8902F"><span class="serif" style="font-size: 34px; line-height: 1.1; color: #7A5212">über 180 °C</span><span style="font-size: 18px; color: #4A555C; line-height: 1.45">Dampftemperatur – Hitze statt Chemie</span></div>
-<div class="rv" style="display: flex; flex-direction: column; gap: 10px; padding: 8px 20px; border-left: 3px solid #C8902F"><span class="serif" style="font-size: 34px; line-height: 1.1; color: #7A5212">über 9 bar</span><span style="font-size: 18px; color: #4A555C; line-height: 1.45">Druck – löst Fett aus Fugen und Ecken</span></div>
-<div class="rv" style="display: flex; flex-direction: column; gap: 10px; padding: 8px 20px; border-left: 3px solid #C8902F"><span class="serif" style="font-size: 34px; line-height: 1.1; color: #7A5212">5 %</span><span style="font-size: 18px; color: #4A555C; line-height: 1.45">Restfeuchte – Flächen sind sofort trocken</span></div>
-<div class="rv" style="display: flex; flex-direction: column; gap: 10px; padding: 8px 20px; border-left: 3px solid #C8902F"><span class="serif" style="font-size: 34px; line-height: 1.1; color: #7A5212">ca. 2,5 %</span><span style="font-size: 18px; color: #4A555C; line-height: 1.45">des üblichen Wasserverbrauchs</span></div>
-</div>
-</div>
-</section>
-
 <!-- ===== RECHNER ===== -->
 <section id="rechner">
 <div class="sec" style="max-width: 1240px; margin: 0 auto; padding: 110px 24px">
@@ -380,17 +381,22 @@ Ich bin einverstanden, dass meine Angaben zur Terminvereinbarung verwendet werde
 <!-- ===== TECHNIK (dunkle Szene) ===== -->
 <section id="technik" style="position: relative; color: #F3F1EC; background: radial-gradient(40% 45% at 50% 45%, rgba(201,161,90,.16), transparent 70%), #0A1218">
 <span class="dot" style="left: 18%; top: 22%"></span><span class="dot" style="left: 26%; top: 64%; animation-delay: -1s"></span><span class="dot" style="left: 72%; top: 30%; animation-delay: -2s"></span><span class="dot" style="left: 80%; top: 70%; animation-delay: -.5s"></span><span class="dot" style="left: 60%; top: 82%; animation-delay: -1.6s"></span><span class="dot" style="left: 38%; top: 14%; animation-delay: -2.4s"></span>
-<div class="sec" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 120px 24px; display: flex; flex-direction: column; align-items: center; gap: 36px; text-align: center">
+<div class="sec" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 110px 24px; display: flex; flex-direction: column; align-items: center; gap: 40px; text-align: center">
 <span class="rv" style="font-size: 15px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #E2C285">So funktioniert es</span>
 <h2 class="serif dh2 rv" style="margin: 0; font-size: 46px; line-height: 1.1">Wasser und Strom. <span style="color: #F3E3BF">Sonst nichts.</span></h2>
-<svg class="rv" viewBox="0 0 400 420" width="300" height="315" role="img" aria-label="Leuchtende Dampfschleife unter einem Ring">
-<defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4DA"/><stop offset=".5" stop-color="#E2C285"/><stop offset="1" stop-color="#B07A22"/></linearGradient></defs>
-<path d="M200 110 C 280 140 290 220 200 260 C 110 300 120 390 200 395 C 280 390 290 300 200 260 C 110 220 120 140 200 110" fill="none" stroke="rgba(226,194,133,.2)" stroke-width="2"/>
-<path class="trail glow" d="M200 110 C 280 140 290 220 200 260 C 110 300 120 390 200 395 C 280 390 290 300 200 260 C 110 220 120 140 200 110" fill="none" stroke="url(#gt)" stroke-width="3.5" stroke-linecap="round"/>
-<circle cx="200" cy="66" r="44" fill="rgba(10,18,24,.8)" stroke="url(#gt)" stroke-width="3" class="glow"/>
-<path d="M200 44 C 200 44 182 66 182 78 a18 18 0 0 0 36 0 C 218 66 200 44 200 44 Z" fill="none" stroke="#F3E3BF" stroke-width="2.4" stroke-linejoin="round"/>
-</svg>
-<p class="rv" style="margin: 0; max-width: 720px; font-size: 20px; line-height: 1.65; color: #D7DDE0">Der Microcleaner erzeugt trockenen Mikrodampf mit über 180 °C und über 9 bar. Schmutz und Fett lösen sich, Keimen wird der Nährboden entzogen. Weil der Dampf nur 5 % Feuchtigkeit enthält, eignet er sich auch für Holz, Polster, Leder und Elektronik.</p>
+<div class="techgrid rv" style="width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: center; text-align: left">
+<div class="glass" style="border-radius: 20px; padding: 16px; height: 420px"><div style="position: relative; width: 100%; height: 100%; border-radius: 14px; border: 1.5px dashed rgba(226,194,133,.55); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 16px; color: #F3E3BF"><img src="assets/img/produkt-einsatz.jpg" alt="Microcleaner im Einsatz in einer Profiküche" onerror="this.remove()" class="ph-img"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#E2C285" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m21 17-5-5-9 7"/></svg><span style="font-weight: 700; font-size: 16px">Produktfoto im Einsatz</span><span style="font-size: 14px; color: #C3CBD0">Microcleaner an Dunstabzug oder Herd, Querformat</span></div></div>
+<div style="display: flex; flex-direction: column; gap: 26px">
+<p style="margin: 0; font-size: 20px; line-height: 1.65; color: #D7DDE0">Der Microcleaner erzeugt trockenen Mikrodampf. Schmutz und Fett lösen sich, laut Hersteller wird Keimen dabei der Nährboden entzogen. Weil der Dampf nur wenig Feuchtigkeit enthält, eignet er sich auch für Holz, Polster, Leder und Elektronik.</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 6px; padding-left: 16px; border-left: 3px solid #C8902F"><span class="serif" style="font-size: 30px; line-height: 1.1; color: #F3E3BF">über 180 °C</span><span style="font-size: 17px; color: #C3CBD0">Dampftemperatur</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px; padding-left: 16px; border-left: 3px solid #C8902F"><span class="serif" style="font-size: 30px; line-height: 1.1; color: #F3E3BF">über 9 bar</span><span style="font-size: 17px; color: #C3CBD0">Druck – löst Fett aus Fugen</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px; padding-left: 16px; border-left: 3px solid #C8902F"><span class="serif" style="font-size: 30px; line-height: 1.1; color: #F3E3BF">5 %</span><span style="font-size: 17px; color: #C3CBD0">Restfeuchte – sofort trocken</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px; padding-left: 16px; border-left: 3px solid #C8902F"><span class="serif" style="font-size: 30px; line-height: 1.1; color: #F3E3BF">ca. 2,5 %</span><span style="font-size: 17px; color: #C3CBD0">des üblichen Wasserverbrauchs</span></div>
+</div>
+<span style="font-size: 14px; color: #AEB8BE">Alle Werte laut Herstellerangaben.</span>
+</div>
+</div>
 <div class="g3" style="width: 100%; text-align: left">
 <div class="glass rv" style="border-radius: 16px; padding: 26px; display: flex; gap: 18px; align-items: center"><span class="serif" style="font-size: 44px; color: #E2C285">1</span><span style="font-size: 19px; line-height: 1.45">Wasser einfüllen und Gerät einschalten</span></div>
 <div class="glass rv" style="border-radius: 16px; padding: 26px; display: flex; gap: 18px; align-items: center"><span class="serif" style="font-size: 44px; color: #E2C285">2</span><span style="font-size: 19px; line-height: 1.45">Mit Düse oder Tuchaufsatz über die Fläche</span></div>
@@ -446,39 +452,39 @@ Ich bin einverstanden, dass meine Angaben zur Terminvereinbarung verwendet werde
 <div class="sec" style="max-width: 1080px; margin: 0 auto; padding: 110px 24px; display: flex; flex-direction: column; gap: 40px">
 <h2 class="serif dh2 rv" style="margin: 0; font-size: 40px; line-height: 1.15; text-align: center">Der Vergleich</h2>
 <div class="rv" style="overflow-x: auto; border-radius: 16px; border: 1px solid #E3DED3">
-<div style="min-width: 680px">
-<div class="cmp" style="background: #0F1A21; color: #FFFFFF; font-size: 17px; font-weight: 700">
+<div class="cmpwrap" style="min-width: 680px">
+<div class="cmp cmphead" style="background: #0F1A21; color: #FFFFFF; font-size: 17px; font-weight: 700">
 <div style="padding: 20px 24px"></div><div style="padding: 20px 24px">Herkömmliche Reinigung</div><div style="padding: 20px 24px; color: #F3E3BF">Medeco Microcleaner</div>
 </div>
 <div class="cmp" style="border-top: 1px solid #E3DED3; font-size: 18px">
 <div style="padding: 20px 24px; font-weight: 700">Reinigungsmittel</div>
-<div style="padding: 20px 24px; color: #5A6268">Laufender Einkauf</div>
-<div style="padding: 20px 24px; font-weight: 600; background: #FBF7EE">✓ Keine – nur Wasser</div>
+<div class="ca" style="padding: 20px 24px; color: #5A6268">Laufender Einkauf</div>
+<div class="cb" style="padding: 20px 24px; font-weight: 600; background: #FBF7EE">✓ Keine – nur Wasser</div>
 </div>
 <div class="cmp" style="border-top: 1px solid #E3DED3; font-size: 18px">
 <div style="padding: 20px 24px; font-weight: 700">Wasserverbrauch</div>
-<div style="padding: 20px 24px; color: #5A6268">Eimer, Schlauch, Spritzwasser</div>
-<div style="padding: 20px 24px; font-weight: 600; background: #FBF7EE">✓ Rund 2,5 % davon</div>
+<div class="ca" style="padding: 20px 24px; color: #5A6268">Eimer, Schlauch, Spritzwasser</div>
+<div class="cb" style="padding: 20px 24px; font-weight: 600; background: #FBF7EE">✓ Rund 2,5 % davon</div>
 </div>
 <div class="cmp" style="border-top: 1px solid #E3DED3; font-size: 18px">
 <div style="padding: 20px 24px; font-weight: 700">Rückstände</div>
-<div style="padding: 20px 24px; color: #5A6268">Chemiefilm auf Flächen</div>
-<div style="padding: 20px 24px; font-weight: 600; background: #FBF7EE">✓ Rückstandsfrei</div>
+<div class="ca" style="padding: 20px 24px; color: #5A6268">Chemiefilm auf Flächen</div>
+<div class="cb" style="padding: 20px 24px; font-weight: 600; background: #FBF7EE">✓ Rückstandsfrei</div>
 </div>
 <div class="cmp" style="border-top: 1px solid #E3DED3; font-size: 18px">
 <div style="padding: 20px 24px; font-weight: 700">Trocknung</div>
-<div style="padding: 20px 24px; color: #5A6268">Nachwischen und warten</div>
-<div style="padding: 20px 24px; font-weight: 600; background: #FBF7EE">✓ Sofort trocken</div>
+<div class="ca" style="padding: 20px 24px; color: #5A6268">Nachwischen und warten</div>
+<div class="cb" style="padding: 20px 24px; font-weight: 600; background: #FBF7EE">✓ Sofort trocken</div>
 </div>
 <div class="cmp" style="border-top: 1px solid #E3DED3; font-size: 18px">
 <div style="padding: 20px 24px; font-weight: 700">Zeitaufwand</div>
-<div style="padding: 20px 24px; color: #5A6268">Einweichen und Schrubben</div>
-<div style="padding: 20px 24px; font-weight: 600; background: #FBF7EE">✓ 30–50 % schneller</div>
+<div class="ca" style="padding: 20px 24px; color: #5A6268">Einweichen und Schrubben</div>
+<div class="cb" style="padding: 20px 24px; font-weight: 600; background: #FBF7EE">✓ 30–50 % schneller</div>
 </div>
 <div class="cmp" style="border-top: 1px solid #E3DED3; font-size: 18px">
 <div style="padding: 20px 24px; font-weight: 700">Mitarbeiter</div>
-<div style="padding: 20px 24px; color: #5A6268">Kontakt mit Chemikalien</div>
-<div style="padding: 20px 24px; font-weight: 600; background: #FBF7EE">✓ Kein Chemiekontakt</div>
+<div class="ca" style="padding: 20px 24px; color: #5A6268">Kontakt mit Chemikalien</div>
+<div class="cb" style="padding: 20px 24px; font-weight: 600; background: #FBF7EE">✓ Kein Chemiekontakt</div>
 </div>
 </div>
 </div>
@@ -499,8 +505,35 @@ Ich bin einverstanden, dass meine Angaben zur Terminvereinbarung verwendet werde
 </div>
 </section>
 
-<!-- ===== STIMMEN ===== -->
-<section style="background: #EFEBE2">
+<!-- ===== ÜBER UNS ===== -->
+<section id="ueber-uns">
+<div class="sec techgrid" style="max-width: 1240px; margin: 0 auto; padding: 110px 24px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center">
+<div class="rv" style="display: flex; flex-direction: column; gap: 22px">
+<span class="kicker">Über uns</span>
+<h2 class="serif dh2" style="margin: 0; font-size: 40px; line-height: 1.15">Persönlich für Sie da – <span style="color: #7A5212">vom ersten Anruf bis zum Service.</span></h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3B454B">[2–3 Sätze in Ihren Worten: Wer Sie sind, wie lange Sie mit Gastronomie und Hotellerie zu tun haben und warum Sie sich für den Microcleaner entschieden haben.]</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 18px">
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9A6B1F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg>Autorisierter Vertriebspartner der Medeco Cleantec GmbH</li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9A6B1F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg>Vorführung, Einschulung und Service in Salzburg, Ober- und Niederösterreich</li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9A6B1F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg>Ein fester Ansprechpartner – kein Callcenter</li>
+</ul>
+</div>
+<div class="rv" style="display: flex; flex-direction: column; gap: 18px">
+<div class="card" style="padding: 26px; display: flex; gap: 20px; align-items: center">
+<div style="width: 112px; height: 112px; border-radius: 50%; flex: none; background: #E9E3D6; border: 1.5px dashed #B9B2A4; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #6B6458; text-align: center">[Foto]</div>
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 700; font-size: 20px">[Vorname Nachname]</span><span style="font-size: 17px; color: #4A555C">[Rolle, z. B. Beratung und Vorführung]</span><span style="font-size: 16px; color: #4A555C">[Region, z. B. Salzburg und Oberösterreich]</span></div>
+</div>
+<div class="card" style="padding: 26px; display: flex; gap: 20px; align-items: center">
+<div style="width: 112px; height: 112px; border-radius: 50%; flex: none; background: #E9E3D6; border: 1.5px dashed #B9B2A4; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #6B6458; text-align: center">[Foto]</div>
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 700; font-size: 20px">[Vorname Nachname]</span><span style="font-size: 17px; color: #4A555C">[Rolle, z. B. Beratung und Vorführung]</span><span style="font-size: 16px; color: #4A555C">[Region, z. B. Salzburg und Oberösterreich]</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== STIMMEN (ausgeblendet, bis echte Kundenstimmen vorliegen) ===== -->
+<!-- Kundenstimmen: Attribut hidden entfernen, sobald echte Stimmen eingetragen sind -->
+<section id="stimmen" hidden style="background: #EFEBE2">
 <div class="sec" style="max-width: 1240px; margin: 0 auto; padding: 110px 24px; display: flex; flex-direction: column; gap: 40px">
 <div class="rv" style="display: flex; flex-direction: column; gap: 14px">
 <span class="kicker">Erfahrungen</span>
@@ -547,7 +580,7 @@ Ich bin einverstanden, dass meine Angaben zur Terminvereinbarung verwendet werde
 <summary>
 <span>Ersetzt der Dampf wirklich Reinigungs- und Desinfektionsmittel?</span><span class="faq-sign" aria-hidden="true">+</span>
 </summary>
-<p style="margin: 0; padding: 0 26px 24px; font-size: 18px; line-height: 1.7; color: #3B454B">Ja, für die gereinigten Flächen. Der Mikrotrockendampf wirkt über Temperatur (über 180 °C) und Druck (über 9 bar). Akkreditierte, unabhängige Labore haben die Keimreduktion bestätigt. Die Prüfberichte legen wir Ihnen bei der Vorführung vor.</p>
+<p style="margin: 0; padding: 0 26px 24px; font-size: 18px; line-height: 1.7; color: #3B454B">Laut Herstellerangaben ja – für die gereinigten Flächen. Der Mikrotrockendampf wirkt über Temperatur (über 180 °C) und Druck (über 9 bar); akkreditierte, unabhängige Labore haben die Keimreduktion bestätigt. Die Prüfberichte legen wir Ihnen bei der Vorführung vor.</p>
 </details>
 <details class="card faq" style="border-radius: 14px">
 <summary>
