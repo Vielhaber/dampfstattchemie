@@ -1,6 +1,6 @@
 # dampfstattchemie.at – Landingpage
 
-Landingpage für den Vertrieb der Medeco-Cleantec-Microcleaner (Mikrotrockendampf) an Gastronomie und Hotellerie in Salzburg, Oberösterreich und Niederösterreich. Ziel der Seite: Anfragen für eine **kostenlose Vorführung** über Google Ads.
+Landingpage für den Vertrieb der MediCleanTEC-Mikrotrockendampf-Geräte als Partner der Green Vision Group an Gastronomie und Hotellerie in Salzburg, Oberösterreich und Niederösterreich. Ziel der Seite: Anfragen für eine **kostenlose Vorführung** über Google Ads.
 
 Reines HTML, CSS und JavaScript – **kein Build-Schritt, keine Abhängigkeiten**. Läuft auf GitHub Pages, Netlify, Vercel oder jedem Webhosting.
 
@@ -104,6 +104,6 @@ Texte stehen in `HEADLINES` in `assets/js/main.js`.
 
 ## Hinweise
 
-- Medeco Cleantec und Microcleaner sind Marken der Medeco Cleantec GmbH, Rosenheim. Die Nutzung von Name und Bildmaterial mit dem Hersteller abstimmen.
-- Alle Produktkennzahlen (über 180 °C, über 9 bar, 5 % Restfeuchte, ca. 2,5 % Wasserverbrauch, 30–50 % Zeitersparnis) stammen aus Herstellerangaben.
+- MediCleanTEC und Thermostar sind Marken ihrer jeweiligen Rechteinhaber. Bild- und Videomaterial der Green Vision Group nur mit deren Freigabe verwenden.
+- Alle Produktkennzahlen (über 180 °C, bis zu 9 bar, unter 5 % Wasseranteil, 30–50 % Zeitersparnis) stammen aus Angaben der Green Vision Group.
 - Barrierearm umgesetzt: große Schrift, echte Buttons und Formularfelder, Tastaturbedienung, „Bewegung reduzieren“ wird respektiert.

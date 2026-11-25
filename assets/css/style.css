@@ -65,7 +65,7 @@ input,select,textarea,button{font:inherit}
 .cmp>div{padding:4px 18px !important}
 .cmp .ca::before{content:"Herkömmlich: ";font-weight:600;color:#3B454B}
 .cmp .cb{background:transparent !important}
-.cmp .cb::before{content:"Microcleaner: "}
+.cmp .cb::before{content:"MediCleanTEC: "}
 .vmeta{font-size:14px !important;bottom:12px !important}
 .playbtn{width:88px !important;height:88px !important;margin:-44px 0 0 -44px !important}
 .techgrid{grid-template-columns:minmax(0,1fr) !important}
