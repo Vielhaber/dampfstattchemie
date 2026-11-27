@@ -1,4 +1,4 @@
-/* dampfstattchemie.at – Landingpage
+/* mikrodampf.at – Landingpage
  * Reines JavaScript, keine Abhängigkeiten.
  * ------------------------------------------------------------------
  * KONFIGURATION – vor dem Livegang anpassen
@@ -189,7 +189,7 @@ function buildBooking() {
         const res = await fetch(CONFIG.formEndpoint, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
         if (!res.ok) throw new Error('HTTP ' + res.status);
       } else {
-        console.warn('[dampfstattchemie] Demo-Modus: CONFIG.formEndpoint ist leer, Anfrage wurde NICHT verschickt.');
+        console.warn('[mikrodampf] Demo-Modus: CONFIG.formEndpoint ist leer, Anfrage wurde NICHT verschickt.');
       }
       $('#booking').hidden = true;
       const done = $('#booking-done');
@@ -223,7 +223,7 @@ function initCallback() {
         const res = await fetch(CONFIG.formEndpoint, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
         if (!res.ok) throw new Error('HTTP ' + res.status);
       } else {
-        console.warn('[dampfstattchemie] Demo-Modus: Rückruf wurde NICHT verschickt.');
+        console.warn('[mikrodampf] Demo-Modus: Rückruf wurde NICHT verschickt.');
       }
       form.hidden = true;
       $('#cb-done').hidden = false;

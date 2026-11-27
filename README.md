@@ -1,4 +1,4 @@
-# dampfstattchemie.at – Landingpage
+# mikrodampf.at – Landingpage
 
 Landingpage für den Vertrieb der MediCleanTEC-Mikrotrockendampf-Geräte als Partner der Green Vision Group an Gastronomie und Hotellerie in Salzburg, Oberösterreich und Niederösterreich. Ziel der Seite: Anfragen für eine **kostenlose Vorführung** über Google Ads.
 
@@ -20,22 +20,22 @@ robots.txt, sitemap.xml
 
 ## Veröffentlichen mit GitHub Pages
 
-1. Neues Repository anlegen, z. B. `dampfstattchemie-landingpage`.
+1. Neues Repository anlegen, z. B. `mikrodampf-landingpage`.
 2. Alle Dateien dieses Ordners hochladen (per Web-Upload „Add file → Upload files“ oder per Git):
    ```bash
    git init
    git add .
-   git commit -m "Landingpage dampfstattchemie.at"
+   git commit -m "Landingpage mikrodampf.at"
    git branch -M main
-   git remote add origin https://github.com/DEIN-KONTO/dampfstattchemie-landingpage.git
+   git remote add origin https://github.com/DEIN-KONTO/mikrodampf-landingpage.git
    git push -u origin main
    ```
 3. Im Repository: **Settings → Pages → Source: „Deploy from a branch“ → Branch `main` / `(root)`** → Save.
-4. Eigene Domain: Die Datei `CNAME` enthält bereits `dampfstattchemie.at`. Beim Domain-Anbieter (nic.at-Registrar) DNS setzen:
+4. Eigene Domain: Die Datei `CNAME` enthält bereits `mikrodampf.at`. Beim Domain-Anbieter (nic.at-Registrar) DNS setzen:
    - `A`-Records für `@` auf `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
    - `CNAME` für `www` auf `DEIN-KONTO.github.io`
    - danach in Settings → Pages **„Enforce HTTPS“** aktivieren.
-   - Ohne eigene Domain: Datei `CNAME` löschen, die Seite läuft dann unter `https://DEIN-KONTO.github.io/dampfstattchemie-landingpage/`.
+   - Ohne eigene Domain: Datei `CNAME` löschen, die Seite läuft dann unter `https://DEIN-KONTO.github.io/mikrodampf-landingpage/`.
 
 ## Vor dem Livegang – Checkliste
 
@@ -77,11 +77,11 @@ Die Startüberschrift passt sich dem Link-Parameter `thema` an. In Google Ads al
 
 | Anzeigengruppe | Finale URL |
 |---|---|
-| Dunstabzug / Küche | `https://dampfstattchemie.at/?thema=abzug` |
-| Fliesen / Fugen | `https://dampfstattchemie.at/?thema=fugen` |
-| Kühlraum | `https://dampfstattchemie.at/?thema=kuehlraum` |
-| Hotel / Matratzen | `https://dampfstattchemie.at/?thema=hotel` |
-| Dampfreiniger gewerblich | `https://dampfstattchemie.at/?thema=dampfreiniger` |
+| Dunstabzug / Küche | `https://mikrodampf.at/?thema=abzug` |
+| Fliesen / Fugen | `https://mikrodampf.at/?thema=fugen` |
+| Kühlraum | `https://mikrodampf.at/?thema=kuehlraum` |
+| Hotel / Matratzen | `https://mikrodampf.at/?thema=hotel` |
+| Dampfreiniger gewerblich | `https://mikrodampf.at/?thema=dampfreiniger` |
 
 Texte stehen in `HEADLINES` in `assets/js/main.js`.
 
