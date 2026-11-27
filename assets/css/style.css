@@ -75,7 +75,7 @@ input,select,textarea,button{font:inherit}
 .heroCard{aspect-ratio:auto !important;padding:40px 22px !important}
 #hero{min-height:0 !important;padding:20px 16px 40px !important}
 }
-@media (max-width:520px){.brandLogo{height:48px !important}.g4{grid-template-columns:minmax(0,1fr)}.dh{font-size:32px !important}.days{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr) !important}}
+@media (max-width:520px){.brandLogo{height:40px !important}.g4{grid-template-columns:minmax(0,1fr)}.dh{font-size:32px !important}.days{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr) !important}}
 @media (prefers-reduced-motion:reduce){.holo,.sheen,.floatL,.floatR,.floatC,.trail,.dot,.steamwisp{animation:none !important}.rv{animation:none !important}html{scroll-behavior:auto}}
 
 /* ---- Ergänzungen für die statische Version ---- */
