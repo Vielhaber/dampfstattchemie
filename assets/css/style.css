@@ -66,7 +66,8 @@ input,select,textarea,button{font:inherit}
 .page>#hero{order:0}
 .page>.trust{order:1}
 .page>#anfrage{order:2}
-.book>.card{order:-1}
+.book>.card,.book>.bookCol{order:-1}
+.motivBild{display:none !important}
 .cmpwrap{min-width:0 !important}
 .cmphead{display:none !important}
 .cmp{grid-template-columns:minmax(0,1fr) !important;padding:10px 0}
