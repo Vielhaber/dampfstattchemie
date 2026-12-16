@@ -20,13 +20,13 @@ const CONFIG = {
 /* Überschrift je Anzeigengruppe: Link mit ?thema=abzug usw. in Google Ads hinterlegen.
  * Ohne Parameter bleibt die Standard-Überschrift. */
 const HEADLINES = {
-  abzug:    { t: 'Dunstabzug und Herd.', a: 'In Sekunden fettfrei.', s: 'Mikrotrockendampf mit über 180 °C löst Fett aus Filtern, Hauben und Fugen – ohne Entfetter, ohne Einweichen.' },
+  abzug:    { t: 'Dunstabzug und Herd.', a: 'In Sekunden fettfrei.', s: 'Mikrotrockendampf mit über 180 °C löst Fett aus Filtern, Hauben, Fugen u. v. m. – ohne Entfetter, ohne Einweichen.' },
   fugen:    { t: 'Fliesenfugen wieder hell.', a: 'Ohne Schrubben, ohne Chemie.', s: 'Mikrotrockendampf mit über 9 bar holt Fett und Schmutz aus jeder Fuge – nur mit Wasser und Strom.' },
-  kuehlraum:{ t: 'Kühlraum hygienisch sauber.', a: 'Ohne Spritzwasser.', s: 'Regale, Dichtungen und Böden mit unter 5 % Wasseranteil reinigen – sofort trocken und wieder einsatzbereit.' },
-  hotel:    { t: 'Matratzen und Polster.', a: 'Frisch, ohne Chemie.', s: 'Mikrotrockendampf reinigt Matratzen, Teppiche und Vorhänge und nimmt Gerüche – ohne Durchnässen.' },
-  pflege:   { t: 'Hygiene in Pflege und Praxis.', a: 'Ohne Chemiegeruch.', s: 'Mikrotrockendampf mit über 180 °C reinigt Behandlungsräume, Liegen und Sanitärbereiche – rückstandsfrei, nur mit Wasser.' },
-  kindergarten: { t: 'Kindergarten und Schule.', a: 'Sauber ohne Rückstände.', s: 'Gruppenräume, Spielzeug und Waschräume mit über 180 °C heißem Mikrotrockendampf reinigen – ganz ohne Reinigungsmittel.' },
-  dampfreiniger: { t: 'Profi-Dampfreiniger für Betriebe.', a: 'Mit über 180 °C.', s: 'Kein Baumarktgerät: Mikrotrockendampf mit über 9 bar und unter 5 % Wasseranteil – für Küche, Gastraum und Zimmer.' }
+  kuehlraum:{ t: 'Kühlraum hygienisch sauber.', a: 'Ohne Spritzwasser.', s: 'Regale, Dichtungen, Böden u. v. m. mit unter 5 % Wasseranteil reinigen – sofort trocken und wieder einsatzbereit.' },
+  hotel:    { t: 'Matratzen und Polster.', a: 'Frisch, ohne Chemie.', s: 'Mikrotrockendampf reinigt Matratzen, Teppiche, Vorhänge u. v. m. und nimmt Gerüche – ohne Durchnässen.' },
+  pflege:   { t: 'Hygiene in Pflege und Praxis.', a: 'Ohne Chemiegeruch.', s: 'Mikrotrockendampf mit über 180 °C reinigt Behandlungsräume, Liegen, Sanitärbereiche u. v. m. – rückstandsfrei, nur mit Wasser.' },
+  kindergarten: { t: 'Kindergarten und Schule.', a: 'Sauber ohne Rückstände.', s: 'Gruppenräume, Spielzeug, Waschräume u. v. m. mit über 180 °C heißem Mikrotrockendampf reinigen – ganz ohne Reinigungsmittel.' },
+  dampfreiniger: { t: 'Profi-Dampfreiniger für Betriebe.', a: 'Mit über 180 °C.', s: 'Kein Baumarktgerät: Mikrotrockendampf mit über 9 bar und unter 5 % Wasseranteil – für Küche, Sanitär, Böden, Polster u. v. m.' }
 };
 function applyHeadline() {
   const key = new URLSearchParams(location.search).get('thema');

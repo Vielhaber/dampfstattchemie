@@ -109,5 +109,3 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .clean .ph-img,.dirty .ph-img{border-radius:0}
 .skip-link{position:absolute;left:-9999px;top:8px;z-index:100;background:#FFFFFF;color:#0A1218;padding:12px 16px;border-radius:8px;font-weight:700}
 .skip-link:focus{left:8px}
-.skip-link{position:absolute;left:-9999px;top:8px;z-index:100;background:#FFFFFF;color:#0A1218;padding:12px 16px;border-radius:8px;font-weight:700}
-.skip-link:focus{left:8px}
