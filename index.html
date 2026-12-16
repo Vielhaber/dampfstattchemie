@@ -6,12 +6,13 @@
 <title>mikrodampf.at – Mikrotrockendampf für Gastronomie &amp; Hotellerie</title>
 <meta name="description" content="Hygienisch sauber ohne Chemie: Mikrotrockendampf mit über 180 °C für Gastronomie und Hotellerie in Salzburg, Oberösterreich und Niederösterreich. Kostenlose Vorführung in Ihrem Betrieb.">
 <link rel="canonical" href="https://mikrodampf.at/">
-<meta name="theme-color" content="#0A1218">
+<meta name="theme-color" content="#F6F3ED">
+<link rel="preload" as="image" href="assets/img/gastraum-tisch.jpg">
 
 <!-- Open Graph / Social -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_AT">
-<meta property="og:title" content="mikrodampf.at – Hygienisch sauber. Ganz ohne Chemie.">
+<meta property="og:title" content="mikrodampf.at – Hygienisch sauber. Nur mit Wasser und Hitze.">
 <meta property="og:description" content="Kostenlose Vorführung des MediCleanTEC Micro Cleaners in Ihrem Betrieb – Salzburg, OÖ und NÖ.">
 <meta property="og:url" content="https://mikrodampf.at/">
 <meta property="og:image" content="https://mikrodampf.at/assets/img/og-image.png">
@@ -24,7 +25,7 @@
 <!-- Schriften (Google Fonts). DSGVO-Tipp: für den Livegang lokal hosten, siehe README. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
 <link rel="stylesheet" href="assets/css/style.css">
 
 <!--
@@ -60,232 +61,288 @@
 <body>
 <a href="#anfrage" class="skip-link">Direkt zur Terminanfrage</a>
 <main>
-<div class="page" style="width: 100%; font-family: Inter, system-ui, sans-serif; font-size: 19px; color: #1B2226; background: #F6F4EF; overflow: hidden; display: flex; flex-direction: column">
+<div class="page" style="width: 100%; font-family: Inter, system-ui, sans-serif; font-size: 19px; line-height: 1.55; color: #15222C; background: #F6F3ED; overflow: hidden; display: flex; flex-direction: column">
 
 <!-- ===== HERO ===== -->
-<section id="hero" style="position: relative; min-height: 820px; padding: 24px 32px 48px; color: #F3F1EC; background: radial-gradient(60% 50% at 15% 10%, rgba(62,108,140,.35), transparent 70%), radial-gradient(50% 45% at 90% 30%, rgba(94,156,152,.18), transparent 70%), radial-gradient(60% 40% at 50% 100%, rgba(201,161,90,.18), transparent 70%), #0A1218">
-<canvas id="steam" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none"></canvas>
-
-<header style="position: relative; z-index: 3; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap">
-<div style="display: flex; flex-direction: column; gap: 6px">
-<img src="assets/img/logo-ohne-claim-dunkel.png" alt="mikrodampf.at" class="brandLogo" style="height: 50px; width: auto; display: block; align-self: flex-start">
-<span style="font-size: 14px; color: #C3CBD0; padding-left: 4px">Partner der Green Vision Group · MediCleanTEC</span>
+<section id="hero" style="background: #F6F3ED">
+<header class="wrap" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-top: 22px; padding-bottom: 22px; border-bottom: 1px solid #E2DBCE">
+<a href="#hero" aria-label="mikrodampf.at – zum Seitenanfang" style="display: block"><img src="assets/img/logo-hell.png" alt="mikrodampf.at" class="brandLogo" style="height: 42px; width: auto"></a>
+<div style="display: flex; align-items: center; gap: 28px">
+<div class="hdrPhone" style="display: flex; flex-direction: column; align-items: flex-end; line-height: 1.25">
+<span style="font-size: 14px; color: #4D5A64">Persönlich erreichbar Mo–Fr, 8–18 Uhr</span>
+<a href="tel:+436601618407" style="font-size: 20px; font-weight: 700; color: #14324F; text-decoration: none">0660 16 18 407</a>
 </div>
-<div style="display: flex; align-items: center; gap: 18px; flex-wrap: wrap">
-<a href="tel:+436601618407" class="hdrPhone" style="display: flex; flex-direction: column; align-items: flex-end; color: #FFFFFF; text-decoration: none; line-height: 1.25">
-<span style="font-size: 14px; color: #C3CBD0">Beratung für Salzburg, OÖ &amp; NÖ · Mo–Fr [8–18 Uhr]</span>
-<span style="font-size: 22px; font-weight: 700">0660 16 18 407</span>
-</a>
-<a href="#anfrage" class="btn" style="min-height: 52px; font-size: 17px">Vorführung vereinbaren</a>
+<a href="#anfrage" class="btn hdrBtn" style="min-height: 50px; font-size: 17px; padding: 0 22px"><span class="long">Vorführung vereinbaren</span><span class="short">Termin</span></a>
 </div>
 </header>
 
-<div class="stage" style="position: relative; z-index: 2; max-width: 1360px; margin: 56px auto 0; height: 580px; display: flex; align-items: center; justify-content: center">
-<div class="side floatL glass" style="position: absolute; left: 0; top: 60px; width: 250px; height: 340px; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; gap: 12px; padding: 14px">
-<div class="sheen"></div>
-<div style="position: relative; width: 100%; height: 260px; border-radius: 14px; border: 1.5px dashed rgba(226,194,133,.55); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 16px; color: #F3E3BF"><img src="assets/img/produkt.png" alt="MediCleanTEC Micro Cleaner" onerror="this.remove()" class="ph-img" style="object-fit: contain"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#E2C285" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m21 17-5-5-9 7"/></svg><span style="font-weight: 700; font-size: 16px">Produktfoto</span><span style="font-size: 14px; color: #C3CBD0">Micro Cleaner, freigestellt</span></div>
-<span style="position: relative; font-size: 15px; font-weight: 600; color: #F0F2F3; text-align: center">MediCleanTEC Micro Cleaner</span>
+<div class="wrap sec" style="padding-top: 64px; padding-bottom: 56px">
+<div class="hero">
+<div style="display: flex; flex-direction: column; gap: 26px">
+<span class="kicker">Gastronomie &amp; Hotellerie · Salzburg · OÖ · NÖ</span>
+<h1 id="hero-title" class="serif h1" style="margin: 0; font-size: 60px; line-height: 1.05; color: #14324F">Hygienisch sauber.<br><span class="it" style="color: #1668AC">Nur mit Wasser und Hitze.</span></h1>
+<p id="hero-sub" class="lead" style="margin: 0; max-width: 540px">Der MediCleanTEC Micro Cleaner reinigt Küche, Gastraum und Zimmer mit über 180 °C heißem Mikrotrockendampf – ohne Reinigungsmittel und fast ohne Wasser.</p>
+<div style="display: flex; gap: 12px; flex-wrap: wrap">
+<a href="#anfrage" class="btn">Kostenlose Vorführung</a>
+<a href="tel:+436601618407" class="btn2">0660 16 18 407</a>
 </div>
-<div class="side floatR glass" style="position: absolute; right: 0; top: 150px; width: 236px; height: 300px; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; padding: 24px">
-<div class="holo" style="opacity: .45; animation-delay: -8s"></div><div class="sheen" style="animation-delay: -4s"></div>
-<span class="serif" style="position: relative; font-size: 40px; line-height: 1; color: #F3E3BF">30–50 %</span>
-<span style="position: relative; font-size: 17px; color: #F0F2F3; margin-top: 8px; line-height: 1.4">weniger Reinigungszeit</span>
+<div style="display: flex; gap: 16px; align-items: flex-start; padding-top: 22px; border-top: 1px solid #E2DBCE; max-width: 540px">
+<div aria-hidden="true" class="serif" style="width: 56px; height: 56px; flex: none; border-radius: 50%; background: #14324F; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 22px">SV</div>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #4D5A64">„Ich komme mit dem Gerät zu Ihnen und reinige die Stelle, die Ihnen am meisten Arbeit macht. Danach entscheiden Sie in Ruhe.“<br><span style="color: #15222C; font-weight: 600">Stefan Vielhaber</span>, Ihr Ansprechpartner vor Ort</p>
 </div>
-<div class="floatC glass heroCard" style="position: relative; width: min(860px, 100%); min-height: 470px; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 48px 44px">
-<div class="holo"></div>
-<div style="position: absolute; inset: 0; background: radial-gradient(75% 65% at 50% 50%, rgba(10,18,24,.35), rgba(10,18,24,.78))"></div>
-<div class="sheen"></div>
-<span style="position: relative; font-size: 16px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #E8D3A8">Für Gastronomie &amp; Hotellerie in Salzburg, OÖ &amp; NÖ</span>
-<h1 id="hero-title" class="serif dh" style="position: relative; margin: 20px 0 0; font-size: 70px; line-height: 1.05; color: #FFFFFF">Hygienisch sauber.<br><span style="color: #F3E3BF">Ganz ohne Chemie.</span></h1>
-<p id="hero-sub" style="position: relative; margin: 24px 0 0; max-width: 600px; font-size: 21px; line-height: 1.55; color: #F0F2F3">Mikrotrockendampf mit über 180 °C reinigt Küche, Gastraum und Zimmer – nur mit Wasser und Strom.</p>
-<div style="position: relative; margin-top: 30px; display: flex; gap: 14px; flex-wrap: wrap; justify-content: center">
-<a href="#anfrage" class="btn">Kostenlose Vorführung vereinbaren →</a>
-<a href="#rueckruf" class="btn2" style="color: #FFFFFF">Rückruf anfordern</a>
 </div>
-<span style="position: relative; margin-top: 16px; font-size: 16px; color: #C3CBD0">Kostenlos und unverbindlich · direkt in Ihrem Betrieb</span>
+<figure style="margin: 0">
+<div class="photo heroPhoto" style="height: 600px">
+<img src="assets/img/gastraum-tisch.jpg" alt="Mitarbeiter reinigt einen Holztisch im Gastraum mit dem Micro Cleaner, Dampf steigt auf" style="object-position: 38% 50%">
+</div>
+<figcaption class="cap">Mikrotrockendampf im Gastraum – rund 5 % Wasseranteil, die Tischplatte ist nach Sekunden wieder trocken. Foto: Green Vision Group</figcaption>
+</figure>
 </div>
 </div>
 
-<div class="side" style="position: absolute; z-index: 3; right: 32px; bottom: 50px; display: flex; flex-direction: column; gap: 4px; align-items: flex-end; font-size: 16px; color: #C3CBD0">
-<span>Lieber persönlich sprechen?</span>
-<a href="tel:+436601618407" style="font-size: 22px; font-weight: 700; color: #FFFFFF; text-decoration: none">0660 16 18 407</a>
+<div class="wrap" style="padding-bottom: 8px">
+<div class="trust" style="border-top: 1px solid #E2DBCE; border-bottom: 1px solid #E2DBCE">
+<div><span class="num" style="display: block; font-size: 34px; color: #14324F">10.000+</span><span style="font-size: 16px; color: #4D5A64">Geräte bereits im Einsatz¹</span></div>
+<div><span class="num" style="display: block; font-size: 34px; color: #14324F">70+</span><span style="font-size: 16px; color: #4D5A64">Partner in ganz Österreich¹</span></div>
+<div><span class="num" style="display: block; font-size: 34px; color: #14324F">30 Min.</span><span style="font-size: 16px; color: #4D5A64">Vorführung bei Ihnen – kostenlos</span></div>
+<div><span class="num" style="display: block; font-size: 34px; color: #14324F">1</span><span style="font-size: 16px; color: #4D5A64">fester Ansprechpartner, kein Callcenter</span></div>
+</div>
+<p style="margin: 10px 0 0; font-size: 13px; color: #7A848C">¹ Angaben der Green Vision Group, Wien</p>
 </div>
 </section>
 
-<!-- ===== VERTRAUEN ===== -->
-<section class="trust" style="background: #FFFFFF; border-bottom: 1px solid #E3DED3">
-<div class="g4" style="max-width: 1240px; margin: 0 auto; padding: 32px 24px">
-<div style="display: flex; gap: 14px; align-items: center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#9A6B1F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M9 3h6M10 3v6L4 19a2 2 0 0 0 1.7 3h12.6a2 2 0 0 0 1.7-3L14 9V3"/><path d="M7 15h10"/></svg><span style="font-size: 17px; line-height: 1.4"><strong>Unabhängig geprüft</strong> – u. a. TÜV Rheinland und GS</span></div>
-<div style="display: flex; gap: 14px; align-items: center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#9A6B1F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 3 3 7v5c0 5 4 8 9 9 5-1 9-4 9-9V7z"/><path d="m9 12 2 2 4-4"/></svg><span style="font-size: 17px; line-height: 1.4"><strong>Kauf, Miete oder Leasing</strong> – passend zu Ihrem Betrieb</span></div>
-<div style="display: flex; gap: 14px; align-items: center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#9A6B1F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span style="font-size: 17px; line-height: 1.4"><strong>Vor Ort in Salzburg, OÖ &amp; NÖ</strong> – Vorführung, Einschulung und Service</span></div>
-<div style="display: flex; gap: 14px; align-items: center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#9A6B1F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span style="font-size: 17px; line-height: 1.4"><strong>Persönlicher Ansprechpartner</strong> – kein Callcenter</span></div>
+<!-- ===== NUTZEN ===== -->
+<section>
+<div class="wrap sec" style="padding-top: 110px; padding-bottom: 110px">
+<div class="g2" style="align-items: end; margin-bottom: 48px">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<span class="kicker">Was sich im Betrieb ändert</span>
+<h2 class="serif h2" style="margin: 0; font-size: 48px; line-height: 1.08; color: #14324F">Weniger Schrubben. <span class="it">Keine Kanister mehr im Lager.</span></h2>
+</div>
+<p class="lead" style="margin: 0">Hitze und Druck lösen Fett, Kalk und Schmutz rein physikalisch. Was übrig bleibt, nehmen Sie mit einem Mikrofasertuch auf – ohne Nachspülen und ohne Chemiefilm, auf dem neuer Schmutz haftet.</p>
+</div>
+<figure style="margin: 0 0 56px">
+<div class="photo detailPhoto" style="height: 400px"><img loading="lazy" decoding="async" src="assets/img/gastraum-detail.jpg" alt="Nahaufnahme: Dampfdüse mit Mikrofasertuch auf einer Holztischplatte" style="object-position: 50% 60%"></div>
+</figure>
+<div class="g3">
+<div style="display: flex; flex-direction: column; gap: 10px; padding-top: 22px; border-top: 2px solid #14324F">
+<span class="num" style="font-size: 44px; color: #14324F">30–50 %</span>
+<span style="font-weight: 600; font-size: 19px">weniger Reinigungszeit</span>
+<span style="font-size: 17px; color: #4D5A64">Kein Einweichen, kein Einwirken lassen, kein Nachwischen. Je nach Anwendung, laut Hersteller.</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; padding-top: 22px; border-top: 2px solid #14324F">
+<span class="num" style="font-size: 44px; color: #14324F">0 €</span>
+<span style="font-weight: 600; font-size: 19px">laufende Kosten für Reiniger</span>
+<span style="font-size: 17px; color: #4D5A64">Leitungswasser und Strom genügen. Entfetter, Kalklöser und Sanitärreiniger fallen weg.</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; padding-top: 22px; border-top: 2px solid #14324F">
+<span class="num" style="font-size: 44px; color: #14324F">ohne</span>
+<span style="font-weight: 600; font-size: 19px">Chemiekontakt für Ihr Team</span>
+<span style="font-size: 17px; color: #4D5A64">Keine reizenden Dämpfe in der Küche, keine Rückstände auf Flächen mit Lebensmittelkontakt.</span>
+</div>
+</div>
 </div>
 </section>
 
-<!-- ===== VIDEO (Stil wie im Reel) ===== -->
-<section id="video" style="position: relative; overflow: hidden; color: #F3F1EC; background: radial-gradient(55% 50% at 20% 20%, rgba(62,108,140,.30), transparent 70%), radial-gradient(45% 45% at 85% 70%, rgba(201,161,90,.20), transparent 70%), #0A1218">
-<span class="dot" style="left: 12%; top: 18%"></span><span class="dot" style="left: 22%; top: 72%; animation-delay: -1.2s"></span><span class="dot" style="left: 78%; top: 16%; animation-delay: -2s"></span><span class="dot" style="left: 88%; top: 58%; animation-delay: -.6s"></span><span class="dot" style="left: 55%; top: 90%; animation-delay: -1.8s"></span><span class="dot" style="left: 40%; top: 10%; animation-delay: -2.6s"></span>
-<div class="sec" style="position: relative; max-width: 1360px; margin: 0 auto; padding: 110px 32px 120px; display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center">
-<span class="rv" style="font-size: 15px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #E2C285">Im Einsatz</span>
-<h2 class="serif dh2 rv" style="margin: 0; font-size: 46px; line-height: 1.1">Sehen Sie den Micro Cleaner <span style="color: #F3E3BF">in Aktion.</span></h2>
-<p class="rv" style="margin: 0; max-width: 680px; font-size: 20px; line-height: 1.6; color: #D7DDE0">Aus einem echten Gastronomiebetrieb [Ort] – Dunstabzug, Fliesenfugen und Polster.</p>
-
-<!-- Bühne -->
-<div class="rv stage" style="position: relative; width: 100%; height: 640px; margin-top: 30px; display: flex; align-items: center; justify-content: center">
-<div class="side floatL glass" style="position: absolute; left: 0; top: 90px; width: 220px; height: 300px; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; padding: 22px; text-align: left">
-<div class="holo" style="opacity: .5; animation-delay: -5s"></div><div class="sheen"></div>
-<span class="serif" style="position: relative; font-size: 30px; line-height: 1.1; color: #F3E3BF">Echter Betrieb</span>
-<span style="position: relative; font-size: 17px; color: #F0F2F3; margin-top: 8px; line-height: 1.4">Gefilmt in einer Profiküche [Ort]</span>
+<!-- ===== TECHNIK + VERGLEICH ===== -->
+<section id="technik" style="background: #14324F; color: #FFFFFF">
+<div class="wrap sec" style="padding-top: 110px; padding-bottom: 110px">
+<div class="g2" style="align-items: start">
+<div style="display: flex; flex-direction: column; gap: 22px">
+<span class="kicker" style="color: #A9D18A">So funktioniert es</span>
+<h2 class="serif h2" style="margin: 0; font-size: 48px; line-height: 1.08">Kein Baumarkt-Dampf. <span class="it" style="color: #9CC7EC">Trockener Mikrodampf.</span></h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #D3DEE7">Herkömmliche Dampfreiniger arbeiten mit nassem Dampf – die Fläche wird nass und muss nachgewischt werden. Der Micro Cleaner erzeugt sehr heißen Dampf unter hohem Druck, aber mit kaum Wasser. Er dringt in Poren und Fugen ein, und die Fläche ist fast sofort wieder trocken.</p>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 10px">
+<div style="padding-top: 16px; border-top: 1px solid rgba(255,255,255,.25)"><span class="num stat" style="display: block; font-size: 38px">180 °C</span><span style="font-size: 15px; color: #C3D1DC">Temperatur, über</span></div>
+<div style="padding-top: 16px; border-top: 1px solid rgba(255,255,255,.25)"><span class="num stat" style="display: block; font-size: 38px">9 bar</span><span style="font-size: 15px; color: #C3D1DC">Druck, bis zu</span></div>
+<div style="padding-top: 16px; border-top: 1px solid rgba(255,255,255,.25)"><span class="num stat" style="display: block; font-size: 38px">&lt; 5 %</span><span style="font-size: 15px; color: #C3D1DC">Wasser im Dampf</span></div>
 </div>
-<div class="side floatR glass" style="position: absolute; right: 0; top: 170px; width: 220px; height: 300px; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; padding: 22px; text-align: left">
-<div class="holo" style="opacity: .45; animation-delay: -12s"></div><div class="sheen" style="animation-delay: -5s"></div>
-<span class="serif" style="position: relative; font-size: 30px; line-height: 1.1; color: #F3E3BF">Ungeschnitten</span>
-<span style="position: relative; font-size: 17px; color: #F0F2F3; margin-top: 8px; line-height: 1.4">Das Ergebnis so, wie Sie es live sehen</span>
+<span style="font-size: 14px; color: #9FB2C2">Technische Werte laut Hersteller.</span>
 </div>
-
-<div class="floatC glass" style="position: relative; width: min(900px, 100%); aspect-ratio: 16 / 9; border-radius: 22px; overflow: hidden; padding: 0">
-<div id="video-poster" style="position: absolute; inset: 0">
-<div class="holo"></div>
-<img src="assets/video/poster.jpg" alt="" class="poster-img" onerror="this.remove()">
-<div style="position: absolute; inset: 0; background: radial-gradient(70% 70% at 50% 50%, rgba(10,18,24,.2), rgba(10,18,24,.78))"></div>
-<div class="sheen"></div>
-<button type="button" id="video-play" class="playbtn" aria-label="Video abspielen" style="position: absolute; left: 50%; top: 50%; width: 120px; height: 120px; margin: -60px 0 0 -60px; border-radius: 50%; border: 2px solid #E2C285; background: rgba(10,18,24,.55); cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 10px rgba(226,194,133,.10), 0 0 50px rgba(226,194,133,.45)">
-<svg width="40" height="40" viewBox="0 0 24 24" fill="#F3E3BF" aria-hidden="true" style="margin-left: 6px"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>
-</button>
-<div class="vmeta" style="position: absolute; left: 0; right: 0; bottom: 22px; display: flex; justify-content: center; gap: 12px; font-size: 16px; color: #F0F2F3">
-<span>Video ansehen</span>
+<div style="background: #FFFFFF; color: #15222C; border-radius: 12px; padding: 8px 28px 12px">
+<div class="cmp cmphead" style="font-size: 14px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #6B7680">
+<div style="padding: 18px 0"></div><div style="padding: 18px 12px">Herkömmlich</div><div style="padding: 18px 12px; color: #3F7A1F">Micro Cleaner</div>
+</div>
+<div class="cmp" style="border-top: 1px solid #E2DBCE; font-size: 17px">
+<div style="padding: 16px 0; font-weight: 600">Reinigungsmittel</div>
+<div class="ca" style="padding: 16px 12px; color: #6B7680">Laufender Einkauf</div>
+<div class="cb" style="padding: 16px 12px; color: #15222C; font-weight: 500">Keine – nur Wasser</div>
+</div>
+<div class="cmp" style="border-top: 1px solid #E2DBCE; font-size: 17px">
+<div style="padding: 16px 0; font-weight: 600">Wasser</div>
+<div class="ca" style="padding: 16px 12px; color: #6B7680">Eimer, Schlauch, Spritzwasser</div>
+<div class="cb" style="padding: 16px 12px; color: #15222C; font-weight: 500">Kaum – unter 5 % im Dampf</div>
+</div>
+<div class="cmp" style="border-top: 1px solid #E2DBCE; font-size: 17px">
+<div style="padding: 16px 0; font-weight: 600">Rückstände</div>
+<div class="ca" style="padding: 16px 12px; color: #6B7680">Chemiefilm auf Flächen</div>
+<div class="cb" style="padding: 16px 12px; color: #15222C; font-weight: 500">Rückstandsfrei</div>
+</div>
+<div class="cmp" style="border-top: 1px solid #E2DBCE; font-size: 17px">
+<div style="padding: 16px 0; font-weight: 600">Trocknung</div>
+<div class="ca" style="padding: 16px 12px; color: #6B7680">Nachwischen und warten</div>
+<div class="cb" style="padding: 16px 12px; color: #15222C; font-weight: 500">Fast sofort trocken</div>
+</div>
+<div class="cmp" style="border-top: 1px solid #E2DBCE; font-size: 17px">
+<div style="padding: 16px 0; font-weight: 600">Zeitaufwand</div>
+<div class="ca" style="padding: 16px 12px; color: #6B7680">Einweichen und Schrubben</div>
+<div class="cb" style="padding: 16px 12px; color: #15222C; font-weight: 500">30–50 % schneller</div>
+</div>
+<div class="cmp" style="border-top: 1px solid #E2DBCE; font-size: 17px">
+<div style="padding: 16px 0; font-weight: 600">Mitarbeiter</div>
+<div class="ca" style="padding: 16px 12px; color: #6B7680">Kontakt mit Chemikalien</div>
+<div class="cb" style="padding: 16px 12px; color: #15222C; font-weight: 500">Kein Chemiekontakt</div>
 </div>
 </div>
-<div id="video-player" hidden style="position: absolute; inset: 0; background: #000000">
-<video id="video-el" controls playsinline preload="none" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #000">
-<source src="assets/video/produktvideo.mp4" type="video/mp4">
-<track kind="subtitles" src="assets/video/untertitel-de.vtt" srclang="de" label="Deutsch" default>
-</video>
-<div id="video-missing" hidden style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 24px; text-align: center">
-<span style="font-size: 20px; font-weight: 600">Video folgt in Kürze</span>
-<span style="font-size: 16px; color: #AEB8BE">Datei assets/video/produktvideo.mp4 hinterlegen.</span>
 </div>
-<button type="button" id="video-close" aria-label="Video schließen" style="position: absolute; right: 14px; top: 14px; width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgba(255,255,255,.4); background: rgba(0,0,0,.6); color: #FFFFFF; font-size: 22px; cursor: pointer">×</button>
-</div>
-</div>
-</div>
-
-<!-- Kapitel, wie die Liste im Reel -->
-<div class="rv" style="display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; margin-top: 8px">
-<button type="button" class="glass chapter" data-t="0" style="min-height: 56px; padding: 10px 20px; border-radius: 12px; display: flex; align-items: center; gap: 12px; cursor: pointer; color: #FFFFFF; font-size: 17px"><span style="font-weight: 700; color: #E2C285">0:00</span><span>Dunstabzug</span></button>
-<button type="button" class="glass chapter" data-t="35" style="min-height: 56px; padding: 10px 20px; border-radius: 12px; display: flex; align-items: center; gap: 12px; cursor: pointer; color: #FFFFFF; font-size: 17px"><span style="font-weight: 700; color: #E2C285">0:35</span><span>Fliesenfugen</span></button>
-<button type="button" class="glass chapter" data-t="65" style="min-height: 56px; padding: 10px 20px; border-radius: 12px; display: flex; align-items: center; gap: 12px; cursor: pointer; color: #FFFFFF; font-size: 17px"><span style="font-weight: 700; color: #E2C285">1:05</span><span>Kühlraum</span></button>
-<button type="button" class="glass chapter" data-t="90" style="min-height: 56px; padding: 10px 20px; border-radius: 12px; display: flex; align-items: center; gap: 12px; cursor: pointer; color: #FFFFFF; font-size: 17px"><span style="font-weight: 700; color: #E2C285">1:30</span><span>Polster</span></button>
-</div>
-<a href="#anfrage" class="btn rv" style="margin-top: 18px">Das möchte ich live sehen – Vorführung vereinbaren</a>
 </div>
 </section>
 
-<!-- ===== VORHER / NACHHER ===== -->
-<section id="beweis">
-<div class="sec" style="max-width: 1200px; margin: 0 auto; padding: 110px 24px; display: flex; flex-direction: column; gap: 32px; align-items: center; text-align: center">
-<span class="kicker rv">Das Ergebnis</span>
-<h2 class="serif dh2 rv" style="margin: 0; font-size: 46px; line-height: 1.1; max-width: 900px">Fett, Kalk und Keime – <span style="color: #7A5212">in Sekunden gelöst.</span></h2>
-<p class="rv" style="margin: 0; max-width: 700px; font-size: 20px; line-height: 1.6; color: #4A555C">Verschieben Sie den Regler: eine Küchenfuge vor und nach einem Durchgang mit Mikrotrockendampf – ohne Reinigungsmittel.</p>
-<div class="rv" style="position: relative; width: min(1000px, 100%); aspect-ratio: 16 / 9; border-radius: 18px; overflow: hidden; border: 1px solid #D8D2C4; box-shadow: 0 30px 80px rgba(30,25,15,.18)">
-<div class="clean" style="position: absolute; inset: 0"><img src="assets/img/nachher.jpg" alt="Nachher" onerror="this.remove()" class="ph-img"></div>
-<span class="steamwisp" style="left: 62%; top: 55%"></span><span class="steamwisp" style="left: 76%; top: 40%; animation-delay: -1.7s"></span><span class="steamwisp" style="left: 86%; top: 60%; animation-delay: -3.2s"></span>
-<div class="dirty" style="position: absolute; inset: 0; clip-path: inset(0 50% 0 0)" id="ba-dirty"><img src="assets/img/vorher.jpg" alt="Vorher" onerror="this.remove()" class="ph-img"></div>
-<div class="ba-move" style="position: absolute; top: 0; bottom: 0; left: 50%; width: 4px; margin-left: -2px; background: #FFFFFF; box-shadow: 0 0 12px rgba(0,0,0,.35); pointer-events: none"></div>
-<div class="ba-move" style="position: absolute; top: 50%; left: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: #FFFFFF; box-shadow: 0 6px 20px rgba(0,0,0,.3); display: flex; align-items: center; justify-content: center; pointer-events: none">
-<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1B2226" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6-6 6 6 6M15 6l6 6-6 6"/></svg>
+<!-- ===== EINSATZBEREICHE ===== -->
+<section>
+<div class="wrap sec" style="padding-top: 110px; padding-bottom: 110px">
+<div class="g2" style="align-items: center">
+<figure style="margin: 0">
+<div class="photo" style="aspect-ratio: 4 / 5"><img loading="lazy" decoding="async" src="assets/img/hotelzimmer-boden.jpg" alt="Micro Cleaner auf dem Gerätewagen, Bodenreinigung mit Dampf in einem Hotelzimmer" style="object-position: 50% 62%"></div>
+<figcaption class="cap">Ein Gerät, ein Wagen, alle Aufsätze dabei – hier bei der Bodenreinigung im Hotelzimmer. Foto: Green Vision Group</figcaption>
+</figure>
+<div style="display: flex; flex-direction: column; gap: 18px">
+<span class="kicker">Einsatzbereiche</span>
+<h2 class="serif h2" style="margin: 0 0 12px; font-size: 48px; line-height: 1.08; color: #14324F">Ein Gerät für den <span class="it">ganzen Betrieb.</span></h2>
+<div>
+<div class="area">
+<span class="num" style="grid-row: span 2; font-size: 26px; color: #3F7A1F">01</span>
+<span style="font-weight: 600; font-size: 19px">Profiküche und Abzug</span>
+<span style="font-size: 17px; color: #4D5A64">Herde, Fritteusenbereich, Abzugshauben und Fliesenfugen</span>
 </div>
-<span style="position: absolute; left: 20px; top: 20px; padding: 10px 18px; border-radius: 8px; background: rgba(20,20,20,.75); color: #FFFFFF; font-size: 16px; font-weight: 700; letter-spacing: .08em">VORHER</span>
-<span style="position: absolute; right: 20px; top: 20px; padding: 10px 18px; border-radius: 8px; background: #FFFFFF; color: #1B2226; font-size: 16px; font-weight: 700; letter-spacing: .08em">NACHHER</span>
-<input type="range" min="0" max="100" value="50" id="ba-range" aria-label="Vorher-Nachher-Vergleich verschieben" style="position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize">
+<div class="area">
+<span class="num" style="grid-row: span 2; font-size: 26px; color: #3F7A1F">02</span>
+<span style="font-weight: 600; font-size: 19px">Kühl- und Lagerräume</span>
+<span style="font-size: 17px; color: #4D5A64">Regale, Dichtungen und Böden – ohne Spritzwasser</span>
 </div>
-<span style="font-size: 15px; color: #6B6458">[Illustration – hier echtes Vorher/Nachher-Foto aus einem Kundenbetrieb einsetzen]</span>
+<div class="area">
+<span class="num" style="grid-row: span 2; font-size: 26px; color: #3F7A1F">03</span>
+<span style="font-weight: 600; font-size: 19px">Gastraum und Theke</span>
+<span style="font-size: 17px; color: #4D5A64">Tische, Bänke, Polster und Holz schonend reinigen</span>
+</div>
+<div class="area">
+<span class="num" style="grid-row: span 2; font-size: 26px; color: #3F7A1F">04</span>
+<span style="font-weight: 600; font-size: 19px">Hotelzimmer</span>
+<span style="font-size: 17px; color: #4D5A64">Böden, Matratzen, Teppiche und Vorhänge</span>
+</div>
+<div class="area">
+<span class="num" style="grid-row: span 2; font-size: 26px; color: #3F7A1F">05</span>
+<span style="font-weight: 600; font-size: 19px">Sanitärbereich</span>
+<span style="font-size: 17px; color: #4D5A64">WC, Duschen, Armaturen und Silikonfugen</span>
+</div>
+<div class="area">
+<span class="num" style="grid-row: span 2; font-size: 26px; color: #3F7A1F">06</span>
+<span style="font-weight: 600; font-size: 19px">Wellness und Sauna</span>
+<span style="font-size: 17px; color: #4D5A64">Liegen, Saunabereich und Ruheräume</span>
+</div>
+</div>
+</div>
+</div>
 </div>
 </section>
 
-<!-- ===== TERMIN ===== -->
-<section id="anfrage" style="background: #EFEBE2; border-top: 1px solid #E3DED3; border-bottom: 1px solid #E3DED3">
-<div class="sec" style="max-width: 1240px; margin: 0 auto; padding: 110px 24px">
+<!-- ===== STIMME ===== -->
+<section style="background: #EDE6D9">
+<div class="wrap sec" style="padding-top: 100px; padding-bottom: 100px">
+<figure style="margin: 0 auto; max-width: 920px; display: flex; flex-direction: column; gap: 28px">
+<span class="kicker">Aus der Praxis</span>
+<blockquote class="serif quote it" style="margin: 0; font-size: 40px; line-height: 1.25; color: #14324F">„Wir haben unseren Betrieb vor zwei Jahren komplett umgestellt und reinigen damit heute täglich 50–60 Zimmer.“</blockquote>
+<figcaption style="display: flex; flex-direction: column; gap: 4px; font-size: 17px">
+<span style="font-weight: 600">Marie Schachner, Hotelierin</span>
+<span style="color: #4D5A64">Hotel Schachner, Wachau – im ganzen Haus wird nur noch mit Wasser und Dampf gereinigt, von den Zimmern über das Restaurant bis zur Sauna. Kundin der Green Vision Group.</span>
+</figcaption>
+</figure>
+</div>
+</section>
+
+<!-- ===== ANFRAGE ===== -->
+<section id="anfrage" style="background: #F6F3ED">
+<div class="wrap sec" style="padding-top: 110px; padding-bottom: 110px">
 <div class="book">
-<div class="rv" style="display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 26px">
 <span class="kicker">Kostenlose Vorführung</span>
-<h2 class="serif dh2" style="margin: 0; font-size: 42px; line-height: 1.12">Überzeugen Sie sich <span style="color: #7A5212">in Ihrem eigenen Betrieb.</span></h2>
-<p style="margin: 0; font-size: 20px; line-height: 1.6; color: #4A555C">Wir kommen zu Ihnen und reinigen die Stelle, an der Ihre bisherigen Mittel scheitern. Sie sehen das Ergebnis mit eigenen Augen.</p>
-<div style="display: flex; flex-direction: column">
-<span style="font-size: 16px; font-weight: 700; margin-bottom: 6px">So läuft die Vorführung ab (ca. 30 Minuten):</span>
-<div style="display: flex; gap: 18px; align-items: flex-start; padding: 16px 0; border-top: 1px solid #D8D2C4">
-<span class="serif" style="font-size: 30px; line-height: 1; color: #9A6B1F; min-width: 36px">1</span>
-<span style="font-size: 18px; line-height: 1.5">Sie zeigen uns die Stelle, die Ihnen am meisten Arbeit macht.</span>
+<h2 class="serif h2" style="margin: 0; font-size: 48px; line-height: 1.08; color: #14324F">Zeigen Sie mir Ihre <span class="it">hartnäckigste Stelle.</span></h2>
+<p class="lead" style="margin: 0">Ich komme mit Gerät und Zubehör in Ihren Betrieb. Vor Ort brauche ich nur eine Steckdose. Rund 30 Minuten, kostenlos und unverbindlich.</p>
+<div>
+<div style="display: flex; gap: 18px; align-items: baseline; padding: 15px 0; border-top: 1px solid #E2DBCE">
+<span class="num" style="font-size: 24px; color: #3F7A1F; min-width: 22px">1</span>
+<span style="font-size: 18px; line-height: 1.5">Sie zeigen mir die Stelle, die Ihnen am meisten Arbeit macht.</span>
 </div>
-<div style="display: flex; gap: 18px; align-items: flex-start; padding: 16px 0; border-top: 1px solid #D8D2C4">
-<span class="serif" style="font-size: 30px; line-height: 1; color: #9A6B1F; min-width: 36px">2</span>
-<span style="font-size: 18px; line-height: 1.5">Wir reinigen sie vor Ihren Augen – ohne Reinigungsmittel.</span>
+<div style="display: flex; gap: 18px; align-items: baseline; padding: 15px 0; border-top: 1px solid #E2DBCE">
+<span class="num" style="font-size: 24px; color: #3F7A1F; min-width: 22px">2</span>
+<span style="font-size: 18px; line-height: 1.5">Ich reinige sie vor Ihren Augen – ohne Reinigungsmittel.</span>
 </div>
-<div style="display: flex; gap: 18px; align-items: flex-start; padding: 16px 0; border-top: 1px solid #D8D2C4">
-<span class="serif" style="font-size: 30px; line-height: 1; color: #9A6B1F; min-width: 36px">3</span>
-<span style="font-size: 18px; line-height: 1.5">Wir zeigen Ihnen Prüfsiegel und Zertifikate der Geräte.</span>
+<div style="display: flex; gap: 18px; align-items: baseline; padding: 15px 0; border-top: 1px solid #E2DBCE">
+<span class="num" style="font-size: 24px; color: #3F7A1F; min-width: 22px">3</span>
+<span style="font-size: 18px; line-height: 1.5">Sie sehen Prüfzeichen und Unterlagen zu den Geräten.</span>
 </div>
-<div style="display: flex; gap: 18px; align-items: flex-start; padding: 16px 0; border-top: 1px solid #D8D2C4">
-<span class="serif" style="font-size: 30px; line-height: 1; color: #9A6B1F; min-width: 36px">4</span>
-<span style="font-size: 18px; line-height: 1.5">Wir berechnen gemeinsam Ihre Ersparnis. Sie entscheiden in Ruhe.</span>
+<div style="display: flex; gap: 18px; align-items: baseline; padding: 15px 0; border-top: 1px solid #E2DBCE">
+<span class="num" style="font-size: 24px; color: #3F7A1F; min-width: 22px">4</span>
+<span style="font-size: 18px; line-height: 1.5">Wir rechnen gemeinsam, was Sie heute für Reinigung ausgeben.</span>
 </div>
 </div>
-<!-- Ansprechpartner -->
-<div class="card" style="padding: 22px; display: flex; gap: 18px; align-items: center">
-<div style="width: 84px; height: 84px; border-radius: 50%; flex: none; background: #E9E3D6; border: 1.5px dashed #B9B2A4; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #6B6458; text-align: center">[FOTO]</div>
-<div style="display: flex; flex-direction: column; gap: 4px">
+<div class="card" style="padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; gap: 16px; align-items: center">
+<div aria-hidden="true" class="serif" style="width: 64px; height: 64px; flex: none; border-radius: 50%; background: #14324F; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 24px">SV</div>
+<div style="display: flex; flex-direction: column; line-height: 1.35">
 <span style="font-weight: 700; font-size: 19px">Stefan Vielhaber</span>
-<span style="font-size: 16px; color: #4A555C">Ihr persönlicher Ansprechpartner für Salzburg, Oberösterreich und Niederösterreich</span>
-<a href="tel:+436601618407" style="font-size: 20px; font-weight: 700; text-decoration: none; color: #7A5212">0660 16 18 407</a>
+<span style="font-size: 16px; color: #4D5A64">Beratung, Vorführung und Service – Salzburg, Ober- und Niederösterreich</span>
 </div>
 </div>
-<div id="rueckruf" class="card" style="padding: 24px; display: flex; flex-direction: column; gap: 14px; border: 2px solid #D9B26A">
-<span class="serif" style="font-size: 22px; line-height: 1.2">Lieber zurückgerufen werden?</span>
-<span style="font-size: 17px; color: #4A555C; line-height: 1.5">Nur Ihre Telefonnummer – wir melden uns innerhalb von 24 Stunden.</span>
+<a href="tel:+436601618407" style="font-size: 24px; font-weight: 700; text-decoration: none; color: #14324F">0660 16 18 407</a>
+<hr class="rule">
+<div id="rueckruf" style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-weight: 600; font-size: 17px">Lieber zurückgerufen werden?</span>
 <form id="cb-form" method="post" action="#" novalidate style="display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-end">
 <input type="hidden" name="_subject" value="Rückruf-Wunsch – mikrodampf.at">
 <input type="hidden" name="art" value="Rückruf">
-<label class="lbl" style="flex: 1 1 220px">Telefonnummer<input required type="tel" name="rueckruf_telefon" autocomplete="tel" class="field"></label>
-<button type="submit" class="btn" style="flex: 1 1 200px">Rückruf anfordern</button>
+<label class="lbl" style="flex: 1 1 200px">Ihre Telefonnummer<input required type="tel" name="rueckruf_telefon" autocomplete="tel" class="field"></label>
+<button type="submit" class="btn2" style="flex: 0 1 auto">Rückruf anfordern</button>
 </form>
-<span id="cb-done" hidden role="status" style="font-size: 18px; font-weight: 600; color: #2E7D4F">Danke! Wir rufen Sie innerhalb von 24 Stunden zurück.</span>
-<a href="https://wa.me/436601618407?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20eine%20Vorf%C3%BChrung%20des%20Micro%20Cleaners." target="_blank" rel="noopener" class="btn2" style="color: #1F6B45; min-height: 54px; font-size: 17px">
-<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F6B45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Per WhatsApp schreiben</a>
+<span id="cb-done" hidden role="status" style="font-size: 17px; font-weight: 600; color: #3F7A1F">Danke – ich rufe Sie innerhalb von 24 Stunden zurück.</span>
+<a href="https://wa.me/436601618407?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20eine%20Vorf%C3%BChrung%20des%20Micro%20Cleaners." target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 600; color: #3F7A1F; text-decoration: none">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3F7A1F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Oder per WhatsApp schreiben</a>
+</div>
 </div>
 </div>
 
 <!-- Buchung -->
-<div class="card rv" style="padding: 36px">
+<div class="card bookCard" style="padding: 36px; box-shadow: 0 1px 0 rgba(20,50,79,.04), 0 24px 60px -30px rgba(20,50,79,.35)">
 <div id="booking">
 <div style="display: flex; flex-direction: column; gap: 22px">
-<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap">
-<span style="font-size: 16px; font-weight: 700; color: #7A5212">Schritt <span id="step-num">1</span> von 3</span>
-<span style="font-size: 16px; color: #4A555C">Dauer: etwa eine Minute</span>
+<span style="font-size: 15px; font-weight: 600; color: #1668AC">Schritt <span id="step-num">1</span> von 3</span>
+<span style="font-size: 15px; color: #6B7680">Dauer: etwa eine Minute</span>
 </div>
-<div style="height: 8px; border-radius: 999px; background: #E9E3D6; overflow: hidden">
-<div id="progress" style="height: 100%; width: 33%; border-radius: 999px; background: #C8902F; transition: width .4s ease"></div>
+<div style="height: 4px; border-radius: 999px; background: #E9EDF0; overflow: hidden">
+<div id="progress" style="height: 100%; width: 33%; border-radius: 999px; background: #1668AC; transition: width .4s ease"></div>
 </div>
 </div>
 
 <div data-step="1">
-<div style="display: flex; flex-direction: column; gap: 18px">
-<h3 class="serif" style="margin: 0; font-size: 26px; line-height: 1.2">Welche Bereiche möchten Sie reinigen?</h3>
-<span style="font-size: 17px; color: #4A555C; margin-top: -6px">Mehrere Antworten möglich. Genau das zeigen wir Ihnen bei der Vorführung.</span>
-<div id="zones" class="two" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px"></div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<h3 class="serif" style="margin: 0; font-size: 30px; line-height: 1.15; color: #14324F">Was soll ich Ihnen zeigen?</h3>
+<span style="font-size: 17px; color: #4D5A64; margin-top: -4px">Mehrere Antworten möglich.</span>
+<div id="zones" class="two" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px"></div>
 <button type="button" id="next1" class="btn" style="width: 100%">Weiter: Wunschtermin wählen</button>
 </div>
 </div>
 
 <div data-step="2" hidden>
-<div style="display: flex; flex-direction: column; gap: 18px">
-<h3 class="serif" style="margin: 0; font-size: 26px; line-height: 1.2">Wann passt es Ihnen am besten?</h3>
-<span style="font-size: 17px; color: #4A555C; margin-top: -6px">Wählen Sie einen Wunschtag. Die genaue Uhrzeit stimmen wir telefonisch mit Ihnen ab.</span>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<h3 class="serif" style="margin: 0; font-size: 30px; line-height: 1.15; color: #14324F">Wann passt es Ihnen?</h3>
+<span style="font-size: 17px; color: #4D5A64; margin-top: -4px">Wählen Sie einen Wunschtag. Die genaue Uhrzeit stimmen wir telefonisch ab.</span>
 <div id="days" class="days"></div>
-<div id="slots" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px"></div>
+<div id="slots" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px"></div>
 <span id="step2-hint" role="alert" hidden style="font-size: 17px; color: #9B2C1C; font-weight: 600">Bitte wählen Sie einen Tag und eine Tageszeit.</span>
-<div style="display: flex; gap: 12px">
-<button type="button" data-back class="btn2" style="color: #2B3438">Zurück</button>
+<div style="display: flex; gap: 10px">
+<button type="button" data-back class="btn2" style="width: auto">Zurück</button>
 <button type="button" id="next2" class="btn" style="flex: 1">Weiter: Kontaktdaten</button>
 </div>
 </div>
@@ -293,13 +350,13 @@
 
 <div data-step="3" hidden>
 <form id="booking-form" method="post" action="#" novalidate style="display: flex; flex-direction: column; gap: 16px">
-<h3 class="serif" style="margin: 0; font-size: 26px; line-height: 1.2">Wie erreichen wir Sie?</h3>
+<h3 class="serif" style="margin: 0; font-size: 30px; line-height: 1.15; color: #14324F">Wie erreiche ich Sie?</h3>
 <input type="hidden" name="bereiche" id="f-bereiche">
 <input type="hidden" name="wunschtag" id="f-tag">
 <input type="hidden" name="tageszeit" id="f-zeit">
 <input type="hidden" name="_subject" value="Neue Vorführungsanfrage – mikrodampf.at">
 <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px">
-<div style="padding: 14px 16px; border-radius: 10px; background: #F6EEDD; border: 1px solid #E2CFA6; font-size: 17px; line-height: 1.5"><strong>Ihr Wunschtermin:</strong> <span data-bind="summary"></span></div>
+<div style="padding: 14px 16px; border-radius: 8px; background: #EEF4F9; font-size: 17px; line-height: 1.5"><strong>Ihr Wunschtermin:</strong> <span data-bind="summary"></span></div>
 <div class="two" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
 <label class="lbl">Ihr Name *<input required name="name" autocomplete="name" class="field"></label>
 <label class="lbl">Betrieb *<input required name="betrieb" autocomplete="organization" class="field"></label>
@@ -309,27 +366,28 @@
 <label class="lbl">PLZ und Ort *<input required name="ort" autocomplete="postal-code" class="field"></label>
 </div>
 <label class="lbl">E-Mail (freiwillig)<input type="email" name="email" autocomplete="email" class="field"></label>
-<label style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; color: #4A555C; line-height: 1.5">
-<input required type="checkbox" name="dsgvo" style="width: 24px; height: 24px; margin-top: 1px; flex: none; accent-color: #B07A22">
-Ich bin einverstanden, dass meine Angaben zur Terminvereinbarung verwendet werden. <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a>
+<label style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; color: #4D5A64; line-height: 1.5">
+<input required type="checkbox" name="dsgvo" style="width: 22px; height: 22px; margin-top: 2px; flex: none; accent-color: #1668AC">
+<span>Ich bin einverstanden, dass meine Angaben zur Terminvereinbarung verwendet werden. <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a></span>
 </label>
-<div style="display: flex; gap: 12px">
-<button type="button" data-back class="btn2" style="color: #2B3438">Zurück</button>
-<button type="submit" id="submit-btn" class="btn" style="flex: 1; font-size: 19px">Kostenlose Vorführung anfragen</button>
+<div style="display: flex; gap: 10px">
+<button type="button" data-back class="btn2" style="width: auto">Zurück</button>
+<button type="submit" id="submit-btn" class="btn" style="flex: 1">Vorführung anfragen</button>
 </div>
 <span id="form-error" role="alert" hidden style="font-size: 17px; color: #9B2C1C; font-weight: 600"></span>
-<span style="font-size: 16px; color: #4A555C; text-align: center">Wir rufen Sie innerhalb von 24 Stunden zurück. Ihre Daten verwenden wir ausschließlich für diesen Termin.</span>
+<span style="font-size: 15px; color: #6B7680; text-align: center">Ich rufe Sie innerhalb von 24 Stunden zurück. Ihre Daten verwende ich nur für diesen Termin.</span>
 </form>
 </div>
 </div>
 </div>
 
 <div id="booking-done" hidden tabindex="-1">
-<div style="display: flex; flex-direction: column; gap: 18px; align-items: flex-start; padding: 16px 0">
-<svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#2E7D4F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
-<h3 class="serif" style="margin: 0; font-size: 34px; line-height: 1.15">Vielen Dank für Ihre Anfrage.</h3>
-<p style="margin: 0; font-size: 19px; line-height: 1.55"><strong>Ihr Wunschtermin:</strong> <span data-bind="summary"></span></p>
-<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A555C">Stefan Vielhaber ruft Sie innerhalb von 24 Stunden an und bestätigt die Uhrzeit. Bei Fragen erreichen Sie uns jederzeit unter <a href="tel:+436601618407">0660 16 18 407</a>.</p>
+<div style="display: flex; flex-direction: column; gap: 16px; align-items: flex-start; padding: 12px 0">
+<svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#3F7A1F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+<h3 class="serif" style="margin: 0; font-size: 34px; line-height: 1.15; color: #14324F">Danke, Ihre Anfrage ist da.</h3>
+<p style="margin: 0; font-size: 18px; line-height: 1.55"><strong>Ihr Wunschtermin:</strong> <span data-bind="summary"></span></p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4D5A64">Ich rufe Sie innerhalb von 24 Stunden an und bestätige die Uhrzeit. Wenn es schneller gehen soll: <a href="tel:+436601618407">0660 16 18 407</a>.</p>
+<span style="font-size: 17px; font-weight: 600">Stefan Vielhaber</span>
 </div>
 </div>
 </div>
@@ -338,323 +396,142 @@ Ich bin einverstanden, dass meine Angaben zur Terminvereinbarung verwendet werde
 </section>
 
 <!-- ===== RECHNER ===== -->
-<section id="rechner">
-<div class="sec" style="max-width: 1240px; margin: 0 auto; padding: 110px 24px">
-<div class="g2" style="gap: 56px; align-items: center">
-<div class="rv" style="display: flex; flex-direction: column; gap: 30px">
-<div style="display: flex; flex-direction: column; gap: 14px">
+<section id="rechner" style="background: #FFFFFF; border-top: 1px solid #E2DBCE; border-bottom: 1px solid #E2DBCE">
+<div class="wrap sec" style="padding-top: 110px; padding-bottom: 110px">
+<div style="display: flex; flex-direction: column; gap: 18px; max-width: 760px; margin-bottom: 44px">
 <span class="kicker">Wirtschaftlichkeit</span>
-<h2 class="serif dh2" style="margin: 0; font-size: 40px; line-height: 1.15">Was die Umstellung <span style="color: #7A5212">Ihrem Betrieb bringt.</span></h2>
-<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A555C">Stellen Sie Ihre Werte ein – das Ergebnis passt sich sofort an.</p>
+<h2 class="serif h2" style="margin: 0; font-size: 48px; line-height: 1.08; color: #14324F">Was die Umstellung <span class="it">Ihrem Betrieb bringt.</span></h2>
+<p class="lead" style="margin: 0">Stellen Sie Ihre eigenen Werte ein. Bei der Vorführung rechnen wir das gemeinsam genau durch.</p>
 </div>
-<label style="display: flex; flex-direction: column; gap: 10px; font-size: 18px">
-<span style="display: flex; justify-content: space-between; gap: 12px"><span>Reinigungsstunden pro Woche</span><strong style="font-size: 20px"><span data-bind="hours"></span> Std.</strong></span>
-<input type="range" min="5" max="120" step="1" value="25" id="in-hours" style="width: 100%; accent-color: #B07A22; min-height: 44px">
-</label>
-<label style="display: flex; flex-direction: column; gap: 10px; font-size: 18px">
-<span style="display: flex; justify-content: space-between; gap: 12px"><span>Stundensatz inkl. Lohnnebenkosten</span><strong style="font-size: 20px"><span data-bind="rate"></span> €</strong></span>
-<input type="range" min="15" max="45" step="1" value="24" id="in-rate" style="width: 100%; accent-color: #B07A22; min-height: 44px">
-</label>
-<label style="display: flex; flex-direction: column; gap: 10px; font-size: 18px">
-<span style="display: flex; justify-content: space-between; gap: 12px"><span>Reinigungsmittel pro Monat</span><strong style="font-size: 20px"><span data-bind="chem"></span> €</strong></span>
-<input type="range" min="0" max="800" step="10" value="150" id="in-chem" style="width: 100%; accent-color: #B07A22; min-height: 44px">
-</label>
+<div class="calc card" style="overflow: hidden">
+<div style="padding: 36px; display: flex; flex-direction: column; gap: 26px">
+<label style="display: flex; flex-direction: column; gap: 8px"><span style="display: flex; justify-content: space-between; font-size: 17px; font-weight: 600">Reinigungsstunden pro Woche<span style="color: #1668AC; white-space: nowrap; padding-left: 12px"><span data-bind="hours"></span> Std.</span></span><input type="range" min="5" max="120" step="1" value="25" id="in-hours" style="width: 100%; accent-color: #1668AC; min-height: 40px"></label>
+<label style="display: flex; flex-direction: column; gap: 8px"><span style="display: flex; justify-content: space-between; font-size: 17px; font-weight: 600">Stundensatz inkl. Lohnnebenkosten<span style="color: #1668AC; white-space: nowrap; padding-left: 12px"><span data-bind="rate"></span> €</span></span><input type="range" min="15" max="45" step="1" value="24" id="in-rate" style="width: 100%; accent-color: #1668AC; min-height: 40px"></label>
+<label style="display: flex; flex-direction: column; gap: 8px"><span style="display: flex; justify-content: space-between; font-size: 17px; font-weight: 600">Reinigungsmittel pro Monat<span style="color: #1668AC; white-space: nowrap; padding-left: 12px"><span data-bind="chem"></span> €</span></span><input type="range" min="0" max="800" step="10" value="150" id="in-chem" style="width: 100%; accent-color: #1668AC; min-height: 40px"></label>
+<span style="font-size: 14px; color: #6B7680; line-height: 1.5">Richtwert, bewusst vorsichtig mit 30 % Zeitersparnis gerechnet. Wasser, Strom und Anschaffung sind nicht berücksichtigt.</span>
 </div>
-<div class="rv" style="border-radius: 20px; padding: 44px; background: #0F1A21; color: #F3F1EC; display: flex; flex-direction: column; gap: 18px; box-shadow: 0 30px 80px rgba(15,26,33,.3)">
-<span style="font-size: 17px; color: #C3CBD0">Ihr Einsparpotenzial pro Jahr</span>
-<span class="serif" style="font-size: 62px; line-height: 1; color: #F3E3BF"><span data-bind="total"></span> €</span>
-<span style="font-size: 19px; line-height: 1.5; color: #E4E8EA">Das sind rund <strong><span data-bind="weekLoss"></span> € pro Woche</strong> und <strong><span data-bind="hoursSaved"></span> Arbeitsstunden</strong> im Jahr, die Ihr Team anders einsetzen kann.</span>
-<div style="display: flex; flex-direction: column; gap: 12px; font-size: 18px; border-top: 1px solid rgba(255,255,255,.15); padding-top: 18px">
-<span style="display: flex; justify-content: space-between"><span>Arbeitszeit (−30 %)</span><strong><span data-bind="timeSave"></span> €</strong></span>
-<span style="display: flex; justify-content: space-between"><span>Reinigungsmittel</span><strong><span data-bind="chemSave"></span> €</strong></span>
+<div style="padding: 36px; background: #14324F; color: #FFFFFF; display: flex; flex-direction: column; gap: 18px; justify-content: center">
+<span style="font-size: 16px; color: #C3D1DC">Ihr mögliches Einsparpotenzial pro Jahr</span>
+<span class="num total" style="font-size: 72px"><span data-bind="total"></span> €</span>
+<span style="font-size: 17px; line-height: 1.55; color: #D3DEE7">Das sind rund <span data-bind="weekLoss"></span> € pro Woche – und <span data-bind="hoursSaved"></span> Arbeitsstunden im Jahr, die Ihr Team anders einsetzen kann.</span>
+<div style="display: flex; flex-direction: column; border-top: 1px solid rgba(255,255,255,.2); font-size: 16px">
+<span style="display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.2)">Arbeitszeit (−30 %)<strong><span data-bind="timeSave"></span> €</strong></span>
+<span style="display: flex; justify-content: space-between; padding: 12px 0">Reinigungsmittel<strong><span data-bind="chemSave"></span> €</strong></span>
 </div>
-<p style="margin: 0; font-size: 15px; color: #AEB8BE; line-height: 1.5">Richtwert, konservativ mit der Untergrenze von 30 % Zeitersparnis berechnet. Wasser und Energie sind nicht berücksichtigt.</p>
-<a href="#anfrage" class="btn">Ersparnis bei einer Vorführung prüfen</a>
+<a href="#anfrage" class="btn" style="background: #FFFFFF; color: #14324F; align-self: flex-start">Ersparnis bei der Vorführung prüfen</a>
 </div>
 </div>
 </div>
 </section>
 
-<!-- ===== TECHNIK (dunkle Szene) ===== -->
-<section id="technik" style="position: relative; color: #F3F1EC; background: radial-gradient(40% 45% at 50% 45%, rgba(201,161,90,.16), transparent 70%), #0A1218">
-<span class="dot" style="left: 18%; top: 22%"></span><span class="dot" style="left: 26%; top: 64%; animation-delay: -1s"></span><span class="dot" style="left: 72%; top: 30%; animation-delay: -2s"></span><span class="dot" style="left: 80%; top: 70%; animation-delay: -.5s"></span><span class="dot" style="left: 60%; top: 82%; animation-delay: -1.6s"></span><span class="dot" style="left: 38%; top: 14%; animation-delay: -2.4s"></span>
-<div class="sec" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 110px 24px; display: flex; flex-direction: column; align-items: center; gap: 40px; text-align: center">
-<span class="rv" style="font-size: 15px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #E2C285">So funktioniert es</span>
-<h2 class="serif dh2 rv" style="margin: 0; font-size: 46px; line-height: 1.1">Wasser und Strom. <span style="color: #F3E3BF">Sonst nichts.</span></h2>
-<div class="techgrid rv" style="width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: center; text-align: left">
-<div class="glass" style="border-radius: 20px; padding: 16px; height: 420px"><div style="position: relative; width: 100%; height: 100%; border-radius: 14px; border: 1.5px dashed rgba(226,194,133,.55); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 16px; color: #F3E3BF"><img src="assets/img/produkt-einsatz.jpg" alt="Microcleaner im Einsatz in einer Profiküche" onerror="this.remove()" class="ph-img"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#E2C285" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m21 17-5-5-9 7"/></svg><span style="font-weight: 700; font-size: 16px">Produktfoto im Einsatz</span><span style="font-size: 14px; color: #C3CBD0">Micro Cleaner im Gastraum oder an der Küche, Querformat</span></div></div>
-<div style="display: flex; flex-direction: column; gap: 26px">
-<p style="margin: 0; font-size: 20px; line-height: 1.65; color: #D7DDE0">Herkömmliche Dampfreiniger arbeiten mit nassem Dampf. Der Micro Cleaner erzeugt extrem heißen, trockenen Mikrodampf: Er löst den Schmutz rein physikalisch, und die Fläche ist fast sofort wieder trocken – auf nahezu allen Oberflächen, von Fliesen und Edelstahl bis zu Polstern.</p>
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px">
-<div style="display: flex; flex-direction: column; gap: 6px; padding-left: 16px; border-left: 3px solid #C8902F"><span class="serif" style="font-size: 30px; line-height: 1.1; color: #F3E3BF">über 180 °C</span><span style="font-size: 17px; color: #C3CBD0">Dampftemperatur</span></div>
-<div style="display: flex; flex-direction: column; gap: 6px; padding-left: 16px; border-left: 3px solid #C8902F"><span class="serif" style="font-size: 30px; line-height: 1.1; color: #F3E3BF">bis zu 9 bar</span><span style="font-size: 17px; color: #C3CBD0">Druck – löst Fett aus Fugen</span></div>
-<div style="display: flex; flex-direction: column; gap: 6px; padding-left: 16px; border-left: 3px solid #C8902F"><span class="serif" style="font-size: 30px; line-height: 1.1; color: #F3E3BF">unter 5 %</span><span style="font-size: 17px; color: #C3CBD0">Wasseranteil – fast sofort trocken</span></div>
-<div style="display: flex; flex-direction: column; gap: 6px; padding-left: 16px; border-left: 3px solid #C8902F"><span class="serif" style="font-size: 30px; line-height: 1.1; color: #F3E3BF">0 €</span><span style="font-size: 17px; color: #C3CBD0">für Reinigungsmittel – jeden Monat</span></div>
-</div>
-<span style="font-size: 14px; color: #AEB8BE">Alle Werte laut Angaben der Green Vision Group.</span>
-</div>
-</div>
-<div class="g3" style="width: 100%; text-align: left">
-<div class="glass rv" style="border-radius: 16px; padding: 26px; display: flex; gap: 18px; align-items: center"><span class="serif" style="font-size: 44px; color: #E2C285">1</span><span style="font-size: 19px; line-height: 1.45">Wasser einfüllen und Gerät einschalten</span></div>
-<div class="glass rv" style="border-radius: 16px; padding: 26px; display: flex; gap: 18px; align-items: center"><span class="serif" style="font-size: 44px; color: #E2C285">2</span><span style="font-size: 19px; line-height: 1.45">Mit Düse oder Tuchaufsatz über die Fläche</span></div>
-<div class="glass rv" style="border-radius: 16px; padding: 26px; display: flex; gap: 18px; align-items: center"><span class="serif" style="font-size: 44px; color: #E2C285">3</span><span style="font-size: 19px; line-height: 1.45">Kein Nachspülen, kein Trocknen, keine Rückstände</span></div>
-</div>
-</div>
-</section>
-
-<!-- ===== EINSATZBEREICHE ===== -->
-<section>
-<div class="sec" style="max-width: 1240px; margin: 0 auto; padding: 110px 24px; display: flex; flex-direction: column; gap: 44px">
-<div class="rv" style="display: flex; flex-direction: column; gap: 14px; max-width: 820px">
-<span class="kicker">Einsatzbereiche</span>
-<h2 class="serif dh2" style="margin: 0; font-size: 40px; line-height: 1.15">Ein Gerät für den <span style="color: #7A5212">gesamten Betrieb.</span></h2>
-</div>
-<div class="g3">
-<div class="card rv" style="padding: 30px; display: flex; flex-direction: column; gap: 10px">
-<span class="serif" style="font-size: 26px; color: #9A6B1F">01</span>
-<span style="font-weight: 700; font-size: 21px">Profiküche und Abzug</span>
-<span style="font-size: 18px; color: #4A555C; line-height: 1.5">Herde, Fritteusenbereich, Abzugshauben und Fliesenfugen</span>
-</div>
-<div class="card rv" style="padding: 30px; display: flex; flex-direction: column; gap: 10px">
-<span class="serif" style="font-size: 26px; color: #9A6B1F">02</span>
-<span style="font-weight: 700; font-size: 21px">Kühl- und Lagerräume</span>
-<span style="font-size: 18px; color: #4A555C; line-height: 1.5">Regale, Dichtungen und Böden – ohne Spritzwasser</span>
-</div>
-<div class="card rv" style="padding: 30px; display: flex; flex-direction: column; gap: 10px">
-<span class="serif" style="font-size: 26px; color: #9A6B1F">03</span>
-<span style="font-weight: 700; font-size: 21px">Gastraum und Polster</span>
-<span style="font-size: 18px; color: #4A555C; line-height: 1.5">Bänke, Stühle, Holz und Theke schonend aufbereiten</span>
-</div>
-<div class="card rv" style="padding: 30px; display: flex; flex-direction: column; gap: 10px">
-<span class="serif" style="font-size: 26px; color: #9A6B1F">04</span>
-<span style="font-weight: 700; font-size: 21px">Hotelzimmer</span>
-<span style="font-size: 18px; color: #4A555C; line-height: 1.5">Matratzen, Teppiche und Vorhänge – Gerüche verschwinden</span>
-</div>
-<div class="card rv" style="padding: 30px; display: flex; flex-direction: column; gap: 10px">
-<span class="serif" style="font-size: 26px; color: #9A6B1F">05</span>
-<span style="font-weight: 700; font-size: 21px">Sanitärbereich</span>
-<span style="font-size: 18px; color: #4A555C; line-height: 1.5">WC, Duschen, Armaturen und Silikonfugen</span>
-</div>
-<div class="card rv" style="padding: 30px; display: flex; flex-direction: column; gap: 10px">
-<span class="serif" style="font-size: 26px; color: #9A6B1F">06</span>
-<span style="font-weight: 700; font-size: 21px">Wellness und Spa</span>
-<span style="font-size: 18px; color: #4A555C; line-height: 1.5">Liegen, Saunabereich und Ruheräume</span>
-</div>
-</div>
-</div>
-</section>
-
-<!-- ===== VERGLEICH ===== -->
-<section style="background: #FFFFFF; border-top: 1px solid #E3DED3; border-bottom: 1px solid #E3DED3">
-<div class="sec" style="max-width: 1080px; margin: 0 auto; padding: 110px 24px; display: flex; flex-direction: column; gap: 40px">
-<h2 class="serif dh2 rv" style="margin: 0; font-size: 40px; line-height: 1.15; text-align: center">Der Vergleich</h2>
-<div class="rv" style="overflow-x: auto; border-radius: 16px; border: 1px solid #E3DED3">
-<div class="cmpwrap" style="min-width: 680px">
-<div class="cmp cmphead" style="background: #0F1A21; color: #FFFFFF; font-size: 17px; font-weight: 700">
-<div style="padding: 20px 24px"></div><div style="padding: 20px 24px">Herkömmliche Reinigung</div><div style="padding: 20px 24px; color: #F3E3BF">MediCleanTEC Micro Cleaner</div>
-</div>
-<div class="cmp" style="border-top: 1px solid #E3DED3; font-size: 18px">
-<div style="padding: 20px 24px; font-weight: 700">Reinigungsmittel</div>
-<div class="ca" style="padding: 20px 24px; color: #5A6268">Laufender Einkauf</div>
-<div class="cb" style="padding: 20px 24px; font-weight: 600; background: #FBF7EE">✓ Keine – nur Wasser</div>
-</div>
-<div class="cmp" style="border-top: 1px solid #E3DED3; font-size: 18px">
-<div style="padding: 20px 24px; font-weight: 700">Wasserverbrauch</div>
-<div class="ca" style="padding: 20px 24px; color: #5A6268">Eimer, Schlauch, Spritzwasser</div>
-<div class="cb" style="padding: 20px 24px; font-weight: 600; background: #FBF7EE">✓ Kaum Wasser – unter 5 % im Dampf</div>
-</div>
-<div class="cmp" style="border-top: 1px solid #E3DED3; font-size: 18px">
-<div style="padding: 20px 24px; font-weight: 700">Rückstände</div>
-<div class="ca" style="padding: 20px 24px; color: #5A6268">Chemiefilm auf Flächen</div>
-<div class="cb" style="padding: 20px 24px; font-weight: 600; background: #FBF7EE">✓ Rückstandsfrei</div>
-</div>
-<div class="cmp" style="border-top: 1px solid #E3DED3; font-size: 18px">
-<div style="padding: 20px 24px; font-weight: 700">Trocknung</div>
-<div class="ca" style="padding: 20px 24px; color: #5A6268">Nachwischen und warten</div>
-<div class="cb" style="padding: 20px 24px; font-weight: 600; background: #FBF7EE">✓ Fast sofort trocken</div>
-</div>
-<div class="cmp" style="border-top: 1px solid #E3DED3; font-size: 18px">
-<div style="padding: 20px 24px; font-weight: 700">Zeitaufwand</div>
-<div class="ca" style="padding: 20px 24px; color: #5A6268">Einweichen und Schrubben</div>
-<div class="cb" style="padding: 20px 24px; font-weight: 600; background: #FBF7EE">✓ 30–50 % schneller</div>
-</div>
-<div class="cmp" style="border-top: 1px solid #E3DED3; font-size: 18px">
-<div style="padding: 20px 24px; font-weight: 700">Mitarbeiter</div>
-<div class="ca" style="padding: 20px 24px; color: #5A6268">Kontakt mit Chemikalien</div>
-<div class="cb" style="padding: 20px 24px; font-weight: 600; background: #FBF7EE">✓ Kein Chemiekontakt</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-
-<!-- ===== GARANTIE ===== -->
-<section>
-<div class="sec" style="max-width: 1240px; margin: 0 auto; padding: 100px 24px">
-<div class="card rv" style="padding: 48px; display: flex; gap: 36px; align-items: center; flex-wrap: wrap; border: 2px solid #D9B26A">
-<svg width="88" height="88" viewBox="0 0 24 24" fill="none" stroke="#9A6B1F" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 3 3 7v5c0 5 4 8 9 9 5-1 9-4 9-9V7z"/><path d="m9 12 2 2 4-4"/></svg>
-<div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 12px">
-<span class="serif" style="font-size: 32px; line-height: 1.15">Unser Versprechen an Sie</span>
-<span style="font-size: 19px; color: #3B454B; line-height: 1.6">Wird Ihre schwierigste Stelle bei der Vorführung nicht sichtbar sauberer als mit Ihrem bisherigen Mittel, entstehen Ihnen keinerlei Kosten und keine weiteren Verpflichtungen. [Optional: Testwoche mit Leihgerät]</span>
-</div>
-<a href="#anfrage" class="btn">Vorführung vereinbaren</a>
-</div>
-</div>
-</section>
-
-<!-- ===== ÜBER UNS ===== -->
+<!-- ===== ÜBER MICH ===== -->
 <section id="ueber-uns">
-<div class="sec techgrid" style="max-width: 1240px; margin: 0 auto; padding: 110px 24px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center">
-<div class="rv" style="display: flex; flex-direction: column; gap: 22px">
-<span class="kicker">Über uns</span>
-<h2 class="serif dh2" style="margin: 0; font-size: 40px; line-height: 1.15">Persönlich für Sie da – <span style="color: #7A5212">vom ersten Anruf bis zum Service.</span></h2>
-<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3B454B">[2–3 Sätze in Ihren Worten: Wer Sie sind, wie lange Sie mit Gastronomie und Hotellerie zu tun haben und warum Sie sich für den Micro Cleaner entschieden haben.]</p>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 18px">
-<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9A6B1F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg>Regionaler Partner der Green Vision Group (Wien)</li>
-<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9A6B1F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg>Vorführung, Einschulung und Service in Salzburg, Ober- und Niederösterreich</li>
-<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9A6B1F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg>Ein fester Ansprechpartner – kein Callcenter</li>
-</ul>
+<div class="wrap sec" style="padding-top: 110px; padding-bottom: 110px">
+<div class="g2" style="align-items: start">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<span class="kicker">Über mich</span>
+<h2 class="serif h2" style="margin: 0; font-size: 48px; line-height: 1.08; color: #14324F">Persönlich für Sie da – <span class="it">vom ersten Anruf bis zum Service.</span></h2>
 </div>
-<div class="rv" style="display: flex; flex-direction: column; gap: 18px">
-<div class="card" style="padding: 26px; display: flex; gap: 20px; align-items: center">
-<div style="width: 112px; height: 112px; border-radius: 50%; flex: none; background: #E9E3D6; border: 1.5px dashed #B9B2A4; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #6B6458; text-align: center">[Foto]</div>
-<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 700; font-size: 20px">Stefan Vielhaber</span><span style="font-size: 17px; color: #4A555C">[Rolle, z. B. Beratung und Vorführung]</span><span style="font-size: 16px; color: #4A555C">[Region, z. B. Salzburg und Oberösterreich]</span></div>
-</div>
-<div class="card" style="padding: 26px; display: flex; gap: 20px; align-items: center">
-<div style="width: 112px; height: 112px; border-radius: 50%; flex: none; background: #E9E3D6; border: 1.5px dashed #B9B2A4; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #6B6458; text-align: center">[Foto]</div>
-<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 700; font-size: 20px">[Name Geschäftspartner]</span><span style="font-size: 17px; color: #4A555C">[Rolle, z. B. Beratung und Vorführung]</span><span style="font-size: 16px; color: #4A555C">[Region, z. B. Salzburg und Oberösterreich]</span></div>
+<div style="display: flex; flex-direction: column; gap: 22px">
+<p class="lead" style="margin: 0; color: #15222C">Ich bin Stefan Vielhaber und betreue Gewerbekunden mit Sitz in Oberösterreich. Als regionaler Partner der Green Vision Group bringe ich den Micro Cleaner zu Betrieben in Salzburg, Ober- und Niederösterreich.</p>
+<p class="lead" style="margin: 0">Sie haben einen festen Ansprechpartner: Ich mache die Vorführung, liefere das Gerät, schule Ihr Team vor Ort ein und bin auch danach erreichbar – ohne Hotline und ohne Warteschleife.</p>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 18px">
+<span style="display: flex; gap: 12px; align-items: baseline"><span style="color: #5E9E2F; font-weight: 700">✓</span>Kauf, Miete oder Leasing – passend zu Ihrem Betrieb</span>
+<span style="display: flex; gap: 12px; align-items: baseline"><span style="color: #5E9E2F; font-weight: 700">✓</span>Einschulung und Service direkt bei Ihnen vor Ort</span>
+<span style="display: flex; gap: 12px; align-items: baseline"><span style="color: #5E9E2F; font-weight: 700">✓</span>Geräte der Marke MediCleanTEC, unabhängig geprüft</span>
 </div>
 </div>
-</div>
-</section>
-
-<!-- ===== STIMMEN (ausgeblendet, bis echte Kundenstimmen vorliegen) ===== -->
-<!-- Kundenstimmen: Attribut hidden entfernen, sobald echte Stimmen eingetragen sind -->
-<section id="stimmen" hidden style="background: #EFEBE2">
-<div class="sec" style="max-width: 1240px; margin: 0 auto; padding: 110px 24px; display: flex; flex-direction: column; gap: 40px">
-<div class="rv" style="display: flex; flex-direction: column; gap: 14px">
-<span class="kicker">Erfahrungen</span>
-<h2 class="serif dh2" style="margin: 0; font-size: 40px; line-height: 1.15">Was Betriebe aus Salzburg, OÖ und NÖ sagen</h2>
-</div>
-<div class="g3">
-<figure class="card rv" style="margin: 0; padding: 32px; display: flex; flex-direction: column; gap: 20px; border-style: dashed">
-<span class="serif" style="font-size: 64px; line-height: .5; color: #C8902F">„</span>
-<blockquote style="margin: 0; font-size: 19px; line-height: 1.6">[Kundenstimme Gastronomie – z. B. Zeitersparnis in der Küche]</blockquote>
-<figcaption style="display: flex; gap: 14px; align-items: center">
-<span style="width: 52px; height: 52px; border-radius: 50%; background: #E9E3D6; border: 1.5px dashed #B9B2A4; flex: none"></span>
-<span style="display: flex; flex-direction: column; font-size: 16px"><strong>[Name], [Funktion]</strong><span style="color: #4A555C">[Restaurant, Ort]</span></span>
-</figcaption>
-</figure>
-<figure class="card rv" style="margin: 0; padding: 32px; display: flex; flex-direction: column; gap: 20px; border-style: dashed">
-<span class="serif" style="font-size: 64px; line-height: .5; color: #C8902F">„</span>
-<blockquote style="margin: 0; font-size: 19px; line-height: 1.6">[Kundenstimme Hotel – z. B. Matratzen und Gerüche]</blockquote>
-<figcaption style="display: flex; gap: 14px; align-items: center">
-<span style="width: 52px; height: 52px; border-radius: 50%; background: #E9E3D6; border: 1.5px dashed #B9B2A4; flex: none"></span>
-<span style="display: flex; flex-direction: column; font-size: 16px"><strong>[Name], [Funktion]</strong><span style="color: #4A555C">[Hotel, Ort]</span></span>
-</figcaption>
-</figure>
-<figure class="card rv" style="margin: 0; padding: 32px; display: flex; flex-direction: column; gap: 20px; border-style: dashed">
-<span class="serif" style="font-size: 64px; line-height: .5; color: #C8902F">„</span>
-<blockquote style="margin: 0; font-size: 19px; line-height: 1.6">[Kundenstimme Großküche – z. B. Lebensmittelkontrolle]</blockquote>
-<figcaption style="display: flex; gap: 14px; align-items: center">
-<span style="width: 52px; height: 52px; border-radius: 50%; background: #E9E3D6; border: 1.5px dashed #B9B2A4; flex: none"></span>
-<span style="display: flex; flex-direction: column; font-size: 16px"><strong>[Name], [Funktion]</strong><span style="color: #4A555C">[Betrieb, Ort]</span></span>
-</figcaption>
-</figure>
 </div>
 </div>
 </section>
 
 <!-- ===== FAQ ===== -->
-<section id="faq">
-<div class="sec" style="max-width: 920px; margin: 0 auto; padding: 110px 24px; display: flex; flex-direction: column; gap: 34px">
-<div class="rv" style="display: flex; flex-direction: column; gap: 14px">
+<section id="faq" style="background: #FFFFFF; border-top: 1px solid #E2DBCE">
+<div class="wrap sec" style="padding-top: 110px; padding-bottom: 110px">
+<div class="g2 faqgrid" style="align-items: start">
+<div style="display: flex; flex-direction: column; gap: 18px">
 <span class="kicker">Häufige Fragen</span>
-<h2 class="serif dh2" style="margin: 0; font-size: 40px; line-height: 1.15">Gute Fragen – klare Antworten</h2>
+<h2 class="serif h2" style="margin: 0; font-size: 48px; line-height: 1.08; color: #14324F">Gute Fragen, <span class="it">klare Antworten.</span></h2>
+<p class="lead" style="margin: 0">Ihre Frage ist nicht dabei? Rufen Sie mich an: <a href="tel:+436601618407" style="font-weight: 600; text-decoration: none">0660 16 18 407</a></p>
 </div>
-<div style="display: flex; flex-direction: column; gap: 12px">
-<details class="card faq" style="border-radius: 14px" open>
-<summary>
-<span>Brauche ich dann noch Reinigungsmittel?</span><span class="faq-sign" aria-hidden="true">+</span>
-</summary>
-<p style="margin: 0; padding: 0 26px 24px; font-size: 18px; line-height: 1.7; color: #3B454B">Für die mit Dampf gereinigten Flächen nicht: Der Mikrotrockendampf arbeitet mit über 180 °C und bis zu 9 bar und löst den Schmutz rein physikalisch. Welche Ihrer Hygiene- und HACCP-Vorgaben Sie damit abdecken, besprechen wir bei der Vorführung anhand der Unterlagen und Prüfzeichen.</p>
+<div style="border-bottom: 1px solid #E2DBCE">
+<details class="faq" open>
+<summary><span>Brauche ich dann noch Reinigungsmittel?</span><span class="faq-sign" aria-hidden="true">+</span></summary>
+<p style="margin: 0; padding: 0 40px 24px 0; font-size: 18px; line-height: 1.65; color: #4D5A64">Für die mit Dampf gereinigten Flächen nicht. Hitze, Druck und die mechanische Wirkung des Dampfes lösen Fett, Kalk und Schmutz rein physikalisch. Welche Ihrer Hygiene- und HACCP-Vorgaben Sie damit abdecken, besprechen wir bei der Vorführung anhand der Prüfunterlagen.</p>
 </details>
-<details class="card faq" style="border-radius: 14px">
-<summary>
-<span>Worin unterscheidet sich das von einem Dampfreiniger aus dem Baumarkt?</span><span class="faq-sign" aria-hidden="true">+</span>
-</summary>
-<p style="margin: 0; padding: 0 26px 24px; font-size: 18px; line-height: 1.7; color: #3B454B">Herkömmliche Dampfreiniger arbeiten mit nassem Dampf und hinterlassen nasse Flächen. Der Micro Cleaner arbeitet mit trockenem Mikrodampf unter 5 % Wasseranteil – die Fläche ist fast sofort trocken und wieder einsatzbereit. Den Unterschied sehen Sie bei der Vorführung direkt.</p>
+<details class="faq">
+<summary><span>Worin unterscheidet sich das von einem Dampfreiniger aus dem Baumarkt?</span><span class="faq-sign" aria-hidden="true">+</span></summary>
+<p style="margin: 0; padding: 0 40px 24px 0; font-size: 18px; line-height: 1.65; color: #4D5A64">Herkömmliche Dampfreiniger arbeiten mit deutlich feuchterem Dampf – die Fläche wird nass und muss nachgewischt werden. Der Micro Cleaner arbeitet mit über 180 °C, bis zu 9 bar und unter 5 % Wasseranteil. Die Fläche ist fast sofort wieder trocken.</p>
 </details>
-<details class="card faq" style="border-radius: 14px">
-<summary>
-<span>Ist die Bedienung für mein Team einfach genug?</span><span class="faq-sign" aria-hidden="true">+</span>
-</summary>
-<p style="margin: 0; padding: 0 26px 24px; font-size: 18px; line-height: 1.7; color: #3B454B">Ja. Wasser einfüllen, einschalten, reinigen. Wir schulen Ihre Mitarbeiter direkt in Ihrem Betrieb in Salzburg, Ober- oder Niederösterreich ein und stehen auch danach für Fragen zur Verfügung.</p>
+<details class="faq">
+<summary><span>Wo geht der gelöste Schmutz hin?</span><span class="faq-sign" aria-hidden="true">+</span></summary>
+<p style="margin: 0; padding: 0 40px 24px 0; font-size: 18px; line-height: 1.65; color: #4D5A64">Der Dampf löst den Schmutz, aufgenommen wird er mit Mikrofasertüchern, die Sie einfach waschen. Es gibt keinen Schmutzwassertank, der entleert und gereinigt werden muss.</p>
 </details>
-<details class="card faq" style="border-radius: 14px">
-<summary>
-<span>Wie sieht das die Lebensmittelkontrolle?</span><span class="faq-sign" aria-hidden="true">+</span>
-</summary>
-<p style="margin: 0; padding: 0 26px 24px; font-size: 18px; line-height: 1.7; color: #3B454B">Laut Green Vision Group sind die Geräte für die Reinigung von Lebensmittelbereichen empfohlen. Da keine Chemie verwendet wird, bleiben auch keine Reinigungsmittel-Rückstände auf Flächen mit Lebensmittelkontakt.</p>
+<details class="faq">
+<summary><span>Ist die Bedienung für mein Team einfach genug?</span><span class="faq-sign" aria-hidden="true">+</span></summary>
+<p style="margin: 0; padding: 0 40px 24px 0; font-size: 18px; line-height: 1.65; color: #4D5A64">Ja. Wasser einfüllen, einschalten, reinigen. Ich schule Ihre Mitarbeiter direkt in Ihrem Betrieb ein und bin auch danach für Fragen erreichbar.</p>
 </details>
-<details class="card faq" style="border-radius: 14px">
-<summary>
-<span>Welche Oberflächen sind geeignet?</span><span class="faq-sign" aria-hidden="true">+</span>
-</summary>
-<p style="margin: 0; padding: 0 26px 24px; font-size: 18px; line-height: 1.7; color: #3B454B">Nahezu alle: Fliesen, Edelstahl, Böden, Fenster, Polster und Textilien. Bei empfindlichen Materialien testen wir gerne direkt bei der Vorführung.</p>
+<details class="faq">
+<summary><span>Wir haben sehr kalkhaltiges Wasser – ist das ein Problem?</span><span class="faq-sign" aria-hidden="true">+</span></summary>
+<p style="margin: 0; padding: 0 40px 24px 0; font-size: 18px; line-height: 1.65; color: #4D5A64">Nein. Das Gerät hat einen selbstentkalkenden Heizstab und ist für normales Leitungswasser ausgelegt. Wie Sie es richtig pflegen, zeige ich Ihnen bei der Einschulung.</p>
 </details>
-<details class="card faq" style="border-radius: 14px">
-<summary>
-<span>Was kostet ein Gerät?</span><span class="faq-sign" aria-hidden="true">+</span>
-</summary>
-<p style="margin: 0; padding: 0 26px 24px; font-size: 18px; line-height: 1.7; color: #3B454B">[Preisrahmen bzw. Kauf, Miete oder Leasing eintragen]. Welches Modell passt, hängt von Ihren Flächen ab. Deshalb beginnen wir mit der kostenlosen Vorführung und berechnen Ihre Ersparnis gemeinsam.</p>
+<details class="faq">
+<summary><span>Wie sieht das die Lebensmittelkontrolle?</span><span class="faq-sign" aria-hidden="true">+</span></summary>
+<p style="margin: 0; padding: 0 40px 24px 0; font-size: 18px; line-height: 1.65; color: #4D5A64">Die Geräte werden für die Reinigung von Lebensmittelbereichen empfohlen. Weil keine Chemie verwendet wird, bleiben auch keine Reinigungsmittel-Rückstände auf Flächen mit Lebensmittelkontakt.</p>
 </details>
-<details class="card faq" style="border-radius: 14px">
-<summary>
-<span>In welchen Regionen kommen Sie zur Vorführung?</span><span class="faq-sign" aria-hidden="true">+</span>
-</summary>
-<p style="margin: 0; padding: 0 26px 24px; font-size: 18px; line-height: 1.7; color: #3B454B">Wir sind in ganz Salzburg, Oberösterreich und Niederösterreich unterwegs – vom Pinzgau bis ins Weinviertel. Die Anfahrt zur Vorführung ist für Sie kostenlos. [Gebiete bei Bedarf anpassen]</p>
+<details class="faq">
+<summary><span>Welche Oberflächen sind geeignet?</span><span class="faq-sign" aria-hidden="true">+</span></summary>
+<p style="margin: 0; padding: 0 40px 24px 0; font-size: 18px; line-height: 1.65; color: #4D5A64">Nahezu alle: Fliesen und Fugen, Edelstahl, Glas, Holz und Naturstein, Polster, Matratzen und Textilien. Bei empfindlichen Materialien testen wir vorher an einer unauffälligen Stelle – am besten gleich bei der Vorführung.</p>
 </details>
-<details class="card faq" style="border-radius: 14px">
-<summary>
-<span>Gehe ich mit der Vorführung eine Verpflichtung ein?</span><span class="faq-sign" aria-hidden="true">+</span>
-</summary>
-<p style="margin: 0; padding: 0 26px 24px; font-size: 18px; line-height: 1.7; color: #3B454B">Nein. Die Vorführung ist kostenlos und unverbindlich. Sie entscheiden in Ruhe, ob und wann Sie umstellen möchten.</p>
+<details class="faq">
+<summary><span>Was kostet ein Gerät?</span><span class="faq-sign" aria-hidden="true">+</span></summary>
+<p style="margin: 0; padding: 0 40px 24px 0; font-size: 18px; line-height: 1.65; color: #4D5A64">Das hängt vom Modell und vom Zubehör ab, und davon, ob Sie kaufen, mieten oder leasen. Nach der Vorführung bekommen Sie ein schriftliches Angebot – zusammen mit der Rechnung, was Sie heute für die Reinigung ausgeben.</p>
 </details>
+<details class="faq">
+<summary><span>In welchen Regionen kommen Sie zur Vorführung?</span><span class="faq-sign" aria-hidden="true">+</span></summary>
+<p style="margin: 0; padding: 0 40px 24px 0; font-size: 18px; line-height: 1.65; color: #4D5A64">In ganz Salzburg, Ober- und Niederösterreich – vom Pinzgau bis ins Weinviertel. Die Anfahrt zur Vorführung ist für Sie kostenlos.</p>
+</details>
+<details class="faq">
+<summary><span>Gehe ich mit der Vorführung eine Verpflichtung ein?</span><span class="faq-sign" aria-hidden="true">+</span></summary>
+<p style="margin: 0; padding: 0 40px 24px 0; font-size: 18px; line-height: 1.65; color: #4D5A64">Nein. Die Vorführung ist kostenlos und unverbindlich. Sie entscheiden in Ruhe, ob und wann Sie umstellen möchten.</p>
+</details>
+</div>
 </div>
 </div>
 </section>
 
 <!-- ===== ABSCHLUSS ===== -->
-<section style="position: relative; overflow: hidden; color: #F3F1EC; background: #0A1218">
-<div class="holo" style="opacity: .3"></div>
-<div style="position: absolute; inset: 0; background: linear-gradient(#0A1218, rgba(10,18,24,.55) 40%, rgba(10,18,24,.55) 60%, #0A1218)"></div>
-<div class="sec" style="position: relative; max-width: 1000px; margin: 0 auto; padding: 130px 24px; display: flex; flex-direction: column; gap: 28px; align-items: center; text-align: center">
-<div class="rv" style="display: flex; justify-content: center"><img src="assets/img/logo-gestapelt-dunkel.png" alt="mikrodampf.at" style="width: 300px; max-width: 70vw; height: auto; display: block"></div>
-<h2 class="serif dh rv" style="margin: 0; font-size: 58px; line-height: 1.1">Sehen Sie das Ergebnis<br><span style="color: #F3E3BF">in Ihrem Betrieb.</span></h2>
-<p class="rv" style="margin: 0; font-size: 21px; color: #D7DDE0; line-height: 1.55">Die nächsten freien Tage für eine Vorführung in Salzburg, Oberösterreich und Niederösterreich:</p>
-<div id="quickdays" class="rv" style="display: flex; gap: 14px; flex-wrap: wrap; justify-content: center"></div>
-<div class="rv" style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; align-items: center">
-<a href="#anfrage" class="btn">Kostenlose Vorführung anfragen</a>
-<a href="tel:+436601618407" class="btn2" style="color: #FFFFFF">Anrufen: 0660 16 18 407</a>
+<section style="background: #14324F; color: #FFFFFF">
+<div class="wrap sec" style="padding-top: 100px; padding-bottom: 100px">
+<div class="g2" style="align-items: center">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<h2 class="serif h2" style="margin: 0; font-size: 52px; line-height: 1.06">Sehen Sie das Ergebnis <span class="it" style="color: #9CC7EC">in Ihrem Betrieb.</span></h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #D3DEE7">Die nächsten freien Tage für eine Vorführung in Salzburg, Ober- und Niederösterreich:</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 18px">
+<div id="quickdays" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px"></div>
+<div style="display: flex; gap: 12px; flex-wrap: wrap">
+<a href="#anfrage" class="btn" style="background: #FFFFFF; color: #14324F; flex: 1 1 220px">Vorführung anfragen</a>
+<a href="tel:+436601618407" class="btn2" style="color: #FFFFFF; border-color: rgba(255,255,255,.4); flex: 1 1 180px">0660 16 18 407</a>
+</div>
+</div>
 </div>
 </div>
 </section>
 
-<footer style="background: #0A1218; border-top: 1px solid rgba(255,255,255,.1); color: #AEB8BE; font-size: 16px; padding-bottom: 100px">
-<div style="max-width: 1240px; margin: 0 auto; padding: 32px 24px; display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap">
-<span style="display: flex; flex-direction: column; gap: 12px"><img src="assets/img/logo-ohne-claim-dunkel.png" alt="mikrodampf.at" style="height: 40px; width: auto; max-width: 260px; display: block; align-self: flex-start; object-fit: contain"><span>© 2026 [IHR FIRMENNAME] · Vertriebspartner der Green Vision Group · Geräte der Marke MediCleanTEC</span></span>
-<span style="display: flex; gap: 24px"><a href="impressum.html" style="color: #E4E8EA">Impressum</a><a href="datenschutz.html" style="color: #E4E8EA">Datenschutz</a></span>
+<footer style="background: #0F2639; color: #AFC0CE; font-size: 15px; padding-bottom: 96px">
+<div class="wrap" style="padding-top: 36px; padding-bottom: 20px; display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap">
+<img src="assets/img/logo-ohne-claim-dunkel.png" alt="mikrodampf.at" style="height: 34px; width: auto">
+<div style="display: flex; gap: 22px; flex-wrap: wrap"><a href="impressum.html" style="color: #E4EAF0">Impressum</a><a href="datenschutz.html" style="color: #E4EAF0">Datenschutz</a></div>
 </div>
+<div class="wrap"><span>© 2026 Stefan Vielhaber · mikrodampf.at · Regionaler Partner der Green Vision Group · Geräte der Marke MediCleanTEC</span></div>
 </footer>
 
-<!-- ===== FESTE LEISTE ===== -->
-<div id="sticky-bar" hidden style="position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 50; width: min(820px, calc(100% - 24px)); border-radius: 14px; padding: 10px 10px 10px 22px; display: flex; align-items: center; justify-content: space-between; gap: 14px; background: #0F1A21; color: #FFFFFF; box-shadow: 0 16px 40px rgba(0,0,0,.35)">
-<span class="barTxt" style="display: flex; align-items: center; gap: 12px; font-size: 17px"><img src="assets/img/tropfen.png" alt="" aria-hidden="true" style="height: 38px; width: auto; flex: none">Kostenlose Vorführung – Termine ab <span data-bind="firstDay"></span></span>
-<a href="tel:+436601618407" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 16px; border-radius: 10px; border: 1.5px solid rgba(255,255,255,.35); color: #FFFFFF; text-decoration: none; font-weight: 600; flex: none">
-<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Anrufen
-</a>
-<a href="#anfrage" class="btn" style="min-height: 52px; font-size: 17px; flex: 1 1 auto; max-width: 300px">Termin vereinbaren</a>
+<div id="sticky-bar" hidden style="position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 50; width: min(760px, calc(100% - 24px)); border-radius: 10px; padding: 10px 10px 10px 18px; display: flex; align-items: center; gap: 14px; background: #FFFFFF; border: 1px solid #E2DBCE; box-shadow: 0 18px 40px -16px rgba(20,50,79,.45)">
+<img src="assets/img/tropfen.png" alt="" aria-hidden="true" style="height: 34px; width: auto; flex: none">
+<span class="barTxt" style="flex: 1; font-size: 16px; line-height: 1.3; color: #15222C"><strong>Kostenlose Vorführung</strong><br><span style="color: #4D5A64">Nächster freier Tag: <span data-bind="firstDay"></span></span></span>
+<a href="tel:+436601618407" class="btn2 barBtn" style="min-height: 48px; font-size: 16px; padding: 0 16px; flex: none">Anrufen</a>
+<a href="#anfrage" class="btn barBtn" style="min-height: 48px; font-size: 16px; padding: 0 18px; flex: 1 1 auto">Termin vereinbaren</a>
 </div>
 
 </div>

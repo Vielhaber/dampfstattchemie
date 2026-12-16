@@ -10,7 +10,7 @@ const CONFIG = {
   // Google-Ads-Conversion (optional): 'AW-XXXXXXXXX/YYYYYYYYYYYY'
   adsConversion: '',
   // Anzahl Dampfpartikel im Startbereich (0 = aus)
-  particles: 80,
+  particles: 0,
   // Vorführtage: wie viele Werktage ab morgen angeboten werden
   bookingDays: 6,
   // WhatsApp-Nummer im internationalen Format ohne +, z. B. '436641234567'
@@ -22,9 +22,9 @@ const CONFIG = {
 const HEADLINES = {
   abzug:    { t: 'Dunstabzug und Herd.', a: 'In Sekunden fettfrei.', s: 'Mikrotrockendampf mit über 180 °C löst Fett aus Filtern, Hauben und Fugen – ohne Entfetter, ohne Einweichen.' },
   fugen:    { t: 'Fliesenfugen wieder hell.', a: 'Ohne Schrubben, ohne Chemie.', s: 'Mikrotrockendampf mit über 9 bar holt Fett und Schmutz aus jeder Fuge – nur mit Wasser und Strom.' },
-  kuehlraum:{ t: 'Kühlraum hygienisch sauber.', a: 'Ohne Spritzwasser.', s: 'Regale, Dichtungen und Böden mit 5 % Restfeuchte reinigen – sofort trocken und wieder einsatzbereit.' },
+  kuehlraum:{ t: 'Kühlraum hygienisch sauber.', a: 'Ohne Spritzwasser.', s: 'Regale, Dichtungen und Böden mit unter 5 % Wasseranteil reinigen – sofort trocken und wieder einsatzbereit.' },
   hotel:    { t: 'Matratzen und Polster.', a: 'Frisch, ohne Chemie.', s: 'Mikrotrockendampf reinigt Matratzen, Teppiche und Vorhänge und nimmt Gerüche – ohne Durchnässen.' },
-  dampfreiniger: { t: 'Profi-Dampfreiniger für die Gastro.', a: 'Mit über 180 °C.', s: 'Kein Baumarktgerät: Mikrotrockendampf mit über 9 bar und nur 5 % Restfeuchte – für Küche, Gastraum und Zimmer.' }
+  dampfreiniger: { t: 'Profi-Dampfreiniger für die Gastro.', a: 'Mit über 180 °C.', s: 'Kein Baumarktgerät: Mikrotrockendampf mit über 9 bar und unter 5 % Wasseranteil – für Küche, Gastraum und Zimmer.' }
 };
 function applyHeadline() {
   const key = new URLSearchParams(location.search).get('thema');
@@ -36,7 +36,8 @@ function applyHeadline() {
     title.textContent = h.t;
     title.append(document.createElement('br'));
     const span = document.createElement('span');
-    span.style.color = '#F3E3BF';
+    span.className = 'it';
+    span.style.color = '#1668AC';
     span.textContent = h.a;
     title.append(span);
   }
@@ -122,7 +123,7 @@ function makeButton(className, cssText) {
 function buildBooking() {
   const zones = $('#zones');
   ZONES.forEach((label, i) => {
-    const b = makeButton('chip', 'display:flex;align-items:center;gap:12px;background:#FFFFFF;color:#1B2226');
+    const b = makeButton('chip', 'display:flex;align-items:center;gap:12px;color:#15222C');
     b.innerHTML = '<span class="box" aria-hidden="true">✓</span>';
     b.append(label);
     b.addEventListener('click', () => { state.zones.has(i) ? state.zones.delete(i) : state.zones.add(i); renderBooking(); });
@@ -141,7 +142,7 @@ function buildBooking() {
 
   const slots = $('#slots');
   SLOTS.forEach((label, i) => {
-    const b = makeButton('chip', 'text-align:center;background:#FFFFFF;color:#1B2226');
+    const b = makeButton('chip', 'text-align:center;color:#15222C');
     b.textContent = label;
     b.addEventListener('click', () => { state.slot = i; $('#step2-hint').hidden = true; renderBooking(); });
     slots.append(b);
@@ -159,7 +160,7 @@ function buildBooking() {
   DAYS.slice(0, 3).forEach((d, i) => {
     const a = document.createElement('a');
     a.href = '#anfrage';
-    a.className = 'glass quickday';
+    a.className = 'quickday';
     a.innerHTML = '<span class="wd"></span><span class="dm"></span>';
     a.querySelector('.wd').textContent = d.wd;
     a.querySelector('.dm').textContent = d.dm;
@@ -199,10 +200,10 @@ function buildBooking() {
       track('generate_lead', { method: 'booking_form' });
       if (CONFIG.adsConversion && typeof window.gtag === 'function') window.gtag('event', 'conversion', { send_to: CONFIG.adsConversion });
     } catch (ex) {
-      err.textContent = 'Das hat leider nicht geklappt. Bitte rufen Sie uns an oder versuchen Sie es erneut.';
+      err.textContent = 'Das hat leider nicht geklappt. Bitte rufen Sie mich an: 0660 16 18 407.';
       err.hidden = false;
       btn.disabled = false;
-      btn.textContent = 'Kostenlose Vorführung anfragen';
+      btn.textContent = 'Vorführung anfragen';
     }
   });
 

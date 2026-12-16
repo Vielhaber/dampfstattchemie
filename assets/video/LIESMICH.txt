@@ -1,4 +1,0 @@
-Hier ablegen:
-  produktvideo.mp4     H.264, 1920x1080, max. ca. 20 MB
-  poster.jpg           Vorschaubild 1920x1080
-  untertitel-de.vtt    Untertitel (WebVTT)
