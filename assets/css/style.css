@@ -49,6 +49,10 @@ input,select,textarea,button{font:inherit}
 @keyframes rv{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
 }
 @media (max-width:1000px){
+.heroGrid{grid-template-columns:minmax(0,1fr) !important;min-height:0 !important;margin-top:28px !important}
+.heroBg>div:nth-of-type(1){background:rgba(10,18,24,.72) !important}
+.heroCard{padding:32px 22px !important}
+#hero-title{white-space:normal !important}
 .g2,.book{grid-template-columns:minmax(0,1fr)}
 .g3{grid-template-columns:minmax(0,1fr)}
 .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
