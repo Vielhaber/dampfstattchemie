@@ -24,7 +24,9 @@ const HEADLINES = {
   fugen:    { t: 'Fliesenfugen wieder hell.', a: 'Ohne Schrubben, ohne Chemie.', s: 'Mikrotrockendampf mit über 9 bar holt Fett und Schmutz aus jeder Fuge – nur mit Wasser und Strom.' },
   kuehlraum:{ t: 'Kühlraum hygienisch sauber.', a: 'Ohne Spritzwasser.', s: 'Regale, Dichtungen und Böden mit unter 5 % Wasseranteil reinigen – sofort trocken und wieder einsatzbereit.' },
   hotel:    { t: 'Matratzen und Polster.', a: 'Frisch, ohne Chemie.', s: 'Mikrotrockendampf reinigt Matratzen, Teppiche und Vorhänge und nimmt Gerüche – ohne Durchnässen.' },
-  dampfreiniger: { t: 'Profi-Dampfreiniger für die Gastro.', a: 'Mit über 180 °C.', s: 'Kein Baumarktgerät: Mikrotrockendampf mit über 9 bar und unter 5 % Wasseranteil – für Küche, Gastraum und Zimmer.' }
+  pflege:   { t: 'Hygiene in Pflege und Praxis.', a: 'Ohne Chemiegeruch.', s: 'Mikrotrockendampf mit über 180 °C reinigt Behandlungsräume, Liegen und Sanitärbereiche – rückstandsfrei, nur mit Wasser.' },
+  kindergarten: { t: 'Kindergarten und Schule.', a: 'Sauber ohne Rückstände.', s: 'Gruppenräume, Spielzeug und Waschräume mit über 180 °C heißem Mikrotrockendampf reinigen – ganz ohne Reinigungsmittel.' },
+  dampfreiniger: { t: 'Profi-Dampfreiniger für Betriebe.', a: 'Mit über 180 °C.', s: 'Kein Baumarktgerät: Mikrotrockendampf mit über 9 bar und unter 5 % Wasseranteil – für Küche, Gastraum und Zimmer.' }
 };
 function applyHeadline() {
   const key = new URLSearchParams(location.search).get('thema');
@@ -78,7 +80,7 @@ function nextWorkdays(n) {
   return out;
 }
 const DAYS = nextWorkdays(CONFIG.bookingDays);
-const ZONES = ['Dunstabzug und Herd', 'Fliesen und Fugen', 'Kühlraum', 'Fritteusenbereich', 'Polster und Bänke', 'Matratzen und Teppiche', 'Sanitärbereich', 'Noch offen – bitte beraten'];
+const ZONES = ['Küche und Abzug', 'Böden, Fliesen und Fugen', 'Sanitärbereich', 'Polster und Textilien', 'Kühl- und Lagerräume', 'Maschinen und Geräte', 'Fahrzeuge', 'Noch offen – bitte beraten'];
 const SLOTS = ['Vormittag', 'Nachmittag'];
 
 const state = { step: 1, zones: new Set(), day: -1, slot: -1 };
