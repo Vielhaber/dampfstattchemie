@@ -51,6 +51,7 @@ input,select,textarea,button{font:inherit}
 @media (max-width:1000px){
 .heroGrid{grid-template-columns:minmax(0,1fr) !important;min-height:0 !important;margin-top:28px !important}
 .heroBg>div:nth-of-type(1){background:rgba(10,18,24,.72) !important}
+.heroImg{left:0 !important;width:100% !important;object-position:40% 50% !important}
 .heroCard{padding:32px 22px !important}
 #hero-title{white-space:normal !important}
 .g2,.book{grid-template-columns:minmax(0,1fr)}
@@ -105,5 +106,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .btn[disabled]{opacity:.6;cursor:wait}
 .ph-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit;background:#0A1218;z-index:1}
 .clean .ph-img,.dirty .ph-img{border-radius:0}
+.skip-link{position:absolute;left:-9999px;top:8px;z-index:100;background:#FFFFFF;color:#0A1218;padding:12px 16px;border-radius:8px;font-weight:700}
+.skip-link:focus{left:8px}
 .skip-link{position:absolute;left:-9999px;top:8px;z-index:100;background:#FFFFFF;color:#0A1218;padding:12px 16px;border-radius:8px;font-weight:700}
 .skip-link:focus{left:8px}
