@@ -10,7 +10,7 @@ const CONFIG = {
   // Google-Ads-Conversion (optional): 'AW-XXXXXXXXX/YYYYYYYYYYYY'
   adsConversion: '',
   // Anzahl Dampfpartikel im Startbereich (0 = aus)
-  particles: 0,
+  particles: 80,
   // Vorführtage: wie viele Werktage ab morgen angeboten werden
   bookingDays: 6,
   // WhatsApp-Nummer im internationalen Format ohne +, z. B. '436641234567'
@@ -36,8 +36,7 @@ function applyHeadline() {
     title.textContent = h.t;
     title.append(document.createElement('br'));
     const span = document.createElement('span');
-    span.className = 'it';
-    span.style.color = '#1668AC';
+    span.style.color = '#F3E3BF';
     span.textContent = h.a;
     title.append(span);
   }
@@ -123,7 +122,7 @@ function makeButton(className, cssText) {
 function buildBooking() {
   const zones = $('#zones');
   ZONES.forEach((label, i) => {
-    const b = makeButton('chip', 'display:flex;align-items:center;gap:12px;color:#15222C');
+    const b = makeButton('chip', 'display:flex;align-items:center;gap:12px;background:#FFFFFF;color:#1B2226');
     b.innerHTML = '<span class="box" aria-hidden="true">✓</span>';
     b.append(label);
     b.addEventListener('click', () => { state.zones.has(i) ? state.zones.delete(i) : state.zones.add(i); renderBooking(); });
@@ -142,7 +141,7 @@ function buildBooking() {
 
   const slots = $('#slots');
   SLOTS.forEach((label, i) => {
-    const b = makeButton('chip', 'text-align:center;color:#15222C');
+    const b = makeButton('chip', 'text-align:center;background:#FFFFFF;color:#1B2226');
     b.textContent = label;
     b.addEventListener('click', () => { state.slot = i; $('#step2-hint').hidden = true; renderBooking(); });
     slots.append(b);
@@ -160,7 +159,7 @@ function buildBooking() {
   DAYS.slice(0, 3).forEach((d, i) => {
     const a = document.createElement('a');
     a.href = '#anfrage';
-    a.className = 'quickday';
+    a.className = 'glass quickday';
     a.innerHTML = '<span class="wd"></span><span class="dm"></span>';
     a.querySelector('.wd').textContent = d.wd;
     a.querySelector('.dm').textContent = d.dm;
@@ -203,7 +202,7 @@ function buildBooking() {
       err.textContent = 'Das hat leider nicht geklappt. Bitte rufen Sie mich an: 0660 16 18 407.';
       err.hidden = false;
       btn.disabled = false;
-      btn.textContent = 'Vorführung anfragen';
+      btn.textContent = 'Kostenlose Vorführung anfragen';
     }
   });
 
@@ -232,7 +231,7 @@ function initCallback() {
       if (CONFIG.adsConversion && typeof window.gtag === 'function') window.gtag('event', 'conversion', { send_to: CONFIG.adsConversion });
     } catch (ex) {
       btn.disabled = false;
-      alertInline(form, 'Das hat leider nicht geklappt. Bitte rufen Sie uns direkt an.');
+      alertInline(form, 'Das hat leider nicht geklappt. Bitte rufen Sie mich direkt an: 0660 16 18 407.');
     }
   });
 }
