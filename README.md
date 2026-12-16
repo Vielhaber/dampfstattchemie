@@ -1,6 +1,6 @@
 # mikrodampf.at – Landingpage
 
-Landingpage für den Vertrieb der MediCleanTEC-Mikrotrockendampf-Geräte als Partner der Green Vision Group an Gastronomie und Hotellerie in Salzburg, Oberösterreich und Niederösterreich. Ziel der Seite: Anfragen für eine **kostenlose Vorführung** über Google Ads.
+Landingpage für den Vertrieb der MediCleanTEC-Mikrotrockendampf-Geräte als Partner der Green Vision Group an Betriebe aller Branchen in ganz Österreich. Ziel der Seite: Anfragen für eine **kostenlose Vorführung** über Google Ads.
 
 Reines HTML, CSS und JavaScript – **kein Build-Schritt, keine Abhängigkeiten**. Läuft auf GitHub Pages, Netlify, Vercel oder jedem Webhosting.
 
