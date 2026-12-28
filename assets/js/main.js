@@ -396,3 +396,18 @@ document.addEventListener('DOMContentLoaded', () => {
   initPhoneTracking();
   initSteam();
 });
+
+/* YouTube erst nach Klick laden (Datenschutz) */
+document.addEventListener('click', function (e) {
+  var b = e.target.closest && e.target.closest('[data-yt]');
+  if (!b) return;
+  var id = b.getAttribute('data-yt');
+  var f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&modestbranding=1';
+  f.title = 'Thermostar/MediCleanTEC – Vorher & Nachher';
+  f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  f.setAttribute('allowfullscreen', '');
+  f.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0';
+  b.replaceWith(f);
+  try { track('video_play', { video: id }); } catch (err) {}
+});
