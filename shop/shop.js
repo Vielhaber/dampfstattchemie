@@ -10,6 +10,8 @@ const SHOP = {
   // Hinweis zu den Preisen (mit Green Vision Group abstimmen!)
   priceNote: 'Alle Preise in Euro inkl. 20 % USt., zzgl. Versandkosten.',
   cartNote: 'Versandkosten und Steuern werden an der Kasse angezeigt.',
+  // Produktbilder liegen lokal in assets/shop/ (true) oder werden vom Hersteller-Medienspeicher geladen (false)
+  localImages: true,
   whatsapp: '436601618407',
   storageKey: 'mikrodampf-warenkorb'
 };
@@ -19,10 +21,11 @@ const $ = (s, r = document) => r.querySelector(s);
 const eur = (n) => n.toLocaleString('de-AT', { style: 'currency', currency: 'EUR' });
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-// Produktbilder liegen im Medienspeicher des Herstellers (Wix) und werden passend skaliert.
+// Produktbilder: lokal (assets/shop/) oder aus dem Medienspeicher des Herstellers (Wix), passend skaliert.
 function img(id, w) {
   if (!id) return '';
   if (id.startsWith('http') || id.startsWith('assets/') || id.startsWith('../')) return id;
+  if (SHOP.localImages) return `../assets/shop/${w > 480 ? 900 : 400}/${id.split('~')[0]}.jpg`;
   const ext = (id.match(/\.(png|jpe?g|webp|gif)$/i) || ['', 'jpg'])[1].toLowerCase().replace('jpeg', 'jpg');
   return `https://static.wixstatic.com/media/${id}/v1/fit/w_${w},h_${w},q_85/produkt.${ext}`;
 }

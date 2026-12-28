@@ -126,4 +126,4 @@ Zubehör-Shop mit 92 Produkten aus dem Sortiment der Green Vision Group (Stand 2
 
 **Kasse freischalten:** Stripe-Konto anlegen → Worker bei Cloudflare anlegen (Anleitung in `tools/stripe-checkout-worker.js`) → Worker-Adresse in `shop/shop.js` eintragen.
 
-**Produktbilder** werden derzeit direkt aus dem Medienspeicher der Green Vision Group (static.wixstatic.com) geladen. Für den Livegang besser selbst hosten (in `assets/shop/` ablegen und in `produkte.json` den Pfad eintragen) und in der Datenschutzerklärung Stripe und – falls Bilder extern bleiben – Wix nennen.
+**Produktbilder** liegen lokal in `assets/shop/900/` und `assets/shop/400/`. Kommen neue Produkte in `produkte.json` dazu, lädt die GitHub Action `.github/workflows/shop-bilder.yml` die fehlenden Bilder automatisch nach. In der Datenschutzerklärung Stripe nennen.

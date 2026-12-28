@@ -122,7 +122,7 @@
 @media (max-width:900px){
 .modalGrid{grid-template-columns:minmax(0,1fr)}
 .modal{padding:22px}
-.hideSm{display:none}
+.hideSm,.shopNav .hideSm{display:none !important}
 .shopTitle{font-size:34px}
 }
 @media (max-width:560px){
