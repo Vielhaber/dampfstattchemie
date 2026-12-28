@@ -83,7 +83,6 @@ input,select,textarea,button{font:inherit}
 .playbtn{width:88px !important;height:88px !important;margin:-44px 0 0 -44px !important}
 .techgrid{grid-template-columns:minmax(0,1fr) !important}
 .barTxt{display:none !important}
-.hdrPhone{display:none !important}
 .stage{height:auto !important;margin-top:32px !important}
 .heroCard{aspect-ratio:auto !important;padding:40px 22px !important}
 #hero{min-height:0 !important;padding:20px 16px 40px !important}
@@ -158,8 +157,40 @@ h1,h2,h3,.serif{overflow-wrap:break-word;hyphens:manual}
 .trustSeals>span{width:100%;text-align:center}
 }
 
-@media (max-width:600px){.hdrShop{display:none !important}}
 
 /* Produktfilm im Technik-Abschnitt */
 .filmTon{position:absolute;right:12px;bottom:12px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid rgba(226,194,133,.6);background:rgba(10,18,24,.7);color:#F3E3BF;font:600 14px/1 Inter,system-ui,sans-serif;cursor:pointer;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .filmTon:hover{background:rgba(10,18,24,.9)}
+
+/* ===== Kopfzeile (neu) ===== */
+.siteHdr{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px 10px 10px 18px;border-radius:18px;background:rgba(10,18,24,.58);border:1px solid rgba(255,255,255,.10);box-shadow:0 18px 50px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.06);-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%)}
+.hdrBrand{display:flex;align-items:center;gap:16px;text-decoration:none;min-width:0}
+.hdrBrand .brandLogo{height:42px;width:auto;display:block}
+.hdrTag{padding-left:16px;border-left:1px solid rgba(255,255,255,.18);font-size:12.5px;line-height:1.35;letter-spacing:.08em;text-transform:uppercase;color:#AEB8BE;white-space:nowrap}
+.hdrNav{display:flex;align-items:center;gap:6px}
+.hdrLink{position:relative;padding:10px 14px;border-radius:10px;color:#E9EDEF;text-decoration:none;font-weight:600;font-size:15.5px;letter-spacing:.01em;transition:color .2s,background .2s}
+.hdrLink::after{content:"";position:absolute;left:14px;right:14px;bottom:5px;height:2px;border-radius:2px;background:#E2C285;transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.hdrLink:hover{color:#FFFFFF;background:rgba(255,255,255,.05)}
+.hdrLink:hover::after{transform:scaleX(1)}
+.hdrRight{display:flex;align-items:center;gap:14px}
+.hdrCall{display:flex;align-items:center;gap:11px;padding:6px 14px 6px 6px;border-radius:14px;color:#FFFFFF;text-decoration:none;transition:background .2s}
+.hdrCall:hover{background:rgba(255,255,255,.06)}
+.hdrCallIcon{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#E2C285;border:1px solid rgba(226,194,133,.55);background:rgba(226,194,133,.08)}
+.hdrCallTxt{display:flex;flex-direction:column;line-height:1.15}
+.hdrCallTxt small{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#AEB8BE}
+.hdrCallTxt strong{font-size:18px;font-weight:700;letter-spacing:.01em}
+.hdrCta{min-height:50px !important;padding:0 22px !important;font-size:16px !important;border-radius:12px !important}
+@media (max-width:1240px){.hdrTag{display:none}}
+@media (max-width:1100px){.hdrNav{display:none}}
+@media (max-width:720px){
+.siteHdr{padding:8px 8px 8px 12px;gap:10px;border-radius:14px}
+.hdrBrand .brandLogo{height:32px !important}
+.hdrCallTxt{display:none}
+.hdrCall{padding:0}
+.hdrCallIcon{width:44px;height:44px}
+.hdrCta{min-height:44px !important;padding:0 14px !important;font-size:14.5px !important}
+}
+@media (max-width:380px){.hdrCta{font-size:13.5px !important;padding:0 11px !important}}
+.siteHdr .hdrCall{display:flex !important;margin:0 !important;padding:6px 14px 6px 6px !important}
+.hdrCta{white-space:nowrap;gap:0 !important}
+@media (max-width:720px){.siteHdr .hdrCall{padding:0 !important}.hdrCtaMore{display:none}}
