@@ -447,3 +447,31 @@ document.addEventListener('click', function (e) {
   }
   try { track('branche', { branche: key }); } catch (e) {}
 })();
+
+/* ---------------- Produktfilm: startet ohne Ton, sobald sichtbar ---------------- */
+(function () {
+  var v = document.querySelector('video.produktfilm');
+  if (!v) return;
+  var btn = v.parentNode.querySelector('.filmTon');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function load() {
+    if (v.getAttribute('src')) return;
+    var small = window.innerWidth < 900 || (navigator.connection && navigator.connection.saveData);
+    v.src = small ? v.dataset.sd : v.dataset.hd;
+  }
+  if (reduce) { v.controls = true; v.preload = 'metadata'; load(); if (btn) btn.hidden = true; return; }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) { load(); var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+        else v.pause();
+      });
+    }, { threshold: 0.35 }).observe(v);
+  } else { load(); v.autoplay = true; }
+  if (btn) btn.addEventListener('click', function () {
+    v.muted = !v.muted;
+    btn.textContent = v.muted ? 'Ton an' : 'Ton aus';
+    btn.setAttribute('aria-pressed', String(!v.muted));
+    if (!v.muted) { if (v.currentTime > 1) v.currentTime = 0; v.play(); try { track('video_play', { video: 'produktfilm' }); } catch (e) {} }
+  });
+})();

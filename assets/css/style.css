@@ -159,3 +159,7 @@ h1,h2,h3,.serif{overflow-wrap:break-word;hyphens:manual}
 }
 
 @media (max-width:600px){.hdrShop{display:none !important}}
+
+/* Produktfilm im Technik-Abschnitt */
+.filmTon{position:absolute;right:12px;bottom:12px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid rgba(226,194,133,.6);background:rgba(10,18,24,.7);color:#F3E3BF;font:600 14px/1 Inter,system-ui,sans-serif;cursor:pointer;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.filmTon:hover{background:rgba(10,18,24,.9)}
