@@ -22,11 +22,11 @@ const CONFIG = {
 const HEADLINES = {
   abzug:    { t: 'Dunstabzug und Herd.', a: 'In Sekunden fettfrei.', s: 'Mikrotrockendampf mit über 180 °C löst Fett aus Filtern, Hauben, Fugen u. v. m. – ohne Entfetter, ohne Einweichen.' },
   fugen:    { t: 'Fliesenfugen wieder hell.', a: 'Ohne Schrubben, ohne Chemie.', s: 'Mikrotrockendampf mit über 9 bar holt Fett und Schmutz aus jeder Fuge – nur mit Wasser und Strom.' },
-  kuehlraum:{ t: 'Kühlraum hygienisch sauber.', a: 'Ohne Spritzwasser.', s: 'Regale, Dichtungen, Böden u. v. m. mit unter 5 % Wasseranteil reinigen – sofort trocken und wieder einsatzbereit.' },
+  kuehlraum:{ t: 'Kühlraum hygienisch sauber.', a: 'Ohne Spritzwasser.', s: 'Regale, Dichtungen, Böden u. v. m. mit unter 5 % Wasseranteil reinigen – sofort trocken und wieder einsatzbereit.' },
   hotel:    { t: 'Matratzen und Polster.', a: 'Frisch, ohne Chemie.', s: 'Mikrotrockendampf reinigt Matratzen, Teppiche, Vorhänge u. v. m. und nimmt Gerüche – ohne Durchnässen.' },
   pflege:   { t: 'Hygiene in Pflege und Praxis.', a: 'Ohne Chemiegeruch.', s: 'Mikrotrockendampf mit über 180 °C reinigt Behandlungsräume, Liegen, Sanitärbereiche u. v. m. – rückstandsfrei, nur mit Wasser.' },
   kindergarten: { t: 'Kindergarten und Schule.', a: 'Sauber ohne Rückstände.', s: 'Gruppenräume, Spielzeug, Waschräume u. v. m. mit über 180 °C heißem Mikrotrockendampf reinigen – ganz ohne Reinigungsmittel.' },
-  dampfreiniger: { t: 'Profi-Dampfreiniger für Betriebe.', a: 'Mit über 180 °C.', s: 'Kein Baumarktgerät: Mikrotrockendampf mit über 9 bar und unter 5 % Wasseranteil – für Küche, Sanitär, Böden, Polster u. v. m.' }
+  dampfreiniger: { t: 'Profi-Dampfreiniger für Betriebe.', a: 'Mit über 180 °C.', s: 'Kein Baumarktgerät: Mikrotrockendampf mit über 9 bar und unter 5 % Wasseranteil – für Küche, Sanitär, Böden, Polster u. v. m.' }
 };
 function applyHeadline() {
   const key = new URLSearchParams(location.search).get('thema');
@@ -276,7 +276,7 @@ function initCalculator() {
   if (!h) return;
   const update = () => {
     const hours = Number(h.value), rate = Number(r.value), chem = Number(c.value);
-    const timeSave = hours * 52 * rate * 0.30;   // konservativ: 30 % Zeitersparnis
+    const timeSave = hours * 52 * rate * 0.30;   // konservativ: 30 % Zeitersparnis
     const chemSave = chem * 12;
     bind('hours', hours); bind('rate', rate); bind('chem', chem);
     bind('timeSave', fmt(timeSave)); bind('chemSave', fmt(chemSave));
@@ -417,7 +417,7 @@ document.addEventListener('click', function (e) {
  * Aufruf z. B. mit https://mikrodampf.at/?branche=gastro
  * Ohne oder mit unbekanntem Parameter bleibt die allgemeine Überschrift stehen. */
 (function () {
-  var GOLD = 'Ohne Chemie – in bis zu 50 % weniger Zeit.';
+  var GOLD = 'Ohne Chemie – in bis zu 50 % weniger Zeit.';
   var BASIS = 'Der MediCleanTEC Micro Cleaner löst Schmutz mit über 180 °C heißem Trockendampf – nur mit Wasser und Strom.';
   var V = {
     gastro:   ['Küche, Abzug und Fugen fettfrei.', GOLD, ' Für Restaurant, Gastraum, Hotelküche, Kantine u. v. m.'],
