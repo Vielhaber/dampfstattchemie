@@ -407,6 +407,7 @@ document.addEventListener('click', function (e) {
   f.title = 'Thermostar/MediCleanTEC – Vorher & Nachher';
   f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
   f.setAttribute('allowfullscreen', '');
+  f.referrerPolicy = 'strict-origin-when-cross-origin'; // YouTube verlangt einen Referer, sonst Fehler 153
   f.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0';
   b.replaceWith(f);
   try { track('video_play', { video: id }); } catch (err) {}
