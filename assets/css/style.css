@@ -145,3 +145,6 @@ h1,h2,h3,.serif{overflow-wrap:break-word;hyphens:manual}
 @media (max-width:520px){.dh2{font-size:26px !important}.calcTotal{font-size:48px !important}.techgrid span{overflow-wrap:anywhere}}
 
 @media (min-width:1240px){.nobr{white-space:nowrap}}
+
+/* Siegel */
+@media (max-width:520px){.sealGrid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.sealTile img{height:84px !important}}
