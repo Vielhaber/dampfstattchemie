@@ -135,3 +135,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 strong[style*="font-size: 20px"]{white-space:nowrap}
 /* Touch-Geräte: größere Tippflächen für Telefonnummern und Fußzeilen-Links */
 @media (max-width:1000px){a[href^="tel:"]{display:inline-block;padding-top:10px;padding-bottom:10px;margin-top:-10px;margin-bottom:-10px}footer a{display:inline-block;padding:10px 4px;margin:-10px 0}}
+
+/* Video-Bühne: Seitenkarten immer gleich weit sichtbar */
+@media (min-width:1001px){.stage>.floatC{width:min(900px,calc(100% - 340px)) !important}}
