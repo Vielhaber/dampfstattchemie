@@ -194,3 +194,6 @@ h1,h2,h3,.serif{overflow-wrap:break-word;hyphens:manual}
 .siteHdr .hdrCall{display:flex !important;margin:0 !important;padding:6px 14px 6px 6px !important}
 .hdrCta{white-space:nowrap;gap:0 !important}
 @media (max-width:720px){.siteHdr .hdrCall{padding:0 !important}.hdrCtaMore{display:none}}
+.hdrLink,.hdrCallTxt strong{white-space:nowrap}
+.hdrCallTxt{flex-direction:row;align-items:center}
+.hdrCallTxt strong{font-size:17px}
