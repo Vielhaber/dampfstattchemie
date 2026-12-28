@@ -1,0 +1,29 @@
+name: Shop-Produktbilder übernehmen
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "tools/bilder_holen.py"
+      - "shop/produkte.json"
+
+permissions:
+  contents: write
+
+jobs:
+  bilder:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Bilder laden
+        run: python tools/bilder_holen.py
+      - name: Bilder speichern
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/shop
+          git diff --cached --quiet || git commit -m "Shop: Produktbilder lokal übernommen"
+          git push
