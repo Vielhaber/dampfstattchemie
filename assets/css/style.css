@@ -138,3 +138,10 @@ strong[style*="font-size: 20px"]{white-space:nowrap}
 
 /* Video-Bühne: Seitenkarten immer gleich weit sichtbar */
 @media (min-width:1001px){.stage>.floatC{width:min(900px,calc(100% - 340px)) !important}}
+
+/* Lange Wörter in Überschriften sauber umbrechen statt überlaufen */
+h1,h2,h3,.serif{overflow-wrap:break-word;hyphens:manual}
+.side .serif{overflow-wrap:normal}
+@media (max-width:520px){.dh2{font-size:26px !important}.calcTotal{font-size:48px !important}.techgrid span{overflow-wrap:anywhere}}
+
+@media (min-width:1240px){.nobr{white-space:nowrap}}
