@@ -107,3 +107,23 @@ Texte stehen in `HEADLINES` in `assets/js/main.js`.
 - MediCleanTEC und Thermostar sind Marken ihrer jeweiligen Rechteinhaber. Bild- und Videomaterial der Green Vision Group nur mit deren Freigabe verwenden.
 - Alle Produktkennzahlen (über 180 °C, bis zu 9 bar, unter 5 % Wasseranteil, 30–50 % Zeitersparnis) stammen aus Angaben der Green Vision Group.
 - Barrierearm umgesetzt: große Schrift, echte Buttons und Formularfelder, Tastaturbedienung, „Bewegung reduzieren“ wird respektiert.
+
+## Shop (`/shop/`)
+
+Zubehör-Shop mit 92 Produkten aus dem Sortiment der Green Vision Group (Stand 28.12.2026, Preise 1:1 übernommen).
+
+| Datei | Zweck |
+|---|---|
+| `shop/index.html`, `shop.css`, `shop.js` | Katalog mit Kategorien, Suche, Produktansicht, Warenkorb |
+| `shop/produkte.json` | Produktdaten (Name, Preis, Kategorie, Beschreibung, Bilder) – hier Preise/Texte ändern |
+| `shop/versand.html`, `agb.html`, `widerruf.html` | Rechtstexte als **Entwurf** mit gelben Platzhaltern – vor Livegang prüfen lassen |
+| `shop/danke.html` | Seite nach erfolgreicher Zahlung |
+| `tools/stripe-checkout-worker.js` | Stripe-Kasse (Cloudflare Worker), Anleitung im Dateikopf |
+| `tools/build_worker.py` | erzeugt den Worker neu, wenn sich Preise in `produkte.json` ändern |
+| `tools/build_shop_pages.py` | erzeugt die Rechtstexte neu |
+
+**Solange `SHOP.checkoutEndpoint` in `shop/shop.js` leer ist**, zeigt der Warenkorb statt der Kasse „Bestellung per WhatsApp senden“ und die Telefonnummer.
+
+**Kasse freischalten:** Stripe-Konto anlegen → Worker bei Cloudflare anlegen (Anleitung in `tools/stripe-checkout-worker.js`) → Worker-Adresse in `shop/shop.js` eintragen.
+
+**Produktbilder** werden derzeit direkt aus dem Medienspeicher der Green Vision Group (static.wixstatic.com) geladen. Für den Livegang besser selbst hosten (in `assets/shop/` ablegen und in `produkte.json` den Pfad eintragen) und in der Datenschutzerklärung Stripe und – falls Bilder extern bleiben – Wix nennen.

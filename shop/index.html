@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop: Zubehör für Trockendampfreiniger | mikrodampf.at</title>
+<meta name="description" content="Original-Zubehör für MediCleanTEC und Thermostar Trockendampfreiniger: Lanzen, Bürsten, Mikrofasertücher, Dampfmop, Schläuche, Gerätewagen, HB Solution u. v. m. – online bestellen.">
+<link rel="canonical" href="https://mikrodampf.at/shop/">
+<meta name="theme-color" content="#0A1218">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_AT">
+<meta property="og:title" content="Shop – Zubehör für Trockendampfreiniger | mikrodampf.at">
+<meta property="og:description" content="Lanzen, Bürsten, Mikrofasertücher, Dampfmop, Schläuche, Gerätewagen u. v. m. für MediCleanTEC und Thermostar.">
+<meta property="og:url" content="https://mikrodampf.at/shop/">
+<meta property="og:image" content="https://mikrodampf.at/assets/img/og-image.png">
+<link rel="icon" href="../assets/img/favicon.ico" sizes="any">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="shop.css">
+</head>
+<body class="shopBody">
+
+<!-- ===== KOPF ===== -->
+<header class="shopHead">
+<div class="shopHeadIn">
+<a href="../index.html" class="shopBrand" aria-label="mikrodampf.at – zur Startseite">
+<img src="../assets/img/logo-ohne-claim-dunkel.png" alt="mikrodampf.at" style="height: 40px; width: auto; display: block">
+<span>Shop · Smart Cleaning Concept</span>
+</a>
+<nav class="shopNav">
+<a href="../index.html" class="shopNavLink">Startseite</a>
+<a href="../index.html#anfrage" class="shopNavLink hideSm">Kostenlose Vorführung</a>
+<a href="tel:+436601618407" class="shopNavLink hideSm">0660 16 18 407</a>
+<button type="button" class="cartBtn" id="cartBtn" aria-label="Warenkorb öffnen">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1.4"/><circle cx="19" cy="21" r="1.4"/><path d="M2.5 3h3l2.4 12.2a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 2-1.6L22 7H6.2"/></svg>
+<span>Warenkorb</span><span class="cartCount" id="cartCount">0</span>
+</button>
+</nav>
+</div>
+</header>
+
+<!-- ===== TITEL ===== -->
+<section class="shopHero">
+<div class="shopWrap">
+<span class="kicker" style="color: #E2C285">Original-Zubehör</span>
+<h1 class="serif shopTitle">Zubehör für Ihren <span style="color: #F3E3BF">Trockendampf&shy;reiniger</span></h1>
+<p class="shopLead">Lanzen, Bürsten, Mikrofasertücher, Dampfmop, Schläuche, Gerätewagen, HB Solution u. v. m. – passend für MediCleanTEC und Thermostar. Bequem online bestellen.</p>
+<ul class="shopUsp">
+<li><span>✓</span>Original-Zubehör der Marken MediCleanTEC und Thermostar</li>
+<li><span>✓</span>Persönliche Beratung: <a href="tel:+436601618407">0660 16 18 407</a></li>
+<li><span>✓</span>Sichere Zahlung, Versand in ganz Österreich</li>
+</ul>
+</div>
+</section>
+
+<!-- ===== KATALOG ===== -->
+<main class="shopWrap shopMain">
+<div class="shopTools">
+<label class="shopSearch">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6B6458" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<input type="search" id="q" placeholder="Produkt suchen, z. B. Bürste, Tuch, Lanze …" aria-label="Produkt suchen">
+</label>
+<select id="sort" aria-label="Sortierung" class="shopSort">
+<option value="kat">Sortierung: Kategorie</option>
+<option value="top">Beliebt zuerst</option>
+<option value="auf">Preis aufsteigend</option>
+<option value="ab">Preis absteigend</option>
+<option value="name">Name A–Z</option>
+</select>
+</div>
+<div class="catBar" id="cats" role="tablist" aria-label="Kategorien"></div>
+<p class="resultInfo" id="info" aria-live="polite"></p>
+<div class="grid" id="grid"></div>
+<p class="priceNote" id="priceNote"></p>
+
+<div class="shopCta card">
+<div>
+<strong class="serif" style="font-size: 24px; display: block">Noch kein Trockendampfreiniger?</strong>
+<span style="color: #3B454B; font-size: 17px; line-height: 1.55">Den MediCleanTEC Micro Cleaner führe ich Ihnen kostenlos vor – im Betrieb oder zu Hause, in ganz Österreich.</span>
+</div>
+<a href="../index.html#anfrage" class="btn">Kostenlose Vorführung vereinbaren →</a>
+</div>
+</main>
+
+<!-- ===== PRODUKT-DETAIL ===== -->
+<div class="overlay" id="pOverlay" hidden>
+<div class="modal" role="dialog" aria-modal="true" aria-labelledby="pName">
+<button type="button" class="xBtn" data-close aria-label="Schließen">×</button>
+<div class="modalGrid">
+<div>
+<div class="pMain"><img id="pImg" alt=""></div>
+<div class="pThumbs" id="pThumbs"></div>
+</div>
+<div class="pInfo">
+<span class="pCat" id="pCat"></span>
+<h2 class="serif" id="pName"></h2>
+<div class="pPrice"><span id="pPrice"></span><small id="pTax"></small></div>
+<div class="pBuy">
+<div class="qty"><button type="button" id="qMinus" aria-label="Weniger">−</button><input id="qVal" type="number" min="1" max="99" value="1" aria-label="Menge"><button type="button" id="qPlus" aria-label="Mehr">+</button></div>
+<button type="button" class="btn" id="pAdd" style="flex: 1">In den Warenkorb</button>
+</div>
+<div class="pDesc" id="pDesc"></div>
+<p class="pSku" id="pSku"></p>
+</div>
+</div>
+</div>
+</div>
+
+<!-- ===== WARENKORB ===== -->
+<div class="overlay" id="cOverlay" hidden>
+<aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="cTitle">
+<div class="drawerHead"><strong class="serif" id="cTitle" style="font-size: 22px">Ihr Warenkorb</strong><button type="button" class="xBtn" data-close aria-label="Schließen" style="position: static">×</button></div>
+<div class="drawerBody" id="cItems"></div>
+<div class="drawerFoot" id="cFoot">
+<div class="sumRow"><span>Zwischensumme</span><strong id="cSum">0,00 €</strong></div>
+<p class="sumNote" id="cNote"></p>
+<button type="button" class="btn" id="checkout" style="width: 100%">Zur Kasse</button>
+<div id="fallback" hidden class="fallback">
+<p>Die Online-Zahlung wird gerade eingerichtet. Bestellen Sie bis dahin ganz einfach per WhatsApp oder Telefon – Sie erhalten eine Bestätigung mit Rechnung.</p>
+<a class="btn" id="waOrder" href="#" target="_blank" rel="noopener" style="width: 100%">Bestellung per WhatsApp senden</a>
+<a class="btn2" href="tel:+436601618407" style="width: 100%; color: #1B2226; margin-top: 10px">Anrufen: 0660 16 18 407</a>
+</div>
+<p class="legalLinks"><a href="versand.html">Versand &amp; Zahlung</a> · <a href="agb.html">AGB</a> · <a href="widerruf.html">Widerrufsrecht</a></p>
+</div>
+</aside>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<footer class="shopFoot">
+<div class="shopWrap shopFootIn">
+<span>© 2026 Stefan Vielhaber · mikrodampf.at · Smart Cleaning Concept · Geräte und Zubehör der Marken MediCleanTEC und Thermostar</span>
+<span class="shopFootLinks"><a href="versand.html">Versand &amp; Zahlung</a><a href="agb.html">AGB</a><a href="widerruf.html">Widerruf</a><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a></span>
+</div>
+</footer>
+
+<script src="shop.js"></script>
+</body>
+</html>

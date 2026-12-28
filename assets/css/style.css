@@ -157,3 +157,5 @@ h1,h2,h3,.serif{overflow-wrap:break-word;hyphens:manual}
 .trustSeals img{height:40px !important}
 .trustSeals>span{width:100%;text-align:center}
 }
+
+@media (max-width:600px){.hdrShop{display:none !important}}
