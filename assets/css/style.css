@@ -70,10 +70,6 @@ input,select,textarea,button{font:inherit}
 .dh2{font-size:30px !important}
 .sec{padding:72px 20px !important}
 .navlinks{display:none !important}
-.page>section,.page>footer{order:10}
-.page>#hero{order:0}
-.page>.trust{order:1}
-.page>#anfrage{order:2}
 .book>.card,.book>.bookCol{order:-1}
 .motivBild{display:none !important}
 .cmpwrap{min-width:0 !important}
@@ -148,3 +144,16 @@ h1,h2,h3,.serif{overflow-wrap:break-word;hyphens:manual}
 
 /* Siegel */
 @media (max-width:520px){.sealGrid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.sealTile img{height:84px !important}}
+
+/* Conversion-Umbau: Hero kompakt am Handy, Siegel in der Vertrauensleiste */
+@media (max-width:1000px){.heroMeta{font-size:15px !important}}
+@media (max-width:600px){
+.heroMore{display:none}
+#hero-title{font-size:30px !important}
+#hero-sub{font-size:17px !important;margin-top:14px !important}
+.heroCard{padding:26px 20px !important}
+.heroMeta li:nth-child(2){display:none !important}
+.trustSeals{gap:14px !important}
+.trustSeals img{height:40px !important}
+.trustSeals>span{width:100%;text-align:center}
+}

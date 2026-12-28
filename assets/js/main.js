@@ -412,3 +412,38 @@ document.addEventListener('click', function (e) {
   b.replaceWith(f);
   try { track('video_play', { video: id }); } catch (err) {}
 });
+
+/* ---------------- Passende Überschrift je Google-Ads-Anzeigengruppe ----------------
+ * Aufruf z. B. mit https://mikrodampf.at/?branche=gastro
+ * Ohne oder mit unbekanntem Parameter bleibt die allgemeine Überschrift stehen. */
+(function () {
+  var GOLD = 'Ohne Chemie – in bis zu 50 % weniger Zeit.';
+  var BASIS = 'Der MediCleanTEC Micro Cleaner löst Schmutz mit über 180 °C heißem Trockendampf – nur mit Wasser und Strom.';
+  var V = {
+    gastro:   ['Küche, Abzug und Fugen fettfrei.', GOLD, ' Für Restaurant, Gastraum, Hotelküche, Kantine u. v. m.'],
+    hotel:    ['Zimmer, Bäder und Polster hygienisch sauber.', GOLD, ' Für Hotel, Pension, Wellness, Gastraum u. v. m.'],
+    pflege:   ['Hygienisch sauber in Pflege und Praxis.', GOLD, ' Für Pflegeheim, Arztpraxis, Therapie, Hilfsmittel u. v. m.'],
+    praxis:   ['Hygienisch sauber in Praxis und Pflege.', GOLD, ' Für Arztpraxis, Zahnarzt, Therapie, Pflege u. v. m.'],
+    lebensmittel: ['Lebensmittelbereiche rückstandsfrei sauber.', GOLD, ' Für Bäckerei, Metzgerei, Produktion, Supermarkt u. v. m.'],
+    handwerk: ['Öl, Fett und Schmutz weg.', GOLD, ' Für Werkstatt, Maschinen, Fahrzeuge, Produktion u. v. m.'],
+    gewerbe:  ['Fett, Kalk und Keime weg.', GOLD, ' Für Betriebe aller Branchen – Büro, Handel, Werkstatt, Kindergarten u. v. m.'],
+    privat:   ['Ihr Zuhause hygienisch sauber.', 'Ohne Chemie – nur mit Wasser und Strom.', ' Für Küche, Bad, Böden, Polster u. v. m. – ideal für Allergiker, Kinder und Haustiere.']
+  };
+  V.zuhause = V.privat; V.werkstatt = V.handwerk; V.hotellerie = V.hotel; V.arzt = V.praxis; V.baeckerei = V.lebensmittel;
+  var key = '';
+  try { key = (new URLSearchParams(location.search).get('branche') || '').toLowerCase(); } catch (e) {}
+  var v = V[key];
+  if (!v) return;
+  var t = document.getElementById('hero-title');
+  var s = document.getElementById('hero-sub');
+  if (t) {
+    t.textContent = v[0];
+    t.appendChild(document.createElement('br'));
+    var g = document.createElement('span'); g.style.color = '#F3E3BF'; g.textContent = v[1]; t.appendChild(g);
+  }
+  if (s) {
+    s.textContent = BASIS;
+    var m = document.createElement('span'); m.className = 'heroMore'; m.textContent = v[2]; s.appendChild(m);
+  }
+  try { track('branche', { branche: key }); } catch (e) {}
+})();
