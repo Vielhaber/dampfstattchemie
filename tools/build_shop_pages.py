@@ -71,7 +71,7 @@ PAGES["agb.html"] = ("Allgemeine Geschäftsbedingungen", "index,follow", f"""{HI
 <p>Stand: {ph('Datum')}</p>
 
 <h2>1. Geltungsbereich</h2>
-<p>Diese Allgemeinen Geschäftsbedingungen gelten für alle Bestellungen über den Online-Shop unter mikrodampf.at zwischen {ph('Firmenname / Name des Unternehmers')}, {ph('Anschrift')}, {ph('UID-Nummer, Firmenbuchnummer falls vorhanden')} (im Folgenden „wir“) und unseren Kundinnen und Kunden. Verbraucher im Sinne dieser AGB sind Personen im Sinne des § 1 Konsumentenschutzgesetz (KSchG).</p>
+<p>Diese Allgemeinen Geschäftsbedingungen gelten für alle Bestellungen über den Online-Shop unter mikrodampf.at zwischen Jaqueline Zöttl und Stefan Vielhaber {ph('Unternehmensbezeichnung prüfen')}, Gründbergstrasse 8, 4400 Steyr, UID ATU65929034 (im Folgenden „wir“) und unseren Kundinnen und Kunden. Verbraucher im Sinne dieser AGB sind Personen im Sinne des § 1 Konsumentenschutzgesetz (KSchG).</p>
 
 <h2>2. Vertragsabschluss</h2>
 <p>Die Darstellung der Produkte im Shop ist kein verbindliches Angebot, sondern eine Aufforderung zur Bestellung. Mit dem Absenden der Bestellung und dem Abschluss des Bezahlvorgangs geben Sie ein verbindliches Angebot zum Kauf der im Warenkorb enthaltenen Waren ab. Der Vertrag kommt zustande, wenn wir die Bestellung per E-Mail bestätigen oder die Ware versenden.</p>
@@ -101,7 +101,7 @@ PAGES["agb.html"] = ("Allgemeine Geschäftsbedingungen", "index,follow", f"""{HI
 <p>Es gilt österreichisches Recht unter Ausschluss des UN-Kaufrechts. Gegenüber Verbrauchern gilt diese Rechtswahl nur, soweit dadurch nicht zwingende Schutzbestimmungen des Staates entzogen werden, in dem sie ihren gewöhnlichen Aufenthalt haben. Gerichtsstand für Unternehmer ist {ph('Steyr')}.</p>
 
 <h2>11. Kontakt</h2>
-<p>{ph('Firmenname')}, {ph('Anschrift')} · Telefon <a href="tel:+436601618407">0660 16 18 407</a> · E-Mail {ph('E-Mail-Adresse')}</p>
+<p>Jaqueline Zöttl und Stefan Vielhaber, Gründbergstrasse 8, 4400 Steyr · Telefon <a href="tel:+436601618407">0660 16 18 407</a> · E-Mail <a href="mailto:office@mikrodampf.at">office@mikrodampf.at</a></p>
 """, "")
 
 PAGES["widerruf.html"] = ("Widerrufsrecht", "index,follow", f"""{HINT}
@@ -111,13 +111,13 @@ PAGES["widerruf.html"] = ("Widerrufsrecht", "index,follow", f"""{HINT}
 
 <h2>Widerrufsrecht</h2>
 <p>Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die Waren in Besitz genommen haben bzw. hat. Bei mehreren Waren in einer Bestellung, die getrennt geliefert werden, beginnt die Frist mit Erhalt der letzten Ware.</p>
-<p>Um Ihr Widerrufsrecht auszuüben, müssen Sie uns – {ph('Firmenname')}, {ph('Anschrift')}, Telefon 0660 16 18 407, E-Mail {ph('E-Mail-Adresse')} – mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief oder eine E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das unten stehende Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist.</p>
+<p>Um Ihr Widerrufsrecht auszuüben, müssen Sie uns – Jaqueline Zöttl und Stefan Vielhaber, Gründbergstrasse 8, 4400 Steyr, Telefon 0660 16 18 407, E-Mail <a href="mailto:office@mikrodampf.at">office@mikrodampf.at</a> – mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief oder eine E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das unten stehende Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist.</p>
 <p>Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.</p>
 
 <h2>Folgen des Widerrufs</h2>
 <p>Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, einschließlich der Lieferkosten (mit Ausnahme der zusätzlichen Kosten, die sich daraus ergeben, dass Sie eine andere Art der Lieferung als die von uns angebotene, günstigste Standardlieferung gewählt haben), unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte berechnet.</p>
 <p>Wir können die Rückzahlung verweigern, bis wir die Waren wieder zurückerhalten haben oder bis Sie den Nachweis erbracht haben, dass Sie die Waren zurückgesandt haben, je nachdem, welches der frühere Zeitpunkt ist.</p>
-<p>Sie haben die Waren unverzüglich und in jedem Fall spätestens binnen vierzehn Tagen ab dem Tag, an dem Sie uns über den Widerruf unterrichten, an {ph('Rücksendeadresse')} zurückzusenden oder zu übergeben. Die Frist ist gewahrt, wenn Sie die Waren vor Ablauf der Frist absenden. {ph('Sie tragen die unmittelbaren Kosten der Rücksendung der Waren. – oder: Wir tragen die Kosten der Rücksendung.')}</p>
+<p>Sie haben die Waren unverzüglich und in jedem Fall spätestens binnen vierzehn Tagen ab dem Tag, an dem Sie uns über den Widerruf unterrichten, an Jaqueline Zöttl und Stefan Vielhaber, Gründbergstrasse 8, 4400 Steyr {ph('oder abweichende Rücksendeadresse')} zurückzusenden oder zu übergeben. Die Frist ist gewahrt, wenn Sie die Waren vor Ablauf der Frist absenden. {ph('Sie tragen die unmittelbaren Kosten der Rücksendung der Waren. – oder: Wir tragen die Kosten der Rücksendung.')}</p>
 <p>Sie müssen für einen etwaigen Wertverlust der Waren nur aufkommen, wenn dieser Wertverlust auf einen zur Prüfung der Beschaffenheit, Eigenschaften und Funktionsweise der Waren nicht notwendigen Umgang mit ihnen zurückzuführen ist.</p>
 
 <h2>Ausschluss des Widerrufsrechts</h2>
@@ -125,7 +125,7 @@ PAGES["widerruf.html"] = ("Widerrufsrecht", "index,follow", f"""{HINT}
 
 <h2>Muster-Widerrufsformular</h2>
 <p>(Wenn Sie den Vertrag widerrufen wollen, füllen Sie bitte dieses Formular aus und senden Sie es zurück.)</p>
-<p>An {ph('Firmenname')}, {ph('Anschrift')}, E-Mail {ph('E-Mail-Adresse')}:</p>
+<p>An Jaqueline Zöttl und Stefan Vielhaber, Gründbergstrasse 8, 4400 Steyr, E-Mail <a href="mailto:office@mikrodampf.at">office@mikrodampf.at</a>:</p>
 <p>Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der folgenden Waren (*)<br>
 Bestellt am (*) / erhalten am (*)<br>
 Name des/der Verbraucher(s)<br>
