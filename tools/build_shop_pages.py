@@ -30,7 +30,7 @@ HEAD = """<!doctype html>
 FOOT = """</main>
 <footer class="shopFoot"><div class="shopWrap shopFootIn">
 <span>© 2026 Stefan Vielhaber · mikrodampf.at · Smart Cleaning Concept</span>
-<span class="shopFootLinks"><a href="versand.html">Versand &amp; Zahlung</a><a href="agb.html">AGB</a><a href="widerruf.html">Widerruf</a><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a></span>
+<span class="shopFootLinks"><a href="versand.html">Versand &amp; Zahlung</a><a href="agb.html">AGB</a><a href="widerruf.html">Widerruf</a><a href="../ueber-uns.html">Über uns</a><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a></span>
 </div></footer>
 {script}</body>
 </html>
