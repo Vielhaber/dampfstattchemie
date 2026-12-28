@@ -197,3 +197,11 @@ h1,h2,h3,.serif{overflow-wrap:break-word;hyphens:manual}
 .hdrLink,.hdrCallTxt strong{white-space:nowrap}
 .hdrCallTxt{flex-direction:row;align-items:center}
 .hdrCallTxt strong{font-size:17px}
+
+/* Vertrauensleiste: gleichmäßig, je zwei Zeilen */
+.trustItem{display:flex;gap:14px;align-items:center;min-height:56px}
+.trustTxt{display:flex;flex-direction:column;gap:2px;line-height:1.3}
+.trustTxt strong{font-size:17px;white-space:nowrap}
+.trustTxt span{font-size:15.5px;color:#5B666C;white-space:nowrap}
+@media (min-width:1001px){.trust .g4{justify-items:center}}
+@media (max-width:1000px) and (min-width:521px){.trust .g4{grid-template-columns:repeat(2,minmax(0,1fr)) !important;row-gap:22px}}
