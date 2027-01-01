@@ -147,6 +147,7 @@ pages.append(page(head("Hygiene und Schutz", "Desinfizieren und vorbeugen",
 steps([("HS Blaster anstecken:", "Mit einem Handgriff an den Dampfschlauch stecken."),
        ("Versprühen:", "Die HB Solution aus ca. 20 cm Entfernung mit Dampfstufe 1 versprühen. Das Heißvernebelungs-System dosiert das Gemisch so, dass die Wirkung erhalten bleibt."),
        ("Unterwegs:", "Die HB Solution gibt es auch in der praktischen 100-ml-Sprühflasche.")]) +
+'<p class="note" style="font-size:8.6pt">Biozidprodukte vorsichtig verwenden. Vor Gebrauch stets Etikett und Produktinformationen lesen.</p>' +
 '<h2>Oberflächen schützen mit ProSeal</h2><p>ProSeal veredelt Kunststoff, Leder, Holz, Laminat, Stein u. v. m. mit natürlichem Silizium. Schmutz, Kalk und Fett bleiben auf der Oberfläche „liegen“, dringen nicht in die Poren ein und lassen sich schneller entfernen.</p>' +
 products(["hs-blaster", "hb-solution-desinfektionsmittel-auf-natuerlicher-basis", "hb-solution-in-spruehflasche-100ml", "proseal-alle-oberflaechen-rtu-spruehflasche", "proseal-glas-rtu-spruehflasche", "wipe-clean-kupfertuch"]), 10))
 

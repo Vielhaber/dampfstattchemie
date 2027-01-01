@@ -46,7 +46,7 @@
 .pImgBtn img{width:100%;height:100%;object-fit:contain;display:block}
 .pBody{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
 .pBody .cat{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#8A6A2E}
-.pBody .nm{font-size:16px;font-weight:700;line-height:1.35;color:#1B2226;background:none;border:0;padding:0;text-align:left;cursor:pointer}
+.pBody .nm{font-size:16px;font-weight:700;line-height:1.35;color:#1B2226;background:none;border:0;padding:0;text-align:left;cursor:pointer;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:anywhere;min-width:0}
 .pBody .nm:hover{color:#7A5212}
 .pBody .pr{margin-top:auto;padding-top:8px;display:flex;align-items:center;justify-content:space-between;gap:10px}
 .pBody .pr strong{font-size:19px}

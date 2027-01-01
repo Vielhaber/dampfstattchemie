@@ -9,7 +9,7 @@ const SHOP = {
   checkoutEndpoint: '',
   // Hinweis zu den Preisen (mit Green Vision Group abstimmen!)
   priceNote: 'Alle Preise in Euro inkl. 20 % USt., zzgl. Versandkosten.',
-  cartNote: 'Versandkosten und Steuern werden an der Kasse angezeigt.',
+  cartNote: 'Alle Preise inkl. 20 % USt., zzgl. Versandkosten.',
   // Produktbilder liegen lokal in assets/shop/ (true) oder werden vom Hersteller-Medienspeicher geladen (false)
   localImages: true,
   whatsapp: '436601618407',
@@ -79,7 +79,7 @@ ${p.topseller ? '<span class="badge">★ Beliebt</span>' : ''}
 <div class="pBody">
 <span class="cat">${esc(p.kategorie)}</span>
 <button type="button" class="nm" data-open="${p.id}">${esc(p.name)}</button>
-<div class="pr"><strong>${eur(p.preis)}</strong><button type="button" class="addBtn" data-add="${p.id}">In den Warenkorb</button></div>
+<div class="pr"><strong>${eur(p.preis)}</strong><button type="button" class="addBtn" data-add="${p.id}" aria-label="${esc(p.name)} in den Warenkorb">In den Warenkorb</button></div>
 </div>
 </article>`).join('') : '<div class="empty">Kein Produkt gefunden. Versuchen Sie einen anderen Suchbegriff – oder rufen Sie an: <a href="tel:+436601618407">0660 16 18 407</a></div>';
 }
