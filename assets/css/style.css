@@ -205,3 +205,8 @@ h1,h2,h3,.serif{overflow-wrap:break-word;hyphens:manual}
 .trustTxt span{font-size:15.5px;color:#5B666C;white-space:nowrap}
 @media (min-width:1001px){.trust .g4{justify-items:center}}
 @media (max-width:1000px) and (min-width:521px){.trust .g4{grid-template-columns:repeat(2,minmax(0,1fr)) !important;row-gap:22px}}
+
+/* Foto-Check per WhatsApp */
+.waBtn{background:#25D366 !important;color:#07301A !important;display:inline-flex;align-items:center;gap:10px}
+.waBtn:hover{background:#1EBE5B !important}
+@media (max-width:900px){.fotoCheck{grid-template-columns:minmax(0,1fr) !important;padding:34px 24px !important;gap:30px !important}}

@@ -475,3 +475,9 @@ document.addEventListener('click', function (e) {
     if (!v.muted) { if (v.currentTime > 1) v.currentTime = 0; v.play(); try { track('video_play', { video: 'produktfilm' }); } catch (e) {} }
   });
 })();
+
+/* Foto-Check: Klick auf WhatsApp zählen */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('[data-track="foto_check"]');
+  if (a) { try { track('foto_check', {}); } catch (err) {} }
+});
