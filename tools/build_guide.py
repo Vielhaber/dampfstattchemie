@@ -27,7 +27,7 @@ def tip(t, kind="tip"):
     return f'<div class="box {kind}"><b>{label}</b><span>{t}</span></div>'
 
 def page(body, n, cls=""):
-    foot = "" if cls == "cover" else f'<div class="foot"><span>Smart-Cleaning-Guide · mikrodampf.at</span><span>{n}</span></div>'
+    foot = "" if cls.startswith("cover") else f'<div class="foot"><span>Smart-Cleaning-Guide · mikrodampf.at</span><span>{n}</span></div>'
     return f'<section class="page {cls}">{body}{foot}</section>'
 
 def head(kicker, title, lead=""):
@@ -189,6 +189,24 @@ pages.append(page(f'''
 <img class="endLogo" src="{logo}" alt="mikrodampf.at">
 ''', 13, "cover end"))
 
+# 14 Persönlich
+photo = (ROOT / "assets/img/stefan-vielhaber-jaqueline-zoettl.jpg").as_uri()
+pages.append(page(f'''
+<div class="kick">Persönlich</div>
+<h1>Schön, dass Sie bis hierher gelesen haben.</h1>
+<div class="meGrid">
+<figure class="mePhoto"><img src="{photo}" alt="Stefan Vielhaber und Jaqueline Zöttl"><figcaption>Stefan Vielhaber &amp; Jaqueline Zöttl · Steyr, Oberösterreich</figcaption></figure>
+<div class="meText">
+<p>Wir sind Stefan und Jaqueline – und hinter mikrodampf.at steckt kein anonymer Versand und kein Callcenter, sondern wir zwei.</p>
+<p>Uns hat Trockendampf überzeugt, weil er etwas scheinbar Unmögliches schafft: richtig sauber, richtig hygienisch – und das nur mit Wasser und Strom. Ohne scharfe Mittel, ohne Rückstände, ohne den Geruch von Chemie in der Küche oder im Kinderzimmer.</p>
+<p>Diesen Guide haben wir geschrieben, damit Sie von Anfang an das Beste aus Ihrem Gerät herausholen. Und wenn eine Stelle einmal nicht so will wie im Buch: Rufen Sie uns an oder schicken Sie uns ein Foto. Wir schauen uns das gerne an.</p>
+<p>Von Steyr aus sind wir in ganz Österreich unterwegs – in Betrieben genauso wie bei Ihnen zu Hause. Wir freuen uns darauf, Sie kennenzulernen.</p>
+<div class="meSign"><div><b>Stefan Vielhaber</b><span>Beratung, Vorführung und Service<br>0660 16 18 407</span></div><div><b>Jaqueline Zöttl</b><span>Beratung und Terminvereinbarung<br>0660 30 11 200</span></div></div>
+</div>
+</div>
+<div class="meQuote">„Erst zeigen, dann entscheiden Sie.“ <span>– so arbeiten wir.</span></div>
+''', 14, "me"))
+
 CSS = f"""
 @font-face{{font-family:Archivo;src:url({Path(FD,'archivo/files/archivo-latin-wdth-normal.woff2').as_uri()}) format('woff2');font-weight:100 900;font-stretch:62% 125%}}
 @font-face{{font-family:Inter;src:url({Path(FD,'inter/files/inter-latin-wght-normal.woff2').as_uri()}) format('woff2');font-weight:100 900}}
@@ -246,6 +264,18 @@ p{{margin:0 0 3mm}}
 .endContact{{margin-top:12mm;font-size:10.5pt;color:#F3E3BF}}
 .legalNote{{position:absolute;left:17mm;right:17mm;bottom:34mm;font-size:8pt;color:#8E9AA1;line-height:1.5}}
 .endLogo{{position:absolute;left:17mm;bottom:14mm;height:13mm;width:auto}}
+.me{{background:radial-gradient(60% 40% at 100% 0%,rgba(201,161,90,.16),transparent 70%),#FBFAF7}}
+.meGrid{{display:grid;grid-template-columns:78mm 1fr;gap:9mm;margin-top:6mm;align-items:start}}
+.mePhoto{{margin:0}}
+.mePhoto img{{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4mm;box-shadow:0 8mm 16mm rgba(10,18,24,.22);transform:rotate(-1.5deg);border:2.5mm solid #FFFFFF}}
+.mePhoto figcaption{{margin-top:4mm;font-size:8.4pt;color:#6B757B;text-align:center}}
+.meText p{{font-size:11pt;line-height:1.62;margin:0 0 3.6mm;color:#2B3439}}
+.meText p:first-child{{font-size:12.4pt;color:#0F1A21;font-weight:500}}
+.meSign{{display:grid;grid-template-columns:1fr 1fr;gap:5mm;margin-top:6mm;padding-top:5mm;border-top:.35mm solid #D9CDB3}}
+.meSign b{{display:block;font-family:Archivo;font-stretch:110%;font-weight:800;font-size:12.5pt;color:#0F1A21;margin-bottom:1mm}}
+.meSign span{{font-size:9pt;color:#5B666C;line-height:1.5}}
+.meQuote{{position:absolute;left:17mm;right:17mm;bottom:22mm;background:#0A1218;color:#F3E3BF;border-radius:4mm;padding:7mm 9mm;font-family:Archivo;font-stretch:115%;font-weight:800;font-size:17pt}}
+.meQuote span{{font-family:Inter;font-weight:500;font-size:11pt;color:#C9D1D5;font-stretch:100%}}
 """
 
 doc = f'<!doctype html><html lang="de-AT"><head><meta charset="utf-8"><title>Der Smart-Cleaning-Guide – mikrodampf.at</title><style>{CSS}</style></head><body>{"".join(pages)}</body></html>'
