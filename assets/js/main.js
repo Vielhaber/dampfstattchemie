@@ -481,3 +481,9 @@ document.addEventListener('click', function (e) {
   var a = e.target.closest && e.target.closest('[data-track="foto_check"]');
   if (a) { try { track('foto_check', {}); } catch (err) {} }
 });
+
+/* Smart-Cleaning-Guide: Download zählen */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('[data-track="guide_download"]');
+  if (a) { try { track('guide_download', {}); } catch (err) {} }
+});

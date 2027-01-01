@@ -210,3 +210,14 @@ h1,h2,h3,.serif{overflow-wrap:break-word;hyphens:manual}
 .waBtn{background:#25D366 !important;color:#07301A !important;display:inline-flex;align-items:center;gap:10px}
 .waBtn:hover{background:#1EBE5B !important}
 @media (max-width:900px){.fotoCheck{grid-template-columns:minmax(0,1fr) !important;padding:34px 24px !important;gap:30px !important}}
+
+/* Smart-Cleaning-Guide */
+.guideCover{display:block;transition:transform .3s}
+.guideCover:hover{transform:translateY(-4px)}
+@media (max-width:900px){.guideBox{grid-template-columns:minmax(0,1fr) !important;padding:32px 22px !important;gap:30px !important}.guideCover{max-width:240px;margin:0 auto}.guideList{grid-template-columns:minmax(0,1fr) !important}}
+.shopGuide{display:flex;align-items:center;gap:22px;background:#F6F4EF;border:1px solid #E3DED3;border-radius:18px;padding:18px 22px;margin:28px 0 0}
+.shopGuide img{width:74px;height:auto;border-radius:5px;box-shadow:0 8px 20px rgba(10,18,24,.2);flex:none}
+.shopGuide div{display:flex;flex-direction:column;gap:4px;flex:1;min-width:0}
+.shopGuide strong{font-size:17px;color:#0F1A21}.shopGuide span{font-size:15px;color:#4B555B}
+.shopGuide .btn{flex:none;white-space:nowrap}
+@media (max-width:720px){.shopGuide{flex-wrap:wrap}.shopGuide .btn{width:100%;justify-content:center}}
