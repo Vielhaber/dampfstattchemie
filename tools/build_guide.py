@@ -198,7 +198,7 @@ pages.append(page(f'''
 <figure class="mePhoto"><img src="{photo}" alt="Stefan Vielhaber und Jaqueline Zöttl"><figcaption>Stefan Vielhaber &amp; Jaqueline Zöttl · Steyr, Oberösterreich</figcaption></figure>
 <div class="meText">
 <p>Wir sind Stefan und Jaqueline – und hinter mikrodampf.at steckt kein anonymer Versand und kein Callcenter, sondern wir zwei.</p>
-<p>Uns hat Trockendampf überzeugt, weil er etwas scheinbar Unmögliches schafft: richtig sauber, richtig hygienisch – und das nur mit Wasser und Strom. Ohne scharfe Mittel, ohne Rückstände, ohne den Geruch von Chemie in der Küche oder im Kinderzimmer.</p>
+<p>Uns hat Mikrotrockendampf überzeugt, weil er etwas scheinbar Unmögliches schafft: richtig sauber, richtig hygienisch – und das nur mit Wasser und Strom. Ohne scharfe Mittel, ohne Rückstände, ohne den Geruch von Chemie in der Küche oder im Kinderzimmer.</p>
 <p>Diesen Guide haben wir geschrieben, damit Sie von Anfang an das Beste aus Ihrem Gerät herausholen. Und wenn eine Stelle einmal nicht so will wie im Buch: Rufen Sie uns an oder schicken Sie uns ein Foto. Wir schauen uns das gerne an.</p>
 <p>Von Steyr aus sind wir in ganz Österreich unterwegs – in Betrieben genauso wie bei Ihnen zu Hause. Wir freuen uns darauf, Sie kennenzulernen.</p>
 <div class="meSign"><div><b>Stefan Vielhaber</b><span>Beratung, Vorführung und Service<br>0660 16 18 407</span></div><div><b>Jaqueline Zöttl</b><span>Beratung und Terminvereinbarung<br>0660 30 11 200</span></div></div>
